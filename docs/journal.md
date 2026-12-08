@@ -4484,3 +4484,9 @@ Evidence: local/decision-gameplay/results.json, comparison.csv, logs/server-runt
   switching off structured world-model notes once context was long. Corrects the earlier "deep serving expertise" claim.
 - Analysis doc §7 added: Duck harness origin (Tufa Labs, Cottaar; public for Milestone 1, Jun 2026) and adoption
   (4 of the top 5 built on it, 3 via Franzen; Fields Model used Codex instead; Duck strongest at small per-game budgets).
+
+## 2026-12-08 — ARC-AGI-4 outlook written: docs/2026-12-08_arc-agi-4-outlook.md
+- Known: ARC-AGI-4 targeted Q1 2027; themes open-ended invention and Human + AI > AI; ARC-AGI-1/2 Kaggle format retired;
+  ARC-AGI-3 $700k unclaimed. Unknown: date, format, rules, compute, prizes. Prep list from 2026 lessons in §3.
+- Public repo created: https://github.com/raoulbia-ai/kaggle-arc-agi (single-snapshot history from branch `public`,
+  worktree .worktrees/public; MIT license). Never push `master` (7 GB history, files > 100 MB).

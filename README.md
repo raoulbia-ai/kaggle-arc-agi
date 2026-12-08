@@ -4,6 +4,8 @@ Research notes, code and experiments from one participant's entry in the
 [ARC Prize 2026 ARC-AGI-3 Kaggle competition](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3)
 (March–November 2026). ARC-AGI-3 asks an AI agent to learn and play unseen interactive grid games efficiently.
 
+**Looking ahead:** [`docs/2026-12-08_arc-agi-4-outlook.md`](docs/2026-12-08_arc-agi-4-outlook.md) collects what is known about ARC-AGI-4 (2027).
+
 **Start here:** [`docs/2026-12-08_post-competition-analysis.md`](docs/2026-12-08_post-competition-analysis.md) is the
 post-competition analysis. It covers why our entries scored ~3–4 while the winners scored 55–72 on the same model and
 GPU, how our ideas compare with what the top teams found, what went well and what didn't, and how realistic success
