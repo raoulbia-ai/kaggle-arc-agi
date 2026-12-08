@@ -48,8 +48,8 @@ def main(adapter, logfile):
                 "tool_choice": "auto", "max_tokens": 200, "temperature": 0.0, "chat_template_kwargs": {"enable_thinking": False}})
         tc = r["choices"][0]["message"].get("tool_calls") or []
         assert tc and tc[0]["function"]["name"] == "python", f"tool call did not parse: {r['choices'][0]['message']}"
-        ex = json.loads(open("/home/raoulbia/projects-misc/xgpt/data/examples.jsonl").readline())
-        sysp = open("/home/raoulbia/projects-misc/xgpt/data/system_prompt.txt").read()
+        ex = json.loads(open("/home/raoulbia/projects-misc/kaggle-arc-agi/local/xgpt/data/examples.jsonl").readline())
+        sysp = open("/home/raoulbia/projects-misc/kaggle-arc-agi/local/xgpt/data/system_prompt.txt").read()
         msgs = [{"role": "system", "content": sysp}, {"role": "user", "content": ex["messages"][0]["content"]}]
         outs = {}
         for m in ("base", "xgpt"):

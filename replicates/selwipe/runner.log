@@ -1,0 +1,5 @@
+2026-09-15T10:22:13+01:00 watchdog (re)started selwipe runner pid 94337
+2026-09-15T10:22:16 pushed raoulbiagioni/taaf-duck-selwipe-flashnext v1
+2026-09-15T10:27:17 status RUNNING
+2026-09-15T12:47:45 status COMPLETE
+2026-09-15T12:48:24 DONE {'bundle': 4.953937224499178, 'levels': 29, 'runs': 25, 'transcripts': 25}

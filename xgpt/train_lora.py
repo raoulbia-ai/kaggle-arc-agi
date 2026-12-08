@@ -11,7 +11,7 @@ from pathlib import Path
 
 import torch
 
-DATA = Path("/home/raoulbia/projects-misc/xgpt/data")
+DATA = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/xgpt/data")
 BASE = os.environ.get("XGPT_BASE", "")
 # tokenizer + chat template of the DEPLOYED model (identical template verified); falls back to BASE
 TOKENIZER = os.environ.get("XGPT_TOKENIZER", "") or BASE

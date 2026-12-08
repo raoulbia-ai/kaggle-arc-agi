@@ -1,0 +1,8 @@
+gate FAIL
+  OK   runs == 25
+  OK   transcripts == 25
+  OK   no crashed runs
+  OK   Flash-Next named in kernel log
+  OK   SELWIPE ACTIVE banner
+  FAIL bundle 4.954 >= 0.75 x control 7.346 = 5.51
+  OK   P1 deaths/run 0.72 <= 0.9 (base 0.76-0.88, no-wipe 1.40)

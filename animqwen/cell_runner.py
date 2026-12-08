@@ -3,7 +3,7 @@
 stall inventory, journal. This is the 4th cell of the 2x2 (harness x model)."""
 import datetime, json, re, subprocess, sys, time
 from pathlib import Path
-G = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/animqwen"); K = Path("/home/raoulbia/projects-misc/animqwen_kaggle")
+G = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/animqwen"); K = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/kaggle-runs/animqwen_kaggle")
 JOURNAL = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/docs/journal.md"); STATE = G / "status.json"
 KERNEL = "raoulbiagioni/taaf-duck-anim-qwen36"; PATTERN = r"(benchmark\.json|summary\.txt|.*\.log|_p[0-9]+\.txt)$"
 def now(): return datetime.datetime.now().isoformat(timespec="seconds")

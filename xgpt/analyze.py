@@ -9,8 +9,8 @@ import json, random, re, sys
 from pathlib import Path
 from statistics import mean
 
-DH = Path("/home/raoulbia/projects-misc/duck-harness")
-XG = Path("/home/raoulbia/projects-misc/xgpt")
+DH = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/duck-harness")
+XG = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/xgpt")
 CONTROL = [(DH / "kaggle_gate/output", {0}), (DH / "kaggle_ctrl3/output", {0, 1, 2})]
 V1 = DH / "kaggle_treat/output"
 FOLDS = json.loads((XG / "data/folds.json").read_text())

@@ -1,0 +1,16 @@
+2026-09-13T23:36:46+01:00 watchdog (re)started ledger runner pid 3267086
+2026-09-13T23:36:47 waiting: floor stage=WAIT_SAVE dataset_ready=True smoke_ok=False (anim stage=PUSH_WAIT)
+2026-09-14T00:33:50+01:00 watchdog (re)started ledger runner pid 3299008
+2026-09-14T00:33:50 waiting: floor stage=WAIT_SAVE dataset_ready=True smoke_ok=True (anim stage=PUSH_WAIT)
+2026-09-14T00:34:42+01:00 watchdog (re)started ledger runner pid 3299090
+2026-09-14T01:14:55 pushed raoulbiagioni/taaf-duck-ledger-flashnext v1 (floor bundle None)
+2026-09-14T01:16:12+01:00 watchdog (re)started ledger runner pid 3328164
+2026-09-14T01:17:28+01:00 watchdog (re)started ledger runner pid 3328398
+2026-09-14T01:18:50+01:00 watchdog (re)started ledger runner pid 3328593
+2026-09-14T01:18:51 save-run status RUNNING
+2026-09-14T03:39:17 save-run status COMPLETE
+2026-09-14T03:48:31 VALID: bundle 7.168, levels 35, req_err/run 0.96
+2026-09-14T03:53:56 SUBMITTED: {'ref': '56219787', 'status': 'PENDING', 'score': None}
+2026-09-14T12:55:51 submission: {'ref': '56219787', 'status': 'COMPLETE', 'score': 2.6}
+2026-09-14T12:55:51 hidden score 2.6 (previous floor 1.0)
+finished: DONE

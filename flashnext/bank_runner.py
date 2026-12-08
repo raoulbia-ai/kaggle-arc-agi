@@ -7,7 +7,7 @@ import datetime, json, re, subprocess, sys, time
 from pathlib import Path
 
 G = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/flashnext")
-K = Path("/home/raoulbia/projects-misc/flashnext_kaggle")
+K = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/kaggle-runs/flashnext_kaggle")
 JOURNAL = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/docs/journal.md")
 STATE = G / "status.json"; COMP = "arc-prize-2026-arc-agi-3"
 KERNEL = "raoulbiagioni/taaf-duck-flashnext"; VERSION = 1

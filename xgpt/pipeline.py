@@ -12,9 +12,9 @@ re-attaches to a live child instead of starting a second one. Cron watchdog: ens
 import hashlib, json, os, re, subprocess, sys, time, traceback
 from pathlib import Path
 
-ROOT = Path("/home/raoulbia/projects-misc/xgpt")
+ROOT = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/xgpt")
 CODE = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/xgpt")
-DH = Path("/home/raoulbia/projects-misc/duck-harness")
+DH = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/duck-harness")
 STATE = ROOT / "overnight_status.json"
 PIDF = ROOT / "pipeline.pid"
 FINISHED = ROOT / "FINISHED"

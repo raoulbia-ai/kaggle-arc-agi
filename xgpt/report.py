@@ -3,7 +3,7 @@ import hashlib, json
 from pathlib import Path
 from statistics import mean
 
-XG = Path("/home/raoulbia/projects-misc/xgpt")
+XG = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/xgpt")
 JOURNAL = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/docs/journal.md")
 
 

@@ -24,8 +24,8 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-DH = Path("/home/raoulbia/projects-misc/duck-harness")
-OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "/home/raoulbia/projects-misc/xgpt/data")
+DH = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/duck-harness")
+OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "/home/raoulbia/projects-misc/kaggle-arc-agi/local/xgpt/data")
 SOURCE = [("gate", DH / "kaggle_gate/output", [0]), ("ctrl3", DH / "kaggle_ctrl3/output", [0, 1, 2]),
           ("v3b", DH / "kaggle_treat3b/output", [0]), ("v3c", DH / "kaggle_treat3c/output", [0]),
           ("treatps3", DH / "kaggle_treat_ps/output", [0, 1, 2])]

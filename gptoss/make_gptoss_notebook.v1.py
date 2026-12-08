@@ -19,8 +19,8 @@ import json
 import sys
 from pathlib import Path
 
-SHARE = Path("/home/raoulbia/projects-misc/duck-harness/taaf-duck-harness-kaggle-share.ipynb")
-ADAPTER_SRC = Path("/home/raoulbia/projects-misc/duck-harness/gptoss/pypatch/duck_toolname_normalize.py")
+SHARE = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/duck-harness/taaf-duck-harness-kaggle-share.ipynb")
+ADAPTER_SRC = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/duck-harness/gptoss/pypatch/duck_toolname_normalize.py")
 GPTOSS_MODEL_SOURCE = "danielhanchen/gpt-oss-120b/Transformers/default/1"
 AIMO_UTILS = "andreasbis/aimo-3-utils"
 

@@ -10,7 +10,7 @@ import hashlib, json, re, subprocess, sys, time, datetime
 from pathlib import Path
 
 G = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/qwen38")
-K = Path("/home/raoulbia/projects-misc/qwen38_kaggle")
+K = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/kaggle-runs/qwen38_kaggle")
 JOURNAL = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/docs/journal.md")
 STATE = G / "overnight_status.json"
 COMP = "arc-prize-2026-arc-agi-3"

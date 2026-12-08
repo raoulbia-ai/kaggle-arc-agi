@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 
-XG = Path("/home/raoulbia/projects-misc/xgpt"); CODE = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/xgpt")
+XG = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/xgpt"); CODE = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/xgpt")
 JOURNAL = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/docs/journal.md")
 fz = json.loads((XG / "frozen_config.json").read_text())
 body = (CODE / "PREREG.md").read_text().split("\n", 1)[1].strip()
@@ -14,7 +14,7 @@ peak {fz['dry_run']['peak_mem_gb']} GB). Data sha256: {json.dumps(fz['data_sha25
 Base {fz['base_model']['repo']}@{fz['base_model']['snapshot']}; deploy {fz['deploy_model']['repo']}@{fz['deploy_model']['snapshot'][:12]}.
 Git: kaggle-arc-agi {fz['git']['kaggle-arc-agi']['head'][:10]} ({fz['git']['kaggle-arc-agi']['dirty_entries']} dirty entries),
 duck-harness {fz['git']['duck-harness']['head'][:10]} ({fz['git']['duck-harness']['dirty_entries']} dirty entries).
-Code sha256 recorded for {len(fz['code_sha256'])} files in /home/raoulbia/projects-misc/xgpt/frozen_config.json.
+Code sha256 recorded for {len(fz['code_sha256'])} files in /home/raoulbia/projects-misc/kaggle-arc-agi/local/xgpt/frozen_config.json.
 
 {body}
 """

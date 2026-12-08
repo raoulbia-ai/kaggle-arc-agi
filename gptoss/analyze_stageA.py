@@ -16,7 +16,7 @@ from collections import Counter
 from pathlib import Path
 from statistics import mean
 
-DH = Path("/home/raoulbia/projects-misc/duck-harness")
+DH = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/duck-harness")
 CONTROL = [(DH / "kaggle_gate/output", {0}), (DH / "kaggle_ctrl3/output", {0, 1, 2})]
 N_PERM = 20000
 HARM_BAR = -0.62

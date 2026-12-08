@@ -15,7 +15,7 @@ usage: make_qwen38_notebook.py OUT_DIR [--passes N] [--mode eval|submit] [--vali
 import argparse, json, sys
 from pathlib import Path
 
-SHARE = Path("/home/raoulbia/projects-misc/duck-harness/taaf-duck-harness-kaggle-share.ipynb")
+SHARE = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/duck-harness/taaf-duck-harness-kaggle-share.ipynb")
 MODEL_SOURCE = "michaelpoluektov/qwen3-8-27b-fp8/transformers/default/1"
 SERVED = "Qwen/Qwen3.8-27B-FP8"
 

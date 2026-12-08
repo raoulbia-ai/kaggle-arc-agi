@@ -1,0 +1,6 @@
+2026-09-14T13:42:51+01:00 watchdog (re)started control runner pid 3693947
+2026-09-14T13:42:54 pushed raoulbiagioni/taaf-duck-flashnext-control v1
+2026-09-14T13:47:55 status QUEUED
+2026-09-14T13:52:56 status RUNNING
+2026-09-14T16:18:25 status COMPLETE
+2026-09-14T16:19:06 DONE {'bundle': 7.345550649189743, 'levels': 36, 'runs': 25, 'transcripts': 25}

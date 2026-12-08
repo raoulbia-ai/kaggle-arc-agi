@@ -1,7 +1,7 @@
 #!/bin/bash
 # detached: wait for base download -> real-model dry run -> freeze prereg -> journal -> launch pipeline
 set -u
-XG=/home/raoulbia/projects-misc/xgpt; CODE=/home/raoulbia/projects-misc/kaggle-arc-agi/xgpt
+XG=/home/raoulbia/projects-misc/kaggle-arc-agi/local/xgpt; CODE=/home/raoulbia/projects-misc/kaggle-arc-agi/xgpt
 FP8=/home/raoulbia/.cache/huggingface/hub/models--vrfai--Qwen3.6-27B-FP8/snapshots/70462b01826175b3f45fa80065184167ddc973fb
 PY=/home/raoulbia/.python-vllm-custom/bin/python
 export PATH=/home/raoulbia/.local/bin:$PATH

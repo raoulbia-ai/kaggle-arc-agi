@@ -9,7 +9,7 @@ usage: make_eval_notebook.py TRAIN_FOLD ADAPTER_SLUG OUT_DIR [eval|submit]
 import json, sys
 from pathlib import Path
 
-SHARE = Path("/home/raoulbia/projects-misc/duck-harness/taaf-duck-harness-kaggle-share.ipynb")
+SHARE = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/duck-harness/taaf-duck-harness-kaggle-share.ipynb")
 CELL8_ANCHOR = 'for command in json.loads((BUNDLE_DIR / "setup_commands.json").read_text()):\n'
 CELL8_INJECT = r'''# XGPT: locate the LoRA adapter dataset and enable LoRA serving (adapter served as model "xgpt")
 XGPT_ADAPTER = next(Path("/kaggle/input").rglob("xgpt_train_meta.json")).parent

@@ -10,7 +10,7 @@ sys.path.insert(0, "/home/raoulbia/projects-misc/kaggle-arc-agi/analysis")
 from death_wipe_replay import compute as death_metrics  # pre-registered P1 (ledger/PREREG.md)
 
 G = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/ledger")
-K = Path("/home/raoulbia/projects-misc/ledger_kaggle")
+K = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/kaggle-runs/ledger_kaggle")
 JOURNAL = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/docs/journal.md")
 STATE = G / "status.json"; COMP = "arc-prize-2026-arc-agi-3"
 KERNEL = "raoulbiagioni/taaf-duck-episode-ledger-on-flash-next"; VERSION = None  # title-derived slug: Kaggle ignores the metadata id slug for new kernels

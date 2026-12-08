@@ -1,7 +1,7 @@
 #!/bin/bash
 # usage: upload_adapter.sh ADAPTER_DIR SLUG   (private Kaggle dataset raoulbiagioni/SLUG; waits until ready)
 set -u
-ADIR=$1; SLUG=$2; ST=/home/raoulbia/projects-misc/xgpt/stage_$SLUG
+ADIR=$1; SLUG=$2; ST=/home/raoulbia/projects-misc/kaggle-arc-agi/local/xgpt/stage_$SLUG
 rm -rf "$ST"; mkdir -p "$ST"
 cp "$ADIR"/adapter_model.safetensors "$ADIR"/adapter_config.json "$ADIR"/xgpt_train_meta.json "$ST"/
 cat > "$ST"/dataset-metadata.json <<META

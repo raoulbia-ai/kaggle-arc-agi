@@ -20,7 +20,7 @@ from pathlib import Path
 
 FP8 = "/home/raoulbia/.cache/huggingface/hub/models--vrfai--Qwen3.6-27B-FP8/snapshots/70462b01826175b3f45fa80065184167ddc973fb"
 VLLM = "/home/raoulbia/.python-vllm-custom/bin/vllm"
-DATA = Path("/home/raoulbia/projects-misc/xgpt/data")
+DATA = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/xgpt/data")
 PORT = 1241
 URL = f"http://127.0.0.1:{PORT}/v1"
 N_PROMPTS = 24

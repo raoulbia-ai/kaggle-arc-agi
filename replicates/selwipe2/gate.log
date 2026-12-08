@@ -1,0 +1,9 @@
+gate FAIL
+  OK   runs == 25
+  OK   transcripts == 25
+  OK   no crashed runs
+  OK   Flash-Next named in kernel log
+  OK   SELWIPE ACTIVE banner
+  OK   bundle 8.617 >= 3.87 (lowest base cell)
+  FAIL deaths/run 1.64 <= 1.0 (base 0.76-0.88, trio selwipe 1.00)
+  FAIL next-seq fatal repeat 44% <= 36 (control)

@@ -8,7 +8,7 @@ from collections import Counter
 from pathlib import Path
 
 G = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/flashnext")
-OUT = Path("/home/raoulbia/projects-misc/flashnext_kaggle/saverun_output")
+OUT = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/kaggle-runs/flashnext_kaggle/saverun_output")
 JOURNAL = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/docs/journal.md")
 
 

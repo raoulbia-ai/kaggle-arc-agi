@@ -2,7 +2,7 @@
 GATE_FAIL next to the runner state and journals the readout. Deaths/run from analysis/perseveration.py logic."""
 import json, re, subprocess, sys, datetime
 from pathlib import Path
-G = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/replicates/selwipe"); OUT = Path("/home/raoulbia/projects-misc/selwipe_kaggle/saverun_output"); J = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/docs/journal.md")
+G = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/replicates/selwipe"); OUT = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/kaggle-runs/selwipe_kaggle/saverun_output"); J = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/docs/journal.md")
 if (G / "GATE_OK").exists() or (G / "GATE_FAIL").exists(): sys.exit(0)
 st = json.loads((G / "status.json").read_text()) if (G / "status.json").exists() else {}
 if st.get("stage") != "DONE": sys.exit(0)

@@ -5,8 +5,8 @@ Epoch rule (declared before measuring): epochs = 2 if 2*(tokens_A + tokens_B)/to
 import hashlib, json, re, subprocess, sys, time
 from pathlib import Path
 
-XG = Path("/home/raoulbia/projects-misc/xgpt"); CODE = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/xgpt")
-DH = Path("/home/raoulbia/projects-misc/duck-harness"); REPO = Path("/home/raoulbia/projects-misc/kaggle-arc-agi")
+XG = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/xgpt"); CODE = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/xgpt")
+DH = Path("/home/raoulbia/projects-misc/kaggle-arc-agi/local/duck-harness"); REPO = Path("/home/raoulbia/projects-misc/kaggle-arc-agi")
 sha = lambda p: hashlib.sha256(Path(p).read_bytes()).hexdigest()
 
 
