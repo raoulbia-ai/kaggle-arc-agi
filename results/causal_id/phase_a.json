@@ -1,0 +1,1505 @@
+{
+ "summary": {
+  "n_candidates": 54,
+  "insufficient": 13,
+  "no_rule_U": 9,
+  "C1": 31,
+  "C2": 1,
+  "survivors": 0,
+  "survivor_games": [],
+  "survivor_mech_families": 0,
+  "untested": 17,
+  "fails": 15,
+  "feature_usage": {
+   "d_aff_tgt": 4,
+   "count_affcol": 3,
+   "prev_posy": 6,
+   "prev_a": 6,
+   "d_aff_mov": 13
+  },
+  "perm_false_discovery_rate": 0.840625,
+  "reverse_temporal": [
+   [
+    "('T27', 'appeared', 0)",
+    "d_aff_tgt<13.5",
+    "FAILS"
+   ],
+   [
+    "('T7', 'vanished', 2)",
+    "d_aff_tgt<4",
+    "FAILS"
+   ],
+   [
+    "('T6', 'moved', 1)",
+    "prev_a==('click', 'T1') AND prev_a==('click', 'T6')",
+    "FAILS"
+   ],
+   [
+    "('T28', 'moved', 2)",
+    "d_aff_tgt<13.5",
+    "FAILS"
+   ],
+   [
+    "('T6', 'size', 1)",
+    "prev_size<7 AND prev_a==('click', 'T1')",
+    "FAILS"
+   ],
+   [
+    "('T60', 'moved', 3)",
+    "phase4==2 AND phase4==3",
+    "FAILS"
+   ],
+   [
+    "('T61', 'moved', 3)",
+    "d_aff_mov<5.5",
+    "FAILS"
+   ],
+   [
+    "('T30', 'size', 0)",
+    "d_aff_mov<13.5",
+    "FAILS"
+   ],
+   [
+    "('T63', 'appeared', 0)",
+    "prev_a==('act', 3)",
+    "FAILS"
+   ],
+   [
+    "('T60', 'vanished', 2)",
+    "phase4==2 AND phase4==3",
+    "FAILS"
+   ],
+   [
+    "('T60', 'vanished', 0)",
+    "phase4==1",
+    "FAILS"
+   ],
+   [
+    "('T60', 'size', 0)",
+    "phase4==1",
+    "FAILS"
+   ],
+   [
+    "('T60', 'moved', 4)",
+    "phase4==1",
+    "FAILS"
+   ],
+   [
+    "('T42', 'moved', 4)",
+    "d_aff_mov==18",
+    "FAILS"
+   ],
+   [
+    "('T40', 'moved', 4)",
+    "d_aff_mov==19",
+    "FAILS"
+   ],
+   [
+    "('T12', 'moved', 2)",
+    "d_aff_mov<50",
+    "FAILS"
+   ],
+   [
+    "('T27', 'moved', 2)",
+    "d_aff_mov<33",
+    "FAILS"
+   ],
+   [
+    "('T19', 'vanished', 3)",
+    "d_aff_mov==39",
+    "FAILS"
+   ],
+   [
+    "('T23', 'appeared', 2)",
+    "d_aff_mov==34",
+    "FAILS"
+   ],
+   [
+    "('T4', 'moved', 2)",
+    "d_aff_mov<50",
+    "FAILS"
+   ],
+   [
+    "('T24', 'moved', 2)",
+    "d_aff_mov<27",
+    "FAILS"
+   ],
+   [
+    "('T191', 'size', 0)",
+    "d_aff_mov<14.5",
+    "FAILS"
+   ],
+   [
+    "('T12', 'moved', 3)",
+    "d_aff_mov<6",
+    "FAILS"
+   ],
+   [
+    "('T1', 'moved', 0)",
+    "phase43==11",
+    "FAILS"
+   ],
+   [
+    "('T16', 'vanished', 6)",
+    "d_aff_mov<28",
+    "UNTESTED"
+   ],
+   [
+    "('T24', 'appeared', 1)",
+    "phase43==0",
+    "SURVIVES"
+   ]
+  ]
+ },
+ "results": [
+  {
+   "game": "s5i5",
+   "key": "('T28', 'appeared', 0)",
+   "a": "('click', 'T1')",
+   "n_trig": 8,
+   "rule": "INSUFFICIENT"
+  },
+  {
+   "game": "s5i5",
+   "key": "('T9', 'vanished', 3)",
+   "a": "('click', 'T2')",
+   "n_trig": 5,
+   "n_train": 3,
+   "n_hold": 2,
+   "train_pos": 1,
+   "rule": "U",
+   "atom": null,
+   "bf": null,
+   "top3": [
+    [
+     1.69,
+     "prev_a==('click', 'T1')"
+    ],
+    [
+     0.0,
+     "prev_present"
+    ],
+    [
+     0.0,
+     "count_affcol==3"
+    ]
+   ]
+  },
+  {
+   "game": "s5i5",
+   "key": "('T29', 'appeared', 4)",
+   "a": "('click', 'T2')",
+   "n_trig": 5,
+   "n_train": 3,
+   "n_hold": 2,
+   "train_pos": 1,
+   "rule": "U",
+   "atom": null,
+   "bf": null,
+   "top3": [
+    [
+     1.69,
+     "prev_a==('click', 'T1')"
+    ],
+    [
+     0.0,
+     "prev_present"
+    ],
+    [
+     0.0,
+     "count_affcol==3"
+    ]
+   ]
+  },
+  {
+   "game": "s5i5",
+   "key": "('T4', 'appeared', 5)",
+   "a": "('click', 'T3')",
+   "n_trig": 7,
+   "n_train": 4,
+   "n_hold": 3,
+   "train_pos": 1,
+   "rule": "C1",
+   "atom": "d_aff_tgt<25",
+   "bf": 3.06,
+   "top3": [
+    [
+     3.06,
+     "d_aff_tgt<25"
+    ],
+    [
+     3.06,
+     "prev_a==('click', 'T2')"
+    ],
+    [
+     1.36,
+     "d_aff_tgt<26.5"
+    ]
+   ],
+   "hold_pos": 3,
+   "hold_neg": 0,
+   "hold_abstain": 0,
+   "definite_misses": 2,
+   "both_sides": false,
+   "verdict": "FAILS"
+  },
+  {
+   "game": "s5i5",
+   "key": "('T23', 'moved', 1)",
+   "a": "('click', 'T3')",
+   "n_trig": 7,
+   "rule": "INSUFFICIENT"
+  },
+  {
+   "game": "s5i5",
+   "key": "('T4', 'vanished', 4)",
+   "a": "('click', 'T3')",
+   "n_trig": 7,
+   "n_train": 4,
+   "n_hold": 3,
+   "train_pos": 1,
+   "rule": "C1",
+   "atom": "d_aff_tgt<25",
+   "bf": 3.06,
+   "top3": [
+    [
+     3.06,
+     "d_aff_tgt<25"
+    ],
+    [
+     3.06,
+     "prev_a==('click', 'T2')"
+    ],
+    [
+     1.36,
+     "d_aff_tgt<26.5"
+    ]
+   ],
+   "hold_pos": 3,
+   "hold_neg": 0,
+   "hold_abstain": 0,
+   "definite_misses": 3,
+   "both_sides": false,
+   "verdict": "FAILS"
+  },
+  {
+   "game": "s5i5",
+   "key": "('T9', 'appeared', 3)",
+   "a": "('click', 'T5')",
+   "n_trig": 4,
+   "rule": "INSUFFICIENT"
+  },
+  {
+   "game": "s5i5",
+   "key": "('T29', 'vanished', 4)",
+   "a": "('click', 'T5')",
+   "n_trig": 4,
+   "rule": "INSUFFICIENT"
+  },
+  {
+   "game": "s5i5",
+   "key": "('T4', 'vanished', 5)",
+   "a": "('click', 'T7')",
+   "n_trig": 4,
+   "rule": "INSUFFICIENT"
+  },
+  {
+   "game": "s5i5",
+   "key": "('T4', 'appeared', 4)",
+   "a": "('click', 'T7')",
+   "n_trig": 4,
+   "rule": "INSUFFICIENT"
+  },
+  {
+   "game": "s5i5",
+   "key": "('T29', 'appeared', 5)",
+   "a": "('click', 'T2')",
+   "n_trig": 5,
+   "n_train": 3,
+   "n_hold": 2,
+   "train_pos": 1,
+   "rule": "U",
+   "atom": null,
+   "bf": null,
+   "top3": [
+    [
+     1.69,
+     "d_aff_tgt<23"
+    ],
+    [
+     1.69,
+     "prev_a==('click', 'T1')"
+    ],
+    [
+     0.0,
+     "prev_present"
+    ]
+   ]
+  },
+  {
+   "game": "su15",
+   "key": "('T27', 'appeared', 0)",
+   "a": "('click', 'T6')",
+   "n_trig": 32,
+   "n_train": 19,
+   "n_hold": 13,
+   "train_pos": 2,
+   "rule": "C1",
+   "atom": "count_affcol<21.5",
+   "bf": 15.82,
+   "top3": [
+    [
+     15.82,
+     "count_affcol<21.5"
+    ],
+    [
+     15.82,
+     "count_affcol==21"
+    ],
+    [
+     10.3,
+     "prev_a==('click', 'T5')"
+    ]
+   ],
+   "hold_pos": 0,
+   "hold_neg": 13,
+   "hold_abstain": 0,
+   "definite_misses": 0,
+   "both_sides": false,
+   "verdict": "UNTESTED"
+  },
+  {
+   "game": "su15",
+   "key": "('T7', 'vanished', 2)",
+   "a": "('click', 'T6')",
+   "n_trig": 32,
+   "n_train": 19,
+   "n_hold": 13,
+   "train_pos": 1,
+   "rule": "C1",
+   "atom": "count_affcol==2",
+   "bf": 12.93,
+   "top3": [
+    [
+     12.93,
+     "count_affcol==2"
+    ],
+    [
+     12.93,
+     "d_aff_tgt==12"
+    ],
+    [
+     12.93,
+     "prev_a==('click', 'T5')"
+    ]
+   ],
+   "hold_pos": 0,
+   "hold_neg": 13,
+   "hold_abstain": 0,
+   "definite_misses": 0,
+   "both_sides": false,
+   "verdict": "UNTESTED"
+  },
+  {
+   "game": "su15",
+   "key": "('T6', 'moved', 1)",
+   "a": "('click', 'T6')",
+   "n_trig": 32,
+   "n_train": 19,
+   "n_hold": 13,
+   "train_pos": 4,
+   "rule": "C1",
+   "atom": "prev_posy<60.5",
+   "bf": 16.46,
+   "top3": [
+    [
+     16.46,
+     "prev_posy<60.5"
+    ],
+    [
+     10.84,
+     "prev_posy<59.5"
+    ],
+    [
+     10.84,
+     "prev_posy==59"
+    ]
+   ],
+   "hold_pos": 0,
+   "hold_neg": 13,
+   "hold_abstain": 0,
+   "definite_misses": 0,
+   "both_sides": false,
+   "verdict": "UNTESTED"
+  },
+  {
+   "game": "su15",
+   "key": "('T28', 'moved', 2)",
+   "a": "('click', 'T6')",
+   "n_trig": 32,
+   "n_train": 19,
+   "n_hold": 13,
+   "train_pos": 2,
+   "rule": "C1",
+   "atom": "prev_posy<52",
+   "bf": 15.82,
+   "top3": [
+    [
+     15.82,
+     "prev_posy<52"
+    ],
+    [
+     15.82,
+     "prev_posy==51"
+    ],
+    [
+     15.82,
+     "count_affcol<21.5"
+    ]
+   ],
+   "hold_pos": 0,
+   "hold_neg": 13,
+   "hold_abstain": 0,
+   "definite_misses": 0,
+   "both_sides": false,
+   "verdict": "UNTESTED"
+  },
+  {
+   "game": "su15",
+   "key": "('T6', 'moved', 2)",
+   "a": "('click', 'T20')",
+   "n_trig": 7,
+   "n_train": 4,
+   "n_hold": 3,
+   "train_pos": 1,
+   "rule": "C1",
+   "atom": "d_aff_tgt==36",
+   "bf": 3.06,
+   "top3": [
+    [
+     3.06,
+     "d_aff_tgt==36"
+    ],
+    [
+     3.06,
+     "prev_a==('click', 'T19')"
+    ],
+    [
+     1.36,
+     "prev_posy==61"
+    ]
+   ],
+   "hold_pos": 0,
+   "hold_neg": 3,
+   "hold_abstain": 0,
+   "definite_misses": 0,
+   "both_sides": false,
+   "verdict": "UNTESTED"
+  },
+  {
+   "game": "su15",
+   "key": "('T28', 'vanished', 0)",
+   "a": "('click', 'T20')",
+   "n_trig": 7,
+   "n_train": 4,
+   "n_hold": 3,
+   "train_pos": 1,
+   "rule": "C1",
+   "atom": "prev_a==('click', 'T19')",
+   "bf": 3.06,
+   "top3": [
+    [
+     3.06,
+     "prev_a==('click', 'T19')"
+    ],
+    [
+     0.0,
+     "prev_present"
+    ],
+    [
+     0.0,
+     "count_affcol==22"
+    ]
+   ],
+   "hold_pos": 0,
+   "hold_neg": 3,
+   "hold_abstain": 0,
+   "definite_misses": 0,
+   "both_sides": false,
+   "verdict": "UNTESTED"
+  },
+  {
+   "game": "su15",
+   "key": "('T29', 'appeared', 6)",
+   "a": "('click', 'T20')",
+   "n_trig": 7,
+   "n_train": 4,
+   "n_hold": 3,
+   "train_pos": 1,
+   "rule": "C1",
+   "atom": "d_aff_tgt<24.5",
+   "bf": 3.35,
+   "top3": [
+    [
+     3.35,
+     "d_aff_tgt<24.5"
+    ],
+    [
+     3.06,
+     "prev_a==('click', 'T19')"
+    ],
+    [
+     0.0,
+     "count_affcol==1"
+    ]
+   ],
+   "hold_pos": 2,
+   "hold_neg": 1,
+   "hold_abstain": 0,
+   "definite_misses": 2,
+   "both_sides": true,
+   "verdict": "FAILS"
+  },
+  {
+   "game": "su15",
+   "key": "('T6', 'size', 1)",
+   "a": "('click', 'T6')",
+   "n_trig": 32,
+   "n_train": 19,
+   "n_hold": 13,
+   "train_pos": 2,
+   "rule": "C2",
+   "atom": "prev_a==('click', 'T5') AND prev_a==('click', 'T6')",
+   "bf": 10.09,
+   "top3": [
+    [
+     6.31,
+     "prev_a==('click', 'T5')"
+    ],
+    [
+     6.04,
+     "prev_size==9"
+    ],
+    [
+     2.32,
+     "prev_a==('click', 'T6')"
+    ]
+   ],
+   "hold_pos": 0,
+   "hold_neg": 13,
+   "hold_abstain": 0,
+   "definite_misses": 0,
+   "both_sides": false,
+   "verdict": "UNTESTED"
+  },
+  {
+   "game": "su15",
+   "key": "('T6', 'moved', 0)",
+   "a": "('click', 'T6')",
+   "n_trig": 32,
+   "n_train": 19,
+   "n_hold": 13,
+   "train_pos": 14,
+   "rule": "C1",
+   "atom": "prev_posy==61",
+   "bf": 7.95,
+   "top3": [
+    [
+     7.95,
+     "prev_posy==61"
+    ],
+    [
+     1.25,
+     "prev_a==('click', 'T6')"
+    ],
+    [
+     0.0,
+     "count_affcol==2"
+    ]
+   ],
+   "hold_pos": 13,
+   "hold_neg": 0,
+   "hold_abstain": 0,
+   "definite_misses": 13,
+   "both_sides": false,
+   "verdict": "FAILS"
+  },
+  {
+   "game": "tr87",
+   "key": "('T60', 'moved', 3)",
+   "a": "('act', 1)",
+   "n_trig": 21,
+   "n_train": 12,
+   "n_hold": 9,
+   "train_pos": 2,
+   "rule": "C1",
+   "atom": "prev_posy<54",
+   "bf": 12.03,
+   "top3": [
+    [
+     12.03,
+     "prev_posy<54"
+    ],
+    [
+     12.03,
+     "prev_posy==53"
+    ],
+    [
+     12.03,
+     "d_aff_mov==14"
+    ]
+   ],
+   "hold_pos": 0,
+   "hold_neg": 9,
+   "hold_abstain": 0,
+   "definite_misses": 0,
+   "both_sides": false,
+   "verdict": "UNTESTED"
+  },
+  {
+   "game": "tr87",
+   "key": "('T61', 'moved', 3)",
+   "a": "('act', 1)",
+   "n_trig": 21,
+   "n_train": 12,
+   "n_hold": 9,
+   "train_pos": 3,
+   "rule": "C1",
+   "atom": "d_aff_mov==7",
+   "bf": 9.04,
+   "top3": [
+    [
+     9.04,
+     "d_aff_mov==7"
+    ],
+    [
+     9.04,
+     "prev_a==('act', 4)"
+    ],
+    [
+     4.64,
+     "count_affcol<24.5"
+    ]
+   ],
+   "hold_pos": 0,
+   "hold_neg": 9,
+   "hold_abstain": 0,
+   "definite_misses": 1,
+   "both_sides": false,
+   "verdict": "FAILS"
+  },
+  {
+   "game": "tr87",
+   "key": "('T30', 'size', 0)",
+   "a": "('act', 1)",
+   "n_trig": 21,
+   "n_train": 12,
+   "n_hold": 9,
+   "train_pos": 4,
+   "rule": "C1",
+   "atom": "d_aff_mov<13.5",
+   "bf": 6.61,
+   "top3": [
+    [
+     6.61,
+     "d_aff_mov<13.5"
+    ],
+    [
+     6.61,
+     "d_aff_mov==13"
+    ],
+    [
+     6.61,
+     "prev_size<14.5"
+    ]
+   ],
+   "hold_pos": 1,
+   "hold_neg": 8,
+   "hold_abstain": 0,
+   "definite_misses": 1,
+   "both_sides": true,
+   "verdict": "FAILS"
+  },
+  {
+   "game": "tr87",
+   "key": "('T63', 'appeared', 0)",
+   "a": "('act', 1)",
+   "n_trig": 21,
+   "n_train": 12,
+   "n_hold": 9,
+   "train_pos": 3,
+   "rule": "C1",
+   "atom": "prev_a==('act', 4)",
+   "bf": 9.04,
+   "top3": [
+    [
+     9.04,
+     "prev_a==('act', 4)"
+    ],
+    [
+     4.91,
+     "d_aff_mov<9.5"
+    ],
+    [
+     4.91,
+     "d_aff_mov==9"
+    ]
+   ],
+   "hold_pos": 0,
+   "hold_neg": 9,
+   "hold_abstain": 0,
+   "definite_misses": 1,
+   "both_sides": false,
+   "verdict": "FAILS"
+  },
+  {
+   "game": "tr87",
+   "key": "('T60', 'vanished', 2)",
+   "a": "('act', 1)",
+   "n_trig": 21,
+   "n_train": 12,
+   "n_hold": 9,
+   "train_pos": 2,
+   "rule": "C1",
+   "atom": "d_aff_mov==14",
+   "bf": 12.03,
+   "top3": [
+    [
+     12.03,
+     "d_aff_mov==14"
+    ],
+    [
+     12.03,
+     "prev_a==('act', 4)"
+    ],
+    [
+     6.3,
+     "phase4==0"
+    ]
+   ],
+   "hold_pos": 0,
+   "hold_neg": 9,
+   "hold_abstain": 0,
+   "definite_misses": 0,
+   "both_sides": false,
+   "verdict": "UNTESTED"
+  },
+  {
+   "game": "tr87",
+   "key": "('T60', 'vanished', 0)",
+   "a": "('act', 2)",
+   "n_trig": 16,
+   "n_train": 9,
+   "n_hold": 7,
+   "train_pos": 2,
+   "rule": "C1",
+   "atom": "d_aff_mov==14",
+   "bf": 9.79,
+   "top3": [
+    [
+     9.79,
+     "d_aff_mov==14"
+    ],
+    [
+     7.37,
+     "phase4==1"
+    ],
+    [
+     5.57,
+     "prev_a==('act', 1)"
+    ]
+   ],
+   "hold_pos": 0,
+   "hold_neg": 7,
+   "hold_abstain": 0,
+   "definite_misses": 0,
+   "both_sides": false,
+   "verdict": "UNTESTED"
+  },
+  {
+   "game": "tr87",
+   "key": "('T60', 'size', 0)",
+   "a": "('act', 2)",
+   "n_trig": 16,
+   "n_train": 9,
+   "n_hold": 7,
+   "train_pos": 2,
+   "rule": "C1",
+   "atom": "d_aff_mov==14",
+   "bf": 9.79,
+   "top3": [
+    [
+     9.79,
+     "d_aff_mov==14"
+    ],
+    [
+     7.37,
+     "phase4==1"
+    ],
+    [
+     5.57,
+     "prev_a==('act', 1)"
+    ]
+   ],
+   "hold_pos": 0,
+   "hold_neg": 7,
+   "hold_abstain": 0,
+   "definite_misses": 0,
+   "both_sides": false,
+   "verdict": "UNTESTED"
+  },
+  {
+   "game": "tr87",
+   "key": "('T60', 'moved', 4)",
+   "a": "('act', 2)",
+   "n_trig": 16,
+   "n_train": 9,
+   "n_hold": 7,
+   "train_pos": 2,
+   "rule": "C1",
+   "atom": "prev_posy<54.5",
+   "bf": 9.79,
+   "top3": [
+    [
+     9.79,
+     "prev_posy<54.5"
+    ],
+    [
+     9.79,
+     "prev_posy==54"
+    ],
+    [
+     9.79,
+     "d_aff_mov==14"
+    ]
+   ],
+   "hold_pos": 7,
+   "hold_neg": 0,
+   "hold_abstain": 0,
+   "definite_misses": 7,
+   "both_sides": false,
+   "verdict": "FAILS"
+  },
+  {
+   "game": "tr87",
+   "key": "('T42', 'moved', 4)",
+   "a": "('act', 3)",
+   "n_trig": 81,
+   "n_train": 48,
+   "n_hold": 33,
+   "train_pos": 12,
+   "rule": "C1",
+   "atom": "d_aff_mov==19",
+   "bf": 26.8,
+   "top3": [
+    [
+     26.8,
+     "d_aff_mov==19"
+    ],
+    [
+     10.23,
+     "d_aff_mov==18"
+    ],
+    [
+     9.49,
+     "prev_a==('act', 2)"
+    ]
+   ],
+   "hold_pos": 1,
+   "hold_neg": 32,
+   "hold_abstain": 0,
+   "definite_misses": 5,
+   "both_sides": true,
+   "verdict": "FAILS"
+  },
+  {
+   "game": "tr87",
+   "key": "('T40', 'moved', 4)",
+   "a": "('act', 3)",
+   "n_trig": 81,
+   "n_train": 48,
+   "n_hold": 33,
+   "train_pos": 12,
+   "rule": "C1",
+   "atom": "d_aff_mov==18",
+   "bf": 26.8,
+   "top3": [
+    [
+     26.8,
+     "d_aff_mov==18"
+    ],
+    [
+     10.23,
+     "d_aff_mov==19"
+    ],
+    [
+     9.49,
+     "prev_a==('act', 2)"
+    ]
+   ],
+   "hold_pos": 1,
+   "hold_neg": 32,
+   "hold_abstain": 0,
+   "definite_misses": 5,
+   "both_sides": true,
+   "verdict": "FAILS"
+  },
+  {
+   "game": "sk48",
+   "key": "('T26', 'moved', 2)",
+   "a": "('act', 1)",
+   "n_trig": 19,
+   "rule": "INSUFFICIENT"
+  },
+  {
+   "game": "sk48",
+   "key": "('T12', 'moved', 2)",
+   "a": "('act', 1)",
+   "n_trig": 19,
+   "n_train": 11,
+   "n_hold": 8,
+   "train_pos": 7,
+   "rule": "C1",
+   "atom": "d_aff_mov<52.5",
+   "bf": 8.12,
+   "top3": [
+    [
+     8.12,
+     "d_aff_mov<52.5"
+    ],
+    [
+     5.54,
+     "d_aff_mov<47"
+    ],
+    [
+     3.6,
+     "d_aff_mov<41"
+    ]
+   ],
+   "hold_pos": 3,
+   "hold_neg": 5,
+   "hold_abstain": 0,
+   "definite_misses": 1,
+   "both_sides": true,
+   "verdict": "FAILS"
+  },
+  {
+   "game": "sk48",
+   "key": "('T27', 'moved', 2)",
+   "a": "('act', 1)",
+   "n_trig": 19,
+   "n_train": 11,
+   "n_hold": 8,
+   "train_pos": 5,
+   "rule": "C1",
+   "atom": "d_aff_mov<36.5",
+   "bf": 5.3,
+   "top3": [
+    [
+     5.3,
+     "d_aff_mov<36.5"
+    ],
+    [
+     3.59,
+     "prev_a==('click', 'T4')"
+    ],
+    [
+     3.59,
+     "prev_posy==33"
+    ]
+   ],
+   "hold_pos": 8,
+   "hold_neg": 0,
+   "hold_abstain": 0,
+   "definite_misses": 8,
+   "both_sides": false,
+   "verdict": "FAILS"
+  },
+  {
+   "game": "sk48",
+   "key": "('T19', 'vanished', 3)",
+   "a": "('act', 1)",
+   "n_trig": 19,
+   "n_train": 11,
+   "n_hold": 8,
+   "train_pos": 3,
+   "rule": "C1",
+   "atom": "prev_a==('click', 'T4')",
+   "bf": 8.3,
+   "top3": [
+    [
+     8.3,
+     "prev_a==('click', 'T4')"
+    ],
+    [
+     6.15,
+     "d_aff_mov<39.5"
+    ],
+    [
+     3.92,
+     "d_aff_mov==42"
+    ]
+   ],
+   "hold_pos": 0,
+   "hold_neg": 8,
+   "hold_abstain": 0,
+   "definite_misses": 0,
+   "both_sides": false,
+   "verdict": "UNTESTED"
+  },
+  {
+   "game": "sk48",
+   "key": "('T19', 'moved', 2)",
+   "a": "('act', 1)",
+   "n_trig": 19,
+   "n_train": 11,
+   "n_hold": 8,
+   "train_pos": 7,
+   "rule": "U",
+   "atom": null,
+   "bf": null,
+   "top3": [
+    [
+     0.0,
+     "count_affcol==5"
+    ],
+    [
+     -0.56,
+     "prev_posy<28.5"
+    ],
+    [
+     -0.56,
+     "prev_posy==28"
+    ]
+   ]
+  },
+  {
+   "game": "sk48",
+   "key": "('T23', 'appeared', 2)",
+   "a": "('act', 1)",
+   "n_trig": 19,
+   "n_train": 11,
+   "n_hold": 8,
+   "train_pos": 2,
+   "rule": "C1",
+   "atom": "prev_a==('click', 'T4')",
+   "bf": 6.2,
+   "top3": [
+    [
+     6.2,
+     "prev_a==('click', 'T4')"
+    ],
+    [
+     4.15,
+     "d_aff_mov<33"
+    ],
+    [
+     2.07,
+     "d_aff_mov==34"
+    ]
+   ],
+   "hold_pos": 0,
+   "hold_neg": 8,
+   "hold_abstain": 0,
+   "definite_misses": 0,
+   "both_sides": false,
+   "verdict": "UNTESTED"
+  },
+  {
+   "game": "sk48",
+   "key": "('T4', 'moved', 2)",
+   "a": "('act', 1)",
+   "n_trig": 19,
+   "n_train": 11,
+   "n_hold": 8,
+   "train_pos": 7,
+   "rule": "C1",
+   "atom": "d_aff_mov<52.5",
+   "bf": 8.12,
+   "top3": [
+    [
+     8.12,
+     "d_aff_mov<52.5"
+    ],
+    [
+     5.54,
+     "d_aff_mov<47"
+    ],
+    [
+     3.6,
+     "d_aff_mov<41"
+    ]
+   ],
+   "hold_pos": 3,
+   "hold_neg": 5,
+   "hold_abstain": 0,
+   "definite_misses": 1,
+   "both_sides": true,
+   "verdict": "FAILS"
+  },
+  {
+   "game": "sk48",
+   "key": "('T29', 'moved', 2)",
+   "a": "('act', 1)",
+   "n_trig": 19,
+   "rule": "INSUFFICIENT"
+  },
+  {
+   "game": "sk48",
+   "key": "('T24', 'moved', 2)",
+   "a": "('act', 1)",
+   "n_trig": 19,
+   "n_train": 11,
+   "n_hold": 8,
+   "train_pos": 3,
+   "rule": "C1",
+   "atom": "prev_posy==39",
+   "bf": 11.11,
+   "top3": [
+    [
+     11.11,
+     "prev_posy==39"
+    ],
+    [
+     11.11,
+     "d_aff_mov<29.5"
+    ],
+    [
+     8.6,
+     "d_aff_mov<30.5"
+    ]
+   ],
+   "hold_pos": 0,
+   "hold_neg": 8,
+   "hold_abstain": 0,
+   "definite_misses": 0,
+   "both_sides": false,
+   "verdict": "UNTESTED"
+  },
+  {
+   "game": "sk48",
+   "key": "('T23', 'moved', 1)",
+   "a": "('act', 2)",
+   "n_trig": 6,
+   "n_train": 3,
+   "n_hold": 3,
+   "train_pos": 2,
+   "rule": "U",
+   "atom": null,
+   "bf": null,
+   "top3": [
+    [
+     2.38,
+     "prev_posy==36"
+    ],
+    [
+     2.38,
+     "d_aff_mov==35"
+    ],
+    [
+     0.08,
+     "count_affcol<4.5"
+    ]
+   ]
+  },
+  {
+   "game": "sk48",
+   "key": "('T19', 'appeared', 3)",
+   "a": "('act', 2)",
+   "n_trig": 6,
+   "n_train": 3,
+   "n_hold": 3,
+   "train_pos": 2,
+   "rule": "U",
+   "atom": null,
+   "bf": null,
+   "top3": [
+    [
+     2.38,
+     "d_aff_mov==43"
+    ],
+    [
+     0.08,
+     "count_affcol<4.5"
+    ],
+    [
+     0.0,
+     "prev_present"
+    ]
+   ]
+  },
+  {
+   "game": "sk48",
+   "key": "('T19', 'vanished', 2)",
+   "a": "('act', 2)",
+   "n_trig": 6,
+   "n_train": 3,
+   "n_hold": 3,
+   "train_pos": 2,
+   "rule": "U",
+   "atom": null,
+   "bf": null,
+   "top3": [
+    [
+     2.38,
+     "d_aff_mov==43"
+    ],
+    [
+     0.08,
+     "count_affcol<4.5"
+    ],
+    [
+     0.0,
+     "prev_present"
+    ]
+   ]
+  },
+  {
+   "game": "sk48",
+   "key": "('T21', 'vanished', 2)",
+   "a": "('act', 3)",
+   "n_trig": 4,
+   "rule": "INSUFFICIENT"
+  },
+  {
+   "game": "sk48",
+   "key": "('T30', 'vanished', 0)",
+   "a": "('act', 3)",
+   "n_trig": 4,
+   "rule": "INSUFFICIENT"
+  },
+  {
+   "game": "bp35",
+   "key": "('T191', 'appeared', 0)",
+   "a": "('act', 3)",
+   "n_trig": 3,
+   "rule": "INSUFFICIENT"
+  },
+  {
+   "game": "bp35",
+   "key": "('T3', 'appeared', 5)",
+   "a": "('act', 3)",
+   "n_trig": 3,
+   "rule": "INSUFFICIENT"
+  },
+  {
+   "game": "bp35",
+   "key": "('T191', 'size', 0)",
+   "a": "('act', 4)",
+   "n_trig": 43,
+   "n_train": 25,
+   "n_hold": 18,
+   "train_pos": 7,
+   "rule": "C1",
+   "atom": "d_aff_mov==32",
+   "bf": 17.38,
+   "top3": [
+    [
+     17.38,
+     "d_aff_mov==32"
+    ],
+    [
+     12.64,
+     "d_aff_mov<36"
+    ],
+    [
+     10.94,
+     "d_aff_mov<40.5"
+    ]
+   ],
+   "hold_pos": 0,
+   "hold_neg": 15,
+   "hold_abstain": 3,
+   "definite_misses": 0,
+   "both_sides": false,
+   "verdict": "UNTESTED"
+  },
+  {
+   "game": "bp35",
+   "key": "('T12', 'moved', 3)",
+   "a": "('act', 4)",
+   "n_trig": 43,
+   "n_train": 25,
+   "n_hold": 18,
+   "train_pos": 3,
+   "rule": "C1",
+   "atom": "prev_a==('act', 3)",
+   "bf": 15.51,
+   "top3": [
+    [
+     15.51,
+     "prev_a==('act', 3)"
+    ],
+    [
+     10.5,
+     "d_aff_mov==53"
+    ],
+    [
+     8.3,
+     "d_aff_mov<6"
+    ]
+   ],
+   "hold_pos": 0,
+   "hold_neg": 18,
+   "hold_abstain": 0,
+   "definite_misses": 0,
+   "both_sides": false,
+   "verdict": "UNTESTED"
+  },
+  {
+   "game": "bp35",
+   "key": "('T191', 'moved', 0)",
+   "a": "('act', 7)",
+   "n_trig": 5,
+   "n_train": 3,
+   "n_hold": 2,
+   "train_pos": 3,
+   "rule": "U",
+   "atom": null,
+   "bf": null,
+   "top3": [
+    [
+     0.0,
+     "prev_posy==63"
+    ],
+    [
+     0.0,
+     "count_affcol==1"
+    ],
+    [
+     -2.22,
+     "d_aff_mov<43.5"
+    ]
+   ]
+  },
+  {
+   "game": "bp35",
+   "key": "('T3', 'moved', 0)",
+   "a": "('act', 7)",
+   "n_trig": 5,
+   "n_train": 3,
+   "n_hold": 2,
+   "train_pos": 3,
+   "rule": "U",
+   "atom": null,
+   "bf": null,
+   "top3": [
+    [
+     0.0,
+     "prev_posy==63"
+    ],
+    [
+     0.0,
+     "count_affcol==1"
+    ],
+    [
+     -2.22,
+     "d_aff_mov<11.5"
+    ]
+   ]
+  },
+  {
+   "game": "bp35",
+   "key": "('T191', 'appeared', 2)",
+   "a": "('click', 'T4')",
+   "n_trig": 7,
+   "rule": "INSUFFICIENT"
+  },
+  {
+   "game": "ls20",
+   "key": "('T1', 'moved', 0)",
+   "a": "('act', 4)",
+   "n_trig": 52,
+   "n_train": 31,
+   "n_hold": 21,
+   "train_pos": 3,
+   "rule": "C1",
+   "atom": "count_affcol<1.5",
+   "bf": 14.6,
+   "top3": [
+    [
+     14.6,
+     "count_affcol<1.5"
+    ],
+    [
+     14.6,
+     "phase43==0"
+    ],
+    [
+     12.29,
+     "count_affcol==3"
+    ]
+   ],
+   "hold_pos": 0,
+   "hold_neg": 21,
+   "hold_abstain": 0,
+   "definite_misses": 0,
+   "both_sides": false,
+   "verdict": "UNTESTED"
+  },
+  {
+   "game": "ls20",
+   "key": "('T16', 'vanished', 6)",
+   "a": "('act', 2)",
+   "n_trig": 16,
+   "n_train": 9,
+   "n_hold": 7,
+   "train_pos": 1,
+   "rule": "C1",
+   "atom": "d_aff_mov<32",
+   "bf": 10.05,
+   "top3": [
+    [
+     10.05,
+     "d_aff_mov<32"
+    ],
+    [
+     10.05,
+     "phase43==42"
+    ],
+    [
+     5.99,
+     "d_aff_mov<37.5"
+    ]
+   ],
+   "hold_pos": 3,
+   "hold_neg": 4,
+   "hold_abstain": 0,
+   "definite_misses": 3,
+   "both_sides": true,
+   "verdict": "FAILS"
+  },
+  {
+   "game": "ls20",
+   "key": "('T24', 'appeared', 1)",
+   "a": "('act', 3)",
+   "n_trig": 73,
+   "n_train": 43,
+   "n_hold": 30,
+   "train_pos": 1,
+   "rule": "C1",
+   "atom": "d_aff_mov<30",
+   "bf": 19.63,
+   "top3": [
+    [
+     19.63,
+     "d_aff_mov<30"
+    ],
+    [
+     19.37,
+     "phase43==0"
+    ],
+    [
+     17.95,
+     "d_aff_mov==32"
+    ]
+   ],
+   "hold_pos": 1,
+   "hold_neg": 29,
+   "hold_abstain": 0,
+   "definite_misses": 1,
+   "both_sides": true,
+   "verdict": "FAILS"
+  }
+ ]
+}

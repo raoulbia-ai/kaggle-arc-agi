@@ -1,0 +1,82 @@
+{
+ "actions": 217,
+ "levels": 0,
+ "deaths": 0,
+ "diverged": null,
+ "replays": 28,
+ "replay_verified_frames": 21,
+ "validated_n": 0,
+ "conditional_n": 0,
+ "validated": [],
+ "families": {
+  "('c', 12)": {
+   "sig": [
+    "c",
+    12
+   ],
+   "n_states": 3,
+   "inert": false,
+   "events": {}
+  },
+  "('c', 0)": {
+   "sig": [
+    "c",
+    0
+   ],
+   "n_states": 3,
+   "inert": false,
+   "events": {}
+  },
+  "('c', 2)": {
+   "sig": [
+    "c",
+    2
+   ],
+   "n_states": 3,
+   "inert": false,
+   "events": {}
+  },
+  "('c', 8)": {
+   "sig": [
+    "c",
+    8
+   ],
+   "n_states": 3,
+   "inert": false,
+   "events": {}
+  },
+  "('c', 4)": {
+   "sig": [
+    "c",
+    4
+   ],
+   "n_states": 3,
+   "inert": false,
+   "events": {}
+  },
+  "('c', 9)": {
+   "sig": [
+    "c",
+    9
+   ],
+   "n_states": 3,
+   "inert": false,
+   "events": {}
+  },
+  "('c', 'bg')": {
+   "sig": [
+    "c",
+    "bg"
+   ],
+   "n_states": 3,
+   "inert": false,
+   "events": {}
+  }
+ },
+ "levels_detail": [
+  {
+   "level": 0,
+   "states_tested": 3
+  }
+ ]
+}

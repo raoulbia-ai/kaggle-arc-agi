@@ -1,0 +1,30 @@
+{
+ "s5i5": {
+  "levels": 0,
+  "win_levels": 8,
+  "actions": 200,
+  "score": 0.0,
+  "seconds": 1.5649670290295035,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   200,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   20,
+   89,
+   106,
+   54,
+   162,
+   38,
+   86,
+   83
+  ]
+ }
+}

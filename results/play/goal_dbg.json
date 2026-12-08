@@ -1,0 +1,30 @@
+{
+ "ar25": {
+  "levels": 0,
+  "win_levels": 8,
+  "actions": 600,
+  "score": 0.0,
+  "seconds": 95.91869712702464,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   600,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   32,
+   50,
+   75,
+   37,
+   89,
+   159,
+   233,
+   73
+  ]
+ }
+}

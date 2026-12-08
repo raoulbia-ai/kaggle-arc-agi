@@ -1,0 +1,23 @@
+{
+ "id": "raoulbiagioni/arc-action-economy-v13",
+ "title": "arc-action-economy-v13",
+ "code_file": "arc-action-economy-v13.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": "true",
+ "enable_gpu": "true",
+ "enable_internet": "false",
+ "machine_shape": "NvidiaRtxPro6000",
+ "competition_sources": [
+  "arc-prize-2026-arc-agi-3"
+ ],
+ "dataset_sources": [
+  "driessmit1/arc3-vllm-h100-wheelhouse-v3"
+ ],
+ "model_sources": [
+  "danielhanchen/gpt-oss-120b/Transformers/default/1"
+ ],
+ "kernel_sources": [
+  "andreasbis/aimo-3-utils"
+ ]
+}

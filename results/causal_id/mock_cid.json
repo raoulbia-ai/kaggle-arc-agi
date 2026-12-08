@@ -1,0 +1,1731 @@
+{
+ "actions": 103,
+ "levels": 0,
+ "deaths": 0,
+ "families": {
+  "('T5', 'appeared', 0)": {
+   "status": "VALIDATED",
+   "disc_trials": 4,
+   "occ_times": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15,
+    17,
+    19,
+    21,
+    23,
+    25,
+    27,
+    29,
+    31,
+    33,
+    35,
+    37,
+    39,
+    41,
+    43,
+    45,
+    47,
+    49,
+    51,
+    53,
+    55,
+    57,
+    59,
+    61,
+    63,
+    65,
+    67,
+    69,
+    71,
+    73,
+    75,
+    77,
+    79
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "act",
+      1
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      1
+     ],
+     "abs": [
+      2,
+      4
+     ],
+     "logw": -4.663,
+     "alive": false
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      2,
+      4
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -4.557,
+     "alive": false
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      2,
+      4
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -3.401,
+     "alive": false
+    },
+    {
+     "form": "PERIODIC",
+     "a": null,
+     "p": 2,
+     "phi": 1,
+     "occ": [
+      50,
+      50
+     ],
+     "abs": [
+      0,
+      49
+     ],
+     "logw": -3.744,
+     "alive": true
+    }
+   ],
+   "validations": [
+    {
+     "cond": "on-phase",
+     "predict": true,
+     "outcome": true
+    },
+    {
+     "cond": "on-phase-2p",
+     "predict": true,
+     "outcome": true
+    },
+    {
+     "cond": "off-phase",
+     "predict": false,
+     "outcome": false
+    },
+    {
+     "cond": "off-phase",
+     "predict": false,
+     "outcome": false
+    }
+   ],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": {
+    "form": "PERIODIC",
+    "a": null,
+    "p": 2,
+    "phi": 1,
+    "occ": [
+     50,
+     50
+    ],
+    "abs": [
+     0,
+     49
+    ],
+    "logw": -3.744,
+    "alive": true
+   }
+  },
+  "('T4', 'moved', 1)": {
+   "status": "LIVE",
+   "disc_trials": 2,
+   "occ_times": [
+    1,
+    2,
+    3,
+    4,
+    9,
+    10,
+    11,
+    12,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    33,
+    34
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "act",
+      1
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      1
+     ],
+     "abs": [
+      2,
+      2
+     ],
+     "logw": -4.113,
+     "alive": false
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      24,
+      49
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -38.698,
+     "alive": false
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      24,
+      103
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -58.183,
+     "alive": true
+    }
+   ],
+   "validations": [],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": null
+  },
+  "('T5', 'vanished', 0)": {
+   "status": "VALIDATED",
+   "disc_trials": 4,
+   "occ_times": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32,
+    34,
+    36,
+    38,
+    40,
+    42,
+    44,
+    46,
+    48,
+    50,
+    52,
+    54,
+    56,
+    58,
+    60,
+    62,
+    64,
+    66,
+    68,
+    70,
+    72,
+    74,
+    76,
+    78,
+    80
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "act",
+      2
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      1
+     ],
+     "abs": [
+      2,
+      4
+     ],
+     "logw": -4.663,
+     "alive": false
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      2,
+      4
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -4.557,
+     "alive": false
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      2,
+      4
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -3.401,
+     "alive": false
+    },
+    {
+     "form": "PERIODIC",
+     "a": null,
+     "p": 2,
+     "phi": 0,
+     "occ": [
+      49,
+      49
+     ],
+     "abs": [
+      0,
+      49
+     ],
+     "logw": -3.726,
+     "alive": true
+    }
+   ],
+   "validations": [
+    {
+     "cond": "on-phase",
+     "predict": true,
+     "outcome": true
+    },
+    {
+     "cond": "on-phase-2p",
+     "predict": true,
+     "outcome": true
+    },
+    {
+     "cond": "off-phase",
+     "predict": false,
+     "outcome": false
+    },
+    {
+     "cond": "off-phase",
+     "predict": false,
+     "outcome": false
+    }
+   ],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": {
+    "form": "PERIODIC",
+    "a": null,
+    "p": 2,
+    "phi": 0,
+    "occ": [
+     49,
+     49
+    ],
+    "abs": [
+     0,
+     49
+    ],
+    "logw": -3.726,
+    "alive": true
+   }
+  },
+  "('T1', 'vanished', 4)": {
+   "status": "LIVE",
+   "disc_trials": 14,
+   "occ_times": [
+    7,
+    30,
+    32,
+    67,
+    69,
+    73,
+    78,
+    81,
+    84,
+    87,
+    92,
+    100,
+    102
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "click",
+      "T3"
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      12,
+      25
+     ],
+     "abs": [
+      0,
+      51
+     ],
+     "logw": -23.393,
+     "alive": true
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      8,
+      32
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -26.38,
+     "alive": true
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      11,
+      46
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -27.164,
+     "alive": false
+    },
+    {
+     "form": "PERIODIC",
+     "a": null,
+     "p": 23,
+     "phi": 7,
+     "occ": [
+      2,
+      3
+     ],
+     "abs": [
+      8,
+      78
+     ],
+     "logw": -29.649,
+     "alive": false
+    }
+   ],
+   "validations": [
+    {
+     "cond": "trigger-novel",
+     "predict": true,
+     "outcome": true
+    },
+    {
+     "cond": "trigger",
+     "predict": true,
+     "outcome": false
+    },
+    {
+     "cond": "on-phase",
+     "predict": true,
+     "outcome": false
+    },
+    {
+     "cond": "trigger-novel",
+     "predict": true,
+     "outcome": false
+    },
+    {
+     "cond": "trigger-novel",
+     "predict": true,
+     "outcome": true
+    },
+    {
+     "cond": "trigger",
+     "predict": true,
+     "outcome": false
+    },
+    {
+     "cond": "trigger-novel",
+     "predict": true,
+     "outcome": false
+    },
+    {
+     "cond": "trigger-novel",
+     "predict": true,
+     "outcome": false
+    },
+    {
+     "cond": "trigger-novel",
+     "predict": true,
+     "outcome": false
+    },
+    {
+     "cond": "trigger-novel",
+     "predict": true,
+     "outcome": true
+    },
+    {
+     "cond": "trigger",
+     "predict": true,
+     "outcome": false
+    },
+    {
+     "cond": "trigger-novel",
+     "predict": true,
+     "outcome": true
+    },
+    {
+     "cond": "trigger",
+     "predict": true,
+     "outcome": false
+    },
+    {
+     "cond": "trigger-novel",
+     "predict": true,
+     "outcome": true
+    },
+    {
+     "cond": "trigger",
+     "predict": true,
+     "outcome": false
+    }
+   ],
+   "persistent": false,
+   "last_cell": [
+    28,
+    28
+   ],
+   "promoted": null
+  },
+  "('T1', 'appeared', 4)": {
+   "status": "LIVE",
+   "disc_trials": 12,
+   "occ_times": [
+    14,
+    31,
+    66,
+    68,
+    70,
+    76,
+    79,
+    82,
+    85,
+    88,
+    93,
+    101,
+    103
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "click",
+      "T3"
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      11,
+      22
+     ],
+     "abs": [
+      0,
+      25
+     ],
+     "logw": -20.382,
+     "alive": true
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      7,
+      23
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -20.79,
+     "alive": true
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      10,
+      37
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -23.306,
+     "alive": true
+    },
+    {
+     "form": "PERIODIC",
+     "a": null,
+     "p": 17,
+     "phi": 14,
+     "occ": [
+      2,
+      5
+     ],
+     "abs": [
+      4,
+      63
+     ],
+     "logw": -21.964,
+     "alive": false
+    }
+   ],
+   "validations": [
+    {
+     "cond": "trigger-novel",
+     "predict": true,
+     "outcome": false
+    },
+    {
+     "cond": "on-phase",
+     "predict": true,
+     "outcome": false
+    },
+    {
+     "cond": "trigger-novel",
+     "predict": true,
+     "outcome": false
+    },
+    {
+     "cond": "on-phase",
+     "predict": true,
+     "outcome": false
+    }
+   ],
+   "persistent": false,
+   "last_cell": [
+    28,
+    28
+   ],
+   "promoted": null
+  }
+ },
+ "eig_log": [
+  {
+   "t": 65,
+   "fam": [
+    "T1",
+    "vanished",
+    4
+   ],
+   "kind": "trigger",
+   "cost": 1,
+   "score": 0.3313
+  },
+  {
+   "t": 66,
+   "fam": [
+    "T1",
+    "vanished",
+    4
+   ],
+   "kind": "trigger",
+   "cost": 1,
+   "score": 0.377
+  },
+  {
+   "t": 67,
+   "fam": [
+    "T1",
+    "vanished",
+    4
+   ],
+   "kind": "trigger",
+   "cost": 1,
+   "score": 0.1805
+  },
+  {
+   "t": 68,
+   "fam": [
+    "T1",
+    "vanished",
+    4
+   ],
+   "kind": "trigger",
+   "cost": 1,
+   "score": 0.2032
+  },
+  {
+   "t": 70,
+   "fam": [
+    "T4",
+    "moved",
+    1
+   ],
+   "kind": "control",
+   "cost": 1,
+   "score": 0.3448
+  },
+  {
+   "t": 71,
+   "fam": [
+    "T4",
+    "moved",
+    1
+   ],
+   "kind": "control",
+   "cost": 1,
+   "score": 0.2859
+  },
+  {
+   "t": 72,
+   "fam": [
+    "T1",
+    "vanished",
+    4
+   ],
+   "kind": "trigger",
+   "cost": 1,
+   "score": 0.2179
+  },
+  {
+   "t": 73,
+   "fam": [
+    "T4",
+    "moved",
+    1
+   ],
+   "kind": "control",
+   "cost": 1,
+   "score": 0.2048
+  },
+  {
+   "t": 74,
+   "fam": [
+    "T4",
+    "moved",
+    1
+   ],
+   "kind": "control",
+   "cost": 1,
+   "score": 0.1423
+  },
+  {
+   "t": 75,
+   "fam": [
+    "T1",
+    "appeared",
+    4
+   ],
+   "kind": "trigger",
+   "cost": 1,
+   "score": 0.1121
+  },
+  {
+   "t": 76,
+   "fam": [
+    "T4",
+    "moved",
+    1
+   ],
+   "kind": "control",
+   "cost": 1,
+   "score": 0.1097
+  },
+  {
+   "t": 79,
+   "fam": [
+    "T4",
+    "moved",
+    1
+   ],
+   "kind": "control",
+   "cost": 1,
+   "score": 0.0865
+  },
+  {
+   "t": 80,
+   "fam": [
+    "T1",
+    "appeared",
+    4
+   ],
+   "kind": "trigger",
+   "cost": 1,
+   "score": 0.0523
+  },
+  {
+   "t": 82,
+   "fam": [
+    "T4",
+    "moved",
+    1
+   ],
+   "kind": "control",
+   "cost": 1,
+   "score": 0.079
+  },
+  {
+   "t": 83,
+   "fam": [
+    "T1",
+    "appeared",
+    4
+   ],
+   "kind": "trigger",
+   "cost": 1,
+   "score": 0.0559
+  },
+  {
+   "t": 85,
+   "fam": [
+    "T4",
+    "moved",
+    1
+   ],
+   "kind": "control",
+   "cost": 1,
+   "score": 0.0934
+  },
+  {
+   "t": 88,
+   "fam": [
+    "T4",
+    "moved",
+    1
+   ],
+   "kind": "control",
+   "cost": 1,
+   "score": 0.242
+  },
+  {
+   "t": 89,
+   "fam": [
+    "T4",
+    "moved",
+    1
+   ],
+   "kind": "control",
+   "cost": 1,
+   "score": 0.1732
+  },
+  {
+   "t": 90,
+   "fam": [
+    "T4",
+    "moved",
+    1
+   ],
+   "kind": "control",
+   "cost": 1,
+   "score": 0.1043
+  }
+ ],
+ "plans": [],
+ "acts": [
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "boot",
+   "t": 1
+  },
+  {
+   "a": [
+    "act",
+    2
+   ],
+   "why": "boot",
+   "t": 2
+  },
+  {
+   "a": [
+    "act",
+    3
+   ],
+   "why": "boot",
+   "t": 3
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "boot",
+   "t": 4
+  },
+  {
+   "a": [
+    "click",
+    "T1"
+   ],
+   "why": "boot",
+   "t": 5
+  },
+  {
+   "a": [
+    "click",
+    "T2"
+   ],
+   "why": "boot",
+   "t": 6
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "boot",
+   "t": 7
+  },
+  {
+   "a": [
+    "click",
+    "T4"
+   ],
+   "why": "boot",
+   "t": 8
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "boot",
+   "t": 9
+  },
+  {
+   "a": [
+    "act",
+    2
+   ],
+   "why": "boot",
+   "t": 10
+  },
+  {
+   "a": [
+    "act",
+    3
+   ],
+   "why": "boot",
+   "t": 11
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "boot",
+   "t": 12
+  },
+  {
+   "a": [
+    "click",
+    "T2"
+   ],
+   "why": "boot",
+   "t": 13
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "boot",
+   "t": 14
+  },
+  {
+   "a": [
+    "click",
+    "T4"
+   ],
+   "why": "boot",
+   "t": 15
+  },
+  {
+   "a": [
+    "act",
+    2
+   ],
+   "why": "validate-pad",
+   "t": 16
+  },
+  {
+   "a": [
+    "act",
+    2
+   ],
+   "why": "validate:('T5', 'appeared', 0):on-phase",
+   "t": 17
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate-pad",
+   "t": 18
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T5', 'appeared', 0):on-phase-2p",
+   "t": 19
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate:('T5', 'appeared', 0):off-phase",
+   "t": 20
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 21
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate:('T5', 'appeared', 0):off-phase",
+   "t": 22
+  },
+  {
+   "a": [
+    "act",
+    3
+   ],
+   "why": "validate-pad",
+   "t": 23
+  },
+  {
+   "a": [
+    "act",
+    3
+   ],
+   "why": "validate:('T5', 'vanished', 0):on-phase",
+   "t": 24
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 25
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate:('T5', 'vanished', 0):on-phase-2p",
+   "t": 26
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate:('T5', 'vanished', 0):off-phase",
+   "t": 27
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 28
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate:('T5', 'vanished', 0):off-phase",
+   "t": 29
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "validate:('T1', 'vanished', 4):trigger-novel",
+   "t": 30
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "validate:('T1', 'vanished', 4):trigger",
+   "t": 31
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "validate:('T1', 'appeared', 4):trigger-novel",
+   "t": 32
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 33
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 34
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 35
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 36
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 37
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 38
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 39
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 40
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 41
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 42
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 43
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 44
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 45
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 46
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 47
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 48
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 49
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 50
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 51
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 52
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate:('T1', 'vanished', 4):on-phase",
+   "t": 53
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 54
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 55
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 56
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 57
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 58
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 59
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 60
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 61
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 62
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 63
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 64
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate:('T1', 'appeared', 4):on-phase",
+   "t": 65
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "trigger:('T1', 'vanished', 4)",
+   "t": 66
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "trigger:('T1', 'vanished', 4)",
+   "t": 67
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "trigger:('T1', 'vanished', 4)",
+   "t": 68
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "trigger:('T1', 'vanished', 4)",
+   "t": 69
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "validate:('T1', 'vanished', 4):trigger-novel",
+   "t": 70
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "control:('T4', 'moved', 1)",
+   "t": 71
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "control:('T4', 'moved', 1)",
+   "t": 72
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "trigger:('T1', 'vanished', 4)",
+   "t": 73
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "control:('T4', 'moved', 1)",
+   "t": 74
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "control:('T4', 'moved', 1)",
+   "t": 75
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "trigger:('T1', 'appeared', 4)",
+   "t": 76
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "control:('T4', 'moved', 1)",
+   "t": 77
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "validate:('T1', 'vanished', 4):trigger-novel",
+   "t": 78
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "validate:('T1', 'vanished', 4):trigger",
+   "t": 79
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "control:('T4', 'moved', 1)",
+   "t": 80
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "trigger:('T1', 'appeared', 4)",
+   "t": 81
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "validate:('T1', 'vanished', 4):trigger-novel",
+   "t": 82
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "control:('T4', 'moved', 1)",
+   "t": 83
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "trigger:('T1', 'appeared', 4)",
+   "t": 84
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "validate:('T1', 'vanished', 4):trigger-novel",
+   "t": 85
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "control:('T4', 'moved', 1)",
+   "t": 86
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "validate:('T1', 'appeared', 4):trigger-novel",
+   "t": 87
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "validate:('T1', 'vanished', 4):trigger-novel",
+   "t": 88
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "control:('T4', 'moved', 1)",
+   "t": 89
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "control:('T4', 'moved', 1)",
+   "t": 90
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "control:('T4', 'moved', 1)",
+   "t": 91
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "validate:('T1', 'vanished', 4):trigger-novel",
+   "t": 92
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "validate:('T1', 'vanished', 4):trigger",
+   "t": 93
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 94
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 95
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 96
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 97
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate-pad",
+   "t": 98
+  },
+  {
+   "a": [
+    "act",
+    1
+   ],
+   "why": "validate:('T1', 'appeared', 4):on-phase",
+   "t": 99
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "validate:('T1', 'vanished', 4):trigger-novel",
+   "t": 100
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "validate:('T1', 'vanished', 4):trigger",
+   "t": 101
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "validate:('T1', 'vanished', 4):trigger-novel",
+   "t": 102
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "validate:('T1', 'vanished', 4):trigger",
+   "t": 103
+  }
+ ],
+ "exhausted": true,
+ "n_signatures": 0
+}

@@ -1,0 +1,60 @@
+{
+ "actions": 8001,
+ "levels": 0,
+ "deaths": 1,
+ "diverged": null,
+ "win": false,
+ "certified_n": 0,
+ "options_n": 2,
+ "levelup_options": 0,
+ "abstract_states": 5,
+ "raw_states": 139,
+ "dup_exp": 175,
+ "total_exp": 264,
+ "compositions": [],
+ "max_comp_depth": 0,
+ "level_actions": [],
+ "classes": {
+  "(1, 1)": "autonomous",
+  "(2, 7)": "persistent+reset-restored",
+  "(7, 2)": "reversible",
+  "(7, 3)": "reversible",
+  "(8, 2)": "reversible",
+  "(8, 3)": "reversible",
+  "(8, 8)": "persistent+reset-restored"
+ },
+ "reexec_frac": 0.031,
+ "deliberate": {
+  "(('D', frozenset({((8, 8), 12, 15)})), 'visit', 12, None)": 146865,
+  "(('D', frozenset({((2, 7), 8, 9)})), 'visit', 8, None)": 146863
+ },
+ "entry_conds": {
+  "10": "((1, 1), 2)"
+ },
+ "options": [
+  {
+   "outcome": "('D', frozenset({((8, 8), 12, 15)}))",
+   "kind": "visit",
+   "tval": 12,
+   "aid": null,
+   "attempts": 0,
+   "successes": 1,
+   "certified": false,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {}
+  },
+  {
+   "outcome": "('D', frozenset({((2, 7), 8, 9)}))",
+   "kind": "visit",
+   "tval": 8,
+   "aid": null,
+   "attempts": 0,
+   "successes": 1,
+   "certified": false,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {}
+  }
+ ]
+}

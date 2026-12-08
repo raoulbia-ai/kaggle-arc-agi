@@ -1,0 +1,32 @@
+{
+ "su15": {
+  "levels": 0,
+  "win_levels": 9,
+  "actions": 200,
+  "score": 0.0,
+  "seconds": 1.6758886580355465,
+  "state": "GameState.GAME_OVER",
+  "level_actions": [
+   200,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   22,
+   42,
+   26,
+   115,
+   36,
+   31,
+   8,
+   40,
+   41
+  ]
+ }
+}

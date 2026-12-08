@@ -1,0 +1,45 @@
+{
+ "stage": "STOPPED_HARM",
+ "events": [
+  "2026-09-12T22:29:06 duck floor submission 56188449: {'ref': '56188449', 'status': 'PENDING', 'score': None}",
+  "2026-09-12T22:29:07 Stage A kernel status RUNNING",
+  "2026-09-13T01:35:11 duck floor submission 56188449: {'ref': '56188449', 'status': 'COMPLETE', 'score': 1.0}",
+  "2026-09-13T05:00:49 Stage A kernel status COMPLETE",
+  "2026-09-13T05:11:11 Stage A outputs pulled (rc=1)",
+  "2026-09-13T05:11:20 Stage A verdict HARM"
+ ],
+ "started": "2026-09-12T22:29:06",
+ "duck_floor": {
+  "ref": "56188449",
+  "status": "COMPLETE",
+  "score": 1.0
+ },
+ "updated": "2026-09-13T05:11:20",
+ "a_status": "COMPLETE",
+ "stage_a": {
+  "verdict": "HARM",
+  "S": -1.589281493256669,
+  "p_improve": 1.0,
+  "p_harm": 4.999750012499375e-05,
+  "logo_min_S": -1.6555015554756969,
+  "T_bundle": 0.0,
+  "C_bundle": 1.589281493256669,
+  "levels_per_pass_delta": -16.25,
+  "validity_gates": {
+   "runs == 75": true,
+   "passes {0,1,2} x 25": true,
+   "every game has 3 passes": true,
+   "no crashed runs": true,
+   "transcripts == 75": true,
+   "banner 'STEP2 GPTOSS ACTIVE: True'": true,
+   "banner 'STEP2 TEXT-ONLY: True'": true
+  },
+  "diagnostics_T": {
+   "responses": 1171,
+   "text_only_stop_rate": 0.07087959009393681,
+   "unknown_tool": 0,
+   "empty_code_calls": 25,
+   "tokens_per_run": 61686.90666666667
+  }
+ }
+}

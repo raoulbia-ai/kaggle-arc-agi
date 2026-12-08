@@ -1,0 +1,253 @@
+{
+ "options": [],
+ "compositions": [],
+ "actions": 2527,
+ "levels": 0,
+ "deaths": 0,
+ "diverged": null,
+ "replays": 223,
+ "replay_verified_frames": 1008,
+ "validated_n": 3,
+ "conditional_n": 3,
+ "validated": [
+  {
+   "sig": [
+    "a",
+    1
+   ],
+   "event": "7 moved -1 0",
+   "rule": {
+    "kind": "cond",
+    "sep": [
+     [
+      "cy7",
+      ">",
+      1.5
+     ]
+    ]
+   },
+   "perm_p": 0.0
+  },
+  {
+   "sig": [
+    "a",
+    3
+   ],
+   "event": "7 moved 0 -1",
+   "rule": {
+    "kind": "cond",
+    "sep": [
+     [
+      "cx7",
+      ">",
+      1.5
+     ]
+    ]
+   },
+   "perm_p": 0.005
+  },
+  {
+   "sig": [
+    "a",
+    4
+   ],
+   "event": "7 moved 1 0",
+   "rule": {
+    "kind": "cond",
+    "sep": [
+     [
+      "cy7",
+      "<=",
+      8.5
+     ]
+    ]
+   },
+   "perm_p": 0.0
+  }
+ ],
+ "families": {
+  "('a', 1)": {
+   "sig": [
+    "a",
+    1
+   ],
+   "n_states": 58,
+   "inert": false,
+   "events": {
+    "7 moved -1 0": {
+     "event": [
+      "7",
+      "moved",
+      "-1",
+      "0"
+     ],
+     "status": "VALIDATED",
+     "n_states": 58,
+     "n_present": 50,
+     "demotions": 0,
+     "perm_p": 0.0,
+     "n_tied": 7,
+     "val": [
+      {
+       "state": "(0, (('a', 4), ('a', 2)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 4), ('a', 3), ('a', 2)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 3), ('a', 4)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 3), ('a', 1), ('a', 4)))",
+       "predicted": true,
+       "ok": true
+      }
+     ],
+     "rule": {
+      "kind": "cond",
+      "sep": [
+       [
+        "cy7",
+        ">",
+        1.5
+       ]
+      ]
+     }
+    }
+   }
+  },
+  "('a', 3)": {
+   "sig": [
+    "a",
+    3
+   ],
+   "n_states": 52,
+   "inert": false,
+   "events": {
+    "7 moved 0 -1": {
+     "event": [
+      "7",
+      "moved",
+      "0",
+      "-1"
+     ],
+     "status": "VALIDATED",
+     "n_states": 52,
+     "n_present": 27,
+     "demotions": 0,
+     "perm_p": 0.005,
+     "n_tied": 7,
+     "val": [
+      {
+       "state": "(0, (('a', 2),))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 4), ('a', 3), ('a', 1)))",
+       "predicted": false,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 4), ('a', 1)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 4), ('a', 3), ('a', 2)))",
+       "predicted": false,
+       "ok": true
+      }
+     ],
+     "rule": {
+      "kind": "cond",
+      "sep": [
+       [
+        "cx7",
+        ">",
+        1.5
+       ]
+      ]
+     }
+    }
+   }
+  },
+  "('a', 4)": {
+   "sig": [
+    "a",
+    4
+   ],
+   "n_states": 54,
+   "inert": false,
+   "events": {
+    "7 moved 1 0": {
+     "event": [
+      "7",
+      "moved",
+      "1",
+      "0"
+     ],
+     "status": "VALIDATED",
+     "n_states": 56,
+     "n_present": 46,
+     "demotions": 0,
+     "perm_p": 0.0,
+     "n_tied": 7,
+     "val": [
+      {
+       "state": "(0, (('a', 4), ('a', 3), ('a', 1)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 4), ('a', 1), ('a', 4)))",
+       "predicted": false,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 3), ('a', 2)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 2), ('a', 4), ('a', 3)))",
+       "predicted": false,
+       "ok": true
+      }
+     ],
+     "rule": {
+      "kind": "cond",
+      "sep": [
+       [
+        "cy7",
+        "<=",
+        8.5
+       ]
+      ]
+     }
+    }
+   }
+  },
+  "('a', 2)": {
+   "sig": [
+    "a",
+    2
+   ],
+   "n_states": 52,
+   "inert": true,
+   "events": {}
+  }
+ },
+ "levels_detail": [
+  {
+   "level": 0,
+   "states_tested": 52
+  }
+ ]
+}

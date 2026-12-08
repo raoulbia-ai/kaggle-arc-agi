@@ -1,0 +1,11 @@
+{
+ "stage": "STOPPED_CANCELLED_QUOTA",
+ "events": [
+  "2026-09-14T07:47:19 pushed raoulbiagioni/taaf-duck-flashnext v2",
+  "2026-09-14T07:52:20 status QUEUED",
+  "2026-09-14T08:30 v2 cancelled by user in the UI; quota reserved for ledger #2"
+ ],
+ "version": 2,
+ "updated": "2026-09-14T07:52:20",
+ "kstatus": "QUEUED"
+}

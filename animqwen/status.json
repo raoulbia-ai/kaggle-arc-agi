@@ -1,0 +1,11 @@
+{
+ "stage": "STOPPED_CANCELLED_QUOTA",
+ "events": [
+  "2026-09-14T07:13:55 pushed raoulbiagioni/taaf-duck-anim-qwen36 v1",
+  "2026-09-14T07:18:55 status QUEUED",
+  "2026-09-14T08:20 cancelled: 2.8 h GPU quota left this week; slot reserved for ledger #2"
+ ],
+ "version": 1,
+ "updated": "2026-09-14T07:18:55",
+ "kstatus": "QUEUED"
+}

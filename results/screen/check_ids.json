@@ -1,0 +1,47 @@
+{
+ "ar25": {
+  "consistency": 0.9767563332462784,
+  "within_1": 0.9937751228226887,
+  "within_2": 0.9959384649623056,
+  "pairs": 34461,
+  "dropped": 0,
+  "frames": 4000,
+  "levels": [
+   0
+  ]
+ },
+ "m0r0": {
+  "consistency": 1.0,
+  "within_1": 1.0,
+  "within_2": 1.0,
+  "pairs": 16000,
+  "dropped": 0,
+  "frames": 4000,
+  "levels": [
+   0
+  ]
+ },
+ "sp80": {
+  "consistency": 0.9967019957154133,
+  "within_1": 0.9933508409230597,
+  "within_2": 0.9967147750884484,
+  "pairs": 35476,
+  "dropped": 0,
+  "frames": 4000,
+  "levels": [
+   0,
+   1
+  ]
+ },
+ "re86": {
+  "consistency": 0.9984286358016846,
+  "within_1": 0.9957661731036942,
+  "within_2": 0.9970072582587058,
+  "pairs": 86549,
+  "dropped": 0,
+  "frames": 4000,
+  "levels": [
+   0
+  ]
+ }
+}

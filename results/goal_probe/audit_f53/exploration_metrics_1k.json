@@ -1,0 +1,320 @@
+[
+ {
+  "file": "cd82-fb555c5d.myagent.e39c7283-4527-47ba-a20c-a89089b62455",
+  "entries": 1001,
+  "levels_completed": 0,
+  "level_marks": [],
+  "win": false,
+  "game_overs": 9,
+  "state_counts": {
+   "NOT_FINISHED": 992,
+   "GAME_OVER": 9
+  },
+  "action_dist": {
+   "0": 1001
+  },
+  "distinct_frames": 152,
+  "change_rate": 0.67,
+  "distinct_click_cells": 0,
+  "top3_stateaction_loop_frac": 0.057,
+  "t0": "2026-08-31T19:15:51.664259+00:00",
+  "t1": "2026-08-31T19:21:15.872501+00:00"
+ },
+ {
+  "file": "cd82-fb555c5d.myagentv0capped.4e409042-8d0a-4e7f-8aa0-c0dd1708ed0a",
+  "entries": 1001,
+  "levels_completed": 0,
+  "level_marks": [],
+  "win": false,
+  "game_overs": 9,
+  "state_counts": {
+   "NOT_FINISHED": 992,
+   "GAME_OVER": 9
+  },
+  "action_dist": {
+   "0": 1001
+  },
+  "distinct_frames": 592,
+  "change_rate": 0.896,
+  "distinct_click_cells": 0,
+  "top3_stateaction_loop_frac": 0.027,
+  "t0": "2026-08-31T19:25:21.065760+00:00",
+  "t1": "2026-08-31T19:28:48.967474+00:00"
+ },
+ {
+  "file": "cd82-fb555c5d.random.80.f7edb756-9579-459d-9e06-f92c1e77bdcb",
+  "entries": 81,
+  "levels_completed": 0,
+  "level_marks": [],
+  "win": false,
+  "game_overs": 0,
+  "state_counts": {
+   "NOT_FINISHED": 81
+  },
+  "action_dist": {
+   "0": 81
+  },
+  "distinct_frames": 69,
+  "change_rate": 0.85,
+  "distinct_click_cells": 0,
+  "top3_stateaction_loop_frac": 0.074,
+  "t0": "2026-08-31T19:15:15.501754+00:00",
+  "t1": "2026-08-31T19:15:22.235246+00:00"
+ },
+ {
+  "file": "dc22-fdcac232.myagent.c889f4f0-b2a6-4f42-a1ef-b2d15a605281",
+  "entries": 1001,
+  "levels_completed": 0,
+  "level_marks": [],
+  "win": false,
+  "game_overs": 7,
+  "state_counts": {
+   "NOT_FINISHED": 994,
+   "GAME_OVER": 7
+  },
+  "action_dist": {
+   "0": 1001
+  },
+  "distinct_frames": 454,
+  "change_rate": 0.846,
+  "distinct_click_cells": 0,
+  "top3_stateaction_loop_frac": 0.019,
+  "t0": "2026-08-31T19:15:51.737294+00:00",
+  "t1": "2026-08-31T19:24:57.978175+00:00"
+ },
+ {
+  "file": "dc22-fdcac232.myagentv0capped.d4adf83c-f9b6-4dec-992b-534a6bb84a84",
+  "entries": 1001,
+  "levels_completed": 0,
+  "level_marks": [],
+  "win": false,
+  "game_overs": 7,
+  "state_counts": {
+   "NOT_FINISHED": 994,
+   "GAME_OVER": 7
+  },
+  "action_dist": {
+   "0": 1001
+  },
+  "distinct_frames": 383,
+  "change_rate": 0.901,
+  "distinct_click_cells": 0,
+  "top3_stateaction_loop_frac": 0.028,
+  "t0": "2026-08-31T19:25:21.075476+00:00",
+  "t1": "2026-08-31T19:28:27.918505+00:00"
+ },
+ {
+  "file": "ft09-0d8bbf25.myagent.3b7b8d79-130e-4328-9b5f-448e55cdebb7",
+  "entries": 1001,
+  "levels_completed": 0,
+  "level_marks": [],
+  "win": false,
+  "game_overs": 2,
+  "state_counts": {
+   "NOT_FINISHED": 999,
+   "GAME_OVER": 2
+  },
+  "action_dist": {
+   "0": 1001
+  },
+  "distinct_frames": 136,
+  "change_rate": 0.154,
+  "distinct_click_cells": 0,
+  "top3_stateaction_loop_frac": 0.203,
+  "t0": "2026-08-31T19:15:51.919331+00:00",
+  "t1": "2026-08-31T19:22:49.932062+00:00"
+ },
+ {
+  "file": "ft09-0d8bbf25.myagentv0capped.64a97dac-79f6-4057-994e-ba2ac37ce1a4",
+  "entries": 1001,
+  "levels_completed": 0,
+  "level_marks": [],
+  "win": false,
+  "game_overs": 4,
+  "state_counts": {
+   "NOT_FINISHED": 997,
+   "GAME_OVER": 4
+  },
+  "action_dist": {
+   "0": 1001
+  },
+  "distinct_frames": 241,
+  "change_rate": 0.284,
+  "distinct_click_cells": 0,
+  "top3_stateaction_loop_frac": 0.109,
+  "t0": "2026-08-31T19:25:21.051262+00:00",
+  "t1": "2026-08-31T19:30:36.658422+00:00"
+ },
+ {
+  "file": "lf52-271a04aa.myagent.0526cc07-0889-4fb8-98d7-238268e758d1",
+  "entries": 1001,
+  "levels_completed": 0,
+  "level_marks": [],
+  "win": false,
+  "game_overs": 15,
+  "state_counts": {
+   "NOT_FINISHED": 986,
+   "GAME_OVER": 15
+  },
+  "action_dist": {
+   "0": 1001
+  },
+  "distinct_frames": 65,
+  "change_rate": 1.0,
+  "distinct_click_cells": 0,
+  "top3_stateaction_loop_frac": 0.048,
+  "t0": "2026-08-31T19:15:51.723206+00:00",
+  "t1": "2026-08-31T19:19:43.531595+00:00"
+ },
+ {
+  "file": "lf52-271a04aa.myagentv0capped.61c84d72-a614-4dac-a0ea-566bf9681d93",
+  "entries": 1001,
+  "levels_completed": 0,
+  "level_marks": [],
+  "win": false,
+  "game_overs": 13,
+  "state_counts": {
+   "NOT_FINISHED": 988,
+   "GAME_OVER": 13
+  },
+  "action_dist": {
+   "0": 1001
+  },
+  "distinct_frames": 262,
+  "change_rate": 1.0,
+  "distinct_click_cells": 0,
+  "top3_stateaction_loop_frac": 0.038,
+  "t0": "2026-08-31T19:25:20.988914+00:00",
+  "t1": "2026-08-31T19:33:34.896563+00:00"
+ },
+ {
+  "file": "sb26-7fbdac44.myagent.7342dc61-8d78-4814-ad56-3a94e9a44269",
+  "entries": 1001,
+  "levels_completed": 0,
+  "level_marks": [],
+  "win": false,
+  "game_overs": 0,
+  "state_counts": {
+   "NOT_FINISHED": 1001
+  },
+  "action_dist": {
+   "0": 1001
+  },
+  "distinct_frames": 4,
+  "change_rate": 0.007,
+  "distinct_click_cells": 0,
+  "top3_stateaction_loop_frac": 0.993,
+  "t0": "2026-08-31T19:15:51.898916+00:00",
+  "t1": "2026-08-31T19:20:36.622721+00:00"
+ },
+ {
+  "file": "sb26-7fbdac44.myagentv0capped.38aa4b54-b4d3-4c0a-b057-ecd3e1a92004",
+  "entries": 1001,
+  "levels_completed": 0,
+  "level_marks": [],
+  "win": false,
+  "game_overs": 5,
+  "state_counts": {
+   "NOT_FINISHED": 996,
+   "GAME_OVER": 5
+  },
+  "action_dist": {
+   "0": 1001
+  },
+  "distinct_frames": 245,
+  "change_rate": 0.734,
+  "distinct_click_cells": 0,
+  "top3_stateaction_loop_frac": 0.114,
+  "t0": "2026-08-31T19:25:21.038355+00:00",
+  "t1": "2026-08-31T19:33:12.198453+00:00"
+ },
+ {
+  "file": "sc25-635fd71a.myagent.bfc01bcd-dfa7-47d0-8fc9-2a62ddc8ad7c",
+  "entries": 1001,
+  "levels_completed": 0,
+  "level_marks": [],
+  "win": false,
+  "game_overs": 17,
+  "state_counts": {
+   "NOT_FINISHED": 984,
+   "GAME_OVER": 17
+  },
+  "action_dist": {
+   "0": 1001
+  },
+  "distinct_frames": 419,
+  "change_rate": 0.933,
+  "distinct_click_cells": 0,
+  "top3_stateaction_loop_frac": 0.048,
+  "t0": "2026-08-31T19:15:52.017820+00:00",
+  "t1": "2026-08-31T19:25:12.748716+00:00"
+ },
+ {
+  "file": "sc25-635fd71a.myagentv0capped.2301ed55-fc69-449a-b21f-2c872a4c4e7c",
+  "entries": 1001,
+  "levels_completed": 0,
+  "level_marks": [],
+  "win": false,
+  "game_overs": 16,
+  "state_counts": {
+   "NOT_FINISHED": 985,
+   "GAME_OVER": 16
+  },
+  "action_dist": {
+   "0": 1001
+  },
+  "distinct_frames": 869,
+  "change_rate": 0.991,
+  "distinct_click_cells": 0,
+  "top3_stateaction_loop_frac": 0.052,
+  "t0": "2026-08-31T19:25:21.849023+00:00",
+  "t1": "2026-08-31T19:29:50.321773+00:00"
+ },
+ {
+  "file": "sp80-589a99af.myagent.86b85877-f245-4e3e-a93d-f59dfe5b1725",
+  "entries": 1001,
+  "levels_completed": 1,
+  "level_marks": [
+   [
+    105,
+    1
+   ]
+  ],
+  "win": false,
+  "game_overs": 30,
+  "state_counts": {
+   "NOT_FINISHED": 971,
+   "GAME_OVER": 30
+  },
+  "action_dist": {
+   "0": 1001
+  },
+  "distinct_frames": 599,
+  "change_rate": 1.0,
+  "distinct_click_cells": 0,
+  "top3_stateaction_loop_frac": 0.066,
+  "t0": "2026-08-31T19:15:51.649570+00:00",
+  "t1": "2026-08-31T19:25:11.593329+00:00"
+ },
+ {
+  "file": "sp80-589a99af.myagentv0capped.3f68c197-0688-4d1b-827d-1c710deeabf9",
+  "entries": 1001,
+  "levels_completed": 0,
+  "level_marks": [],
+  "win": false,
+  "game_overs": 32,
+  "state_counts": {
+   "NOT_FINISHED": 969,
+   "GAME_OVER": 32
+  },
+  "action_dist": {
+   "0": 1001
+  },
+  "distinct_frames": 61,
+  "change_rate": 1.0,
+  "distinct_click_cells": 0,
+  "top3_stateaction_loop_frac": 0.097,
+  "t0": "2026-08-31T19:25:20.969773+00:00",
+  "t1": "2026-08-31T19:28:31.053306+00:00"
+ }
+]

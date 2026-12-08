@@ -1,0 +1,17 @@
+{
+ "id": "raoulbiagioni/arc-action-economy-visible-rerun",
+ "title": "arc-action-economy-visible-rerun",
+ "code_file": "arc-action-economy-visible-rerun.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": "true",
+ "enable_gpu": "true",
+ "enable_internet": "false",
+ "competition_sources": [
+  "arc-prize-2026-arc-agi-3"
+ ],
+ "dataset_sources": [
+  "raoulbiagioni/arc-action-economy-assets"
+ ],
+ "kernel_sources": []
+}

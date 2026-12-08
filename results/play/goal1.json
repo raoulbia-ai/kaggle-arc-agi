@@ -1,0 +1,166 @@
+{
+ "ar25": {
+  "levels": 0,
+  "win_levels": 8,
+  "actions": 1000,
+  "score": 0.0,
+  "seconds": 142.06243352300953,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   1000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   32,
+   50,
+   75,
+   37,
+   89,
+   159,
+   233,
+   73
+  ]
+ },
+ "lf52": {
+  "levels": 1,
+  "win_levels": 10,
+  "actions": 1000,
+  "score": 0.0051034444262811444,
+  "seconds": 256.21694233297603,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   604,
+   396,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   32,
+   81,
+   60,
+   71,
+   205,
+   148,
+   244,
+   109,
+   164,
+   225
+  ]
+ },
+ "lp85": {
+  "levels": 1,
+  "win_levels": 8,
+  "actions": 1000,
+  "score": 0.06634527089072544,
+  "seconds": 242.0818400780554,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   110,
+   890,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   17,
+   38,
+   31,
+   16,
+   41,
+   60,
+   26,
+   159
+  ]
+ },
+ "r11l": {
+  "levels": 1,
+  "win_levels": 6,
+  "actions": 1000,
+  "score": 0.5291005291005291,
+  "seconds": 266.7608889210387,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   66,
+   934,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   22,
+   33,
+   51,
+   26,
+   52,
+   49
+  ]
+ },
+ "tn36": {
+  "levels": 0,
+  "win_levels": 7,
+  "actions": 1000,
+  "score": 0.0,
+  "seconds": 223.3690159789985,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   1000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   32,
+   72,
+   26,
+   40,
+   30,
+   55,
+   62
+  ]
+ },
+ "vc33": {
+  "levels": 1,
+  "win_levels": 7,
+  "actions": 1000,
+  "score": 3.571428571428571,
+  "seconds": 223.07156081398716,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   3,
+   997,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   7,
+   18,
+   44,
+   61,
+   131,
+   34,
+   152
+  ]
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "sp80": {
+  "reached_L2_at": 132,
+  "levels": 1,
+  "baseline_moving_block_bbox": [
+   32,
+   0,
+   63,
+   39
+  ],
+  "transfer_events": [
+   {
+    "walk_key": 1,
+    "step": 1,
+    "bbox": [
+     24,
+     11,
+     63,
+     39
+    ]
+   }
+  ],
+  "final_levels": 1
+ },
+ "dc22": {
+  "bg": 4,
+  "clicks": [
+   {
+    "colour": 0,
+    "changed_px": 1,
+    "changed_far_px": 1
+   },
+   {
+    "colour": 2,
+    "changed_px": 0,
+    "changed_far_px": 0
+   },
+   {
+    "colour": 3,
+    "changed_px": 1,
+    "changed_far_px": 1
+   },
+   {
+    "colour": 5,
+    "changed_px": 0,
+    "changed_far_px": 0
+   },
+   {
+    "colour": 8,
+    "changed_px": 129,
+    "changed_far_px": 119
+   },
+   {
+    "colour": 9,
+    "changed_px": 1,
+    "changed_far_px": 1
+   },
+   {
+    "colour": 11,
+    "changed_px": 0,
+    "changed_far_px": 0
+   },
+   {
+    "colour": 13,
+    "changed_px": 1,
+    "changed_far_px": 1
+   },
+   {
+    "colour": 14,
+    "changed_px": 0,
+    "changed_far_px": 0
+   }
+  ],
+  "levels": 0
+ },
+ "ft09": {
+  "bg": 5,
+  "phases": [
+   {
+    "name": "horizontal line",
+    "clicks": 30,
+    "changed": 0,
+    "levels_delta": 0
+   },
+   {
+    "name": "vertical line",
+    "clicks": 30,
+    "changed": 0,
+    "levels_delta": 0
+   },
+   {
+    "name": "connect colour 0 components",
+    "clicks": 12,
+    "changed": 2,
+    "levels_delta": 0
+   }
+  ],
+  "levels": 0
+ }
+}

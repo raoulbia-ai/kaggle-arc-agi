@@ -1,0 +1,52 @@
+{
+ "tn36": {
+  "levels": 1,
+  "win_levels": 7,
+  "actions": 200,
+  "score": 3.571428571428571,
+  "seconds": 8.111386823002249,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   32,
+   168,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   32,
+   72,
+   26,
+   40,
+   30,
+   55,
+   62
+  ]
+ },
+ "r11l": {
+  "levels": 2,
+  "win_levels": 6,
+  "actions": 200,
+  "score": 14.285714285714285,
+  "seconds": 6.369829110917635,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   7,
+   22,
+   171,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   22,
+   33,
+   51,
+   26,
+   52,
+   49
+  ]
+ }
+}

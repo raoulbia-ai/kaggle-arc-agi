@@ -1,0 +1,30 @@
+{
+ "model": "gpt-oss:120b",
+ "think": null,
+ "rows": [
+  {
+   "id": "S2_conjunction",
+   "resp": "1. NEXT TEST/ACTION: Wait until the autonomous beacon cycles to\u202f4, toggle the mode cell to\u202f11 (by stepping on a colour\u20116 tile if necessary), then visit the device cell (3,7) and observe whether its value increments (e.g., 15\u202f\u2192\u202f16).\n\n2. REJECT: C1, C2\n\n3. WHY: Null\u2011visit data show that beacon\u202f=\u202f4 with mode\u202f=\u202f10 never writes (rejecting \u201cbeacon\u2011only\u201d), and mode\u202f=\u202f11 with any beacon \u2260\u202f4 also never writes (rejecting \u201cmode\u2011only\u201d). Only the (beacon\u202f=\u202f4, mode\u202f=\u202f11) context has produced a write, leaving the conjunction hypothesis as the sole viable candidate.",
+   "thinking_len": 3424,
+   "wall_s": 43.4,
+   "prompt_tok": 525,
+   "gen_tok": 1061
+  },
+  {
+   "id": "S4_rare_persistent",
+   "resp": "1. NEXT TEST/ACTION: While (1,1) shows\u202f1, repeatedly visit cell\u202f(2,8) (e.g., 20\u201130 times in succession) and record whether its value ever changes from\u202f8 to\u202f9.  \n\n2. REJECT: none (no candidate eliminated yet).  \n\n3. WHY: This cheap experiment directly checks if the 8\u21929 write can occur without (1,1)=2; a failure to observe any write under many visits strongly disfavors the \u201crandom/rare\u201d hypothesis (C1) and any mechanism that ignores (1,1) (C3), while supporting the conditional hypothesis C2.",
+   "thinking_len": 2397,
+   "wall_s": 36.4,
+   "prompt_tok": 440,
+   "gen_tok": 830
+  },
+  {
+   "id": "S6_conditional_gate",
+   "resp": "1. NEXT TEST/ACTION: Bump the toggle at (1,2) until it displays\u202f4, then attempt to move the avatar into cell\u202f(4,6).  \n2. REJECT: C2, C3  \n3. WHY: All recorded successes at (4,6) occurred when (1,2)=4 and all failures when it was\u202f3; confirming entry under the 4\u2011state will validate C1 and eliminate the random\u2011open and multi\u2011bump hypotheses.",
+   "thinking_len": 1419,
+   "wall_s": 23.3,
+   "prompt_tok": 439,
+   "gen_tok": 512
+  }
+ ]
+}

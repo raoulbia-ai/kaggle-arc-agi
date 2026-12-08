@@ -1,0 +1,40 @@
+{
+ "stage": "STOPPED_INVALID",
+ "events": [
+  "2026-09-13T07:53:27 duck floor submission 56188449: {'ref': '56188449', 'status': 'COMPLETE', 'score': 1.0}",
+  "2026-09-13T07:53:28 Stage A kernel status RUNNING",
+  "2026-09-13T14:39:42 Stage A kernel status COMPLETE",
+  "2026-09-13T14:49:59 Stage A outputs pulled (rc=1)",
+  "2026-09-13T14:49:59 Stage A verdict INVALID"
+ ],
+ "started": "2026-09-13T07:53:27",
+ "duck_floor": {
+  "ref": "56188449",
+  "status": "COMPLETE",
+  "score": 1.0
+ },
+ "updated": "2026-09-13T14:49:59",
+ "a_status": "COMPLETE",
+ "stage_a": {
+  "verdict": "INVALID",
+  "S": null,
+  "p_improve": null,
+  "p_harm": null,
+  "logo_min_S": null,
+  "T_bundle": null,
+  "C_bundle": null,
+  "levels_per_pass_delta": null,
+  "validity_gates": {
+   "runs == 75": true,
+   "passes {0,1,2} x 25": true,
+   "every game has 3 passes": true,
+   "no crashed runs": true,
+   "transcripts == 75": true,
+   "banner 'STEP2 GPTOSS ACTIVE: True'": true,
+   "banner 'STEP2 TEXT-ONLY: True'": true,
+   "banner 'VLLM HARMONY TOLERANCE ACTIVE'": true,
+   "request errors/run 4.29 <= 3x control (3.09)": false
+  },
+  "diagnostics_T": null
+ }
+}

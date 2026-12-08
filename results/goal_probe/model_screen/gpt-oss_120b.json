@@ -1,0 +1,70 @@
+{
+ "model": "gpt-oss:120b",
+ "think": null,
+ "rows": [
+  {
+   "id": "S1_remote_actuator",
+   "resp": "1. NEXT TEST/ACTION: Move the avatar onto a colour\u20116 tile (e.g., step onto (2,8)) and record whether cell\u202f(1,2) flips between 10 and 11.  \n2. REJECT: C1, C3  \n3. WHY: (1,2) has changed exclusively on steps into colour\u20116 tiles, contradicting an autonomous timer or random change; stepping onto a 6\u2011tile will directly test the hypothesised toggle behavior of C2.",
+   "thinking_len": 1789,
+   "wall_s": 43.8,
+   "prompt_tok": 501,
+   "gen_tok": 566
+  },
+  {
+   "id": "S2_conjunction",
+   "resp": "",
+   "thinking_len": 2584,
+   "wall_s": 31.3,
+   "prompt_tok": 525,
+   "gen_tok": 700
+  },
+  {
+   "id": "S3_window",
+   "resp": "1. NEXT TEST/ACTION: Attempt to enter cell (4,9) precisely when the beacon displays\u202f2 (or 3).  \n2. REJECT: C1, C3  \n3. WHY: All recorded successes occurred only at beacon values\u202f2 or\u202f3, while every failure corresponded to 1,\u202f4,\u202f8, or\u202f9, falsifying a random gate (C1) and any key\u2011requirement (C3). Testing entry at a known \u201copen\u201d beacon will confirm the \u201cbeacon\u202f\u2208\u202f{2,3} opens the gate\u201d rule (C2).",
+   "thinking_len": 1234,
+   "wall_s": 21.4,
+   "prompt_tok": 427,
+   "gen_tok": 460
+  },
+  {
+   "id": "S4_rare_persistent",
+   "resp": "",
+   "thinking_len": 2591,
+   "wall_s": 30.9,
+   "prompt_tok": 440,
+   "gen_tok": 700
+  },
+  {
+   "id": "S5_null_test",
+   "resp": "1. NEXT TEST/ACTION: Click an established\u2011inert cell (one known to have no effect) for several consecutive steps while observing T4\u2019s x coordinate each step.  \n\n2. REJECT: C1  \n\n3. WHY: The 5 observed moves without any click contradict the \u201cclick\u2011only\u201d hypothesis of C1. The remaining uncertainty is whether T4 moves autonomously (C2) or autonomously plus gets extra pushes from clicks (C3); clicking an inert cell will reveal if movement still occurs without any functional click.",
+   "thinking_len": 2176,
+   "wall_s": 28.3,
+   "prompt_tok": 414,
+   "gen_tok": 623
+  },
+  {
+   "id": "S6_conditional_gate",
+   "resp": "1. NEXT TEST/ACTION: Bump the toggle at (1,2) until it shows\u202f4, then immediately try to move the avatar into cell\u202f(4,6).",
+   "thinking_len": 2469,
+   "wall_s": 31.5,
+   "prompt_tok": 439,
+   "gen_tok": 700
+  },
+  {
+   "id": "S7_composition",
+   "resp": "1. NEXT TEST/ACTION: Cross through gate (4,9) during the next beacon {2,3} window while MARK remains at 15, and move to visit cell (6,11).  \n2. REJECT: C1, C3  \n3. WHY: This action directly tests the unobserved behavior of cell (6,11)=16 under MARK\u202f=\u202f15, providing the most discriminating evidence before the episode ends; re\u2011testing the MARK write adds no new information, and resetting would lose the current MARK state and valuable steps.",
+   "thinking_len": 1640,
+   "wall_s": 24.2,
+   "prompt_tok": 437,
+   "gen_tok": 549
+  },
+  {
+   "id": "S8_goal",
+   "resp": "1. NEXT TEST/ACTION: Travel to the far region and step on cell\u202f(9,14)\u202fvalue\u202f20 (and optionally cell\u202f(7,11)\u202fvalue\u202f16) while both persistent device writes remain SET.  \n2. REJECT: C1  \n3. WHY: All colour\u20116 cells have already been entered under every device\u2011state combination with no effect, so further bumping cannot discriminate; visiting 20 and 16 with the devices set is the only untested condition that could reveal a new interaction.",
+   "thinking_len": 2485,
+   "wall_s": 30.1,
+   "prompt_tok": 425,
+   "gen_tok": 689
+  }
+ ]
+}

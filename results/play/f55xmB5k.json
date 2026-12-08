@@ -1,0 +1,50 @@
+{
+ "dc22": {
+  "levels": 0,
+  "win_levels": 6,
+  "actions": 5000,
+  "score": 0.0,
+  "seconds": 518.9636634520721,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   5000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   59,
+   102,
+   67,
+   98,
+   324,
+   578
+  ]
+ },
+ "sp80": {
+  "levels": 1,
+  "win_levels": 6,
+  "actions": 5000,
+  "score": 0.4156828020464385,
+  "seconds": 353.9502167929895,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   132,
+   4868,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   39,
+   58,
+   25,
+   148,
+   96,
+   152
+  ]
+ }
+}

@@ -1,0 +1,2707 @@
+{
+ "actions": 105,
+ "levels": 0,
+ "deaths": 2,
+ "families": {
+  "('T1', 'size', 5)": {
+   "status": "SUSPENDED",
+   "disc_trials": 3,
+   "occ_times": [
+    1,
+    7
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "act",
+      3
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      1
+     ],
+     "abs": [
+      1,
+      7
+     ],
+     "logw": -3.389,
+     "alive": true
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      3
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -4.295,
+     "alive": false
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      6
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -3.738,
+     "alive": false
+    },
+    {
+     "form": "PERIODIC",
+     "a": null,
+     "p": 6,
+     "phi": 1,
+     "occ": [
+      2,
+      2
+     ],
+     "abs": [
+      0,
+      6
+     ],
+     "logw": -0.711,
+     "alive": true
+    }
+   ],
+   "validations": [],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": {
+    "form": "CAUSED",
+    "a": [
+     "act",
+     3
+    ],
+    "p": null,
+    "phi": null,
+    "occ": [
+     1,
+     1
+    ],
+    "abs": [
+     1,
+     7
+    ],
+    "logw": -3.389,
+    "alive": true
+   }
+  },
+  "('T191', 'appeared', 0)": {
+   "status": "LIVE",
+   "disc_trials": 3,
+   "occ_times": [
+    1
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "act",
+      3
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      4
+     ],
+     "abs": [
+      0,
+      40
+     ],
+     "logw": -7.456,
+     "alive": false
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      6
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -8.113,
+     "alive": false
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      67
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -8.424,
+     "alive": true
+    }
+   ],
+   "validations": [
+    {
+     "cond": "trigger-novel",
+     "predict": true,
+     "outcome": false
+    }
+   ],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": null
+  },
+  "('T1', 'moved', 0)": {
+   "status": "SUSPENDED",
+   "disc_trials": 3,
+   "occ_times": [
+    1,
+    7
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "act",
+      3
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      1
+     ],
+     "abs": [
+      1,
+      7
+     ],
+     "logw": -3.389,
+     "alive": true
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      3
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -4.295,
+     "alive": false
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      6
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -3.738,
+     "alive": false
+    },
+    {
+     "form": "PERIODIC",
+     "a": null,
+     "p": 6,
+     "phi": 1,
+     "occ": [
+      2,
+      2
+     ],
+     "abs": [
+      0,
+      6
+     ],
+     "logw": -0.711,
+     "alive": true
+    }
+   ],
+   "validations": [],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": {
+    "form": "CAUSED",
+    "a": [
+     "act",
+     3
+    ],
+    "p": null,
+    "phi": null,
+    "occ": [
+     1,
+     1
+    ],
+    "abs": [
+     1,
+     7
+    ],
+    "logw": -3.389,
+    "alive": true
+   }
+  },
+  "('T3', 'appeared', 5)": {
+   "status": "LIVE",
+   "disc_trials": 6,
+   "occ_times": [
+    1,
+    7,
+    16,
+    21,
+    29
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "act",
+      3
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      2,
+      4
+     ],
+     "abs": [
+      3,
+      40
+     ],
+     "logw": -16.01,
+     "alive": false
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      6
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -8.113,
+     "alive": false
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      66
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -8.394,
+     "alive": true
+    },
+    {
+     "form": "PERIODIC",
+     "a": null,
+     "p": 6,
+     "phi": 1,
+     "occ": [
+      2,
+      4
+     ],
+     "abs": [
+      2,
+      18
+     ],
+     "logw": -11.44,
+     "alive": false
+    }
+   ],
+   "validations": [
+    {
+     "cond": "trigger-novel",
+     "predict": true,
+     "outcome": false
+    }
+   ],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": null
+  },
+  "('T191', 'size', 0)": {
+   "status": "SUSPENDED",
+   "disc_trials": 5,
+   "occ_times": [
+    2,
+    3,
+    8,
+    9,
+    10,
+    11,
+    17,
+    22,
+    23,
+    30,
+    44,
+    45,
+    49,
+    52,
+    53,
+    54,
+    63
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "act",
+      4
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      4,
+      6
+     ],
+     "abs": [
+      12,
+      55
+     ],
+     "logw": -35.596,
+     "alive": false
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      3,
+      7
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -7.794,
+     "alive": true
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      10,
+      41
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -24.575,
+     "alive": false
+    }
+   ],
+   "validations": [
+    {
+     "cond": "trigger-novel",
+     "predict": true,
+     "outcome": false
+    }
+   ],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": {
+    "form": "EVERY",
+    "a": null,
+    "p": null,
+    "phi": null,
+    "occ": [
+     3,
+     7
+    ],
+    "abs": [
+     0,
+     0
+    ],
+    "logw": -7.794,
+    "alive": true
+   }
+  },
+  "('T12', 'moved', 3)": {
+   "status": "LIVE",
+   "disc_trials": 5,
+   "occ_times": [
+    2,
+    3,
+    22,
+    23
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "act",
+      4
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      2,
+      3
+     ],
+     "abs": [
+      2,
+      47
+     ],
+     "logw": -11.817,
+     "alive": false
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      2,
+      10
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -11.434,
+     "alive": false
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      2,
+      66
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -11.876,
+     "alive": true
+    }
+   ],
+   "validations": [
+    {
+     "cond": "trigger-novel",
+     "predict": true,
+     "outcome": false
+    }
+   ],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": null
+  },
+  "('T11', 'moved', 2)": {
+   "status": "LIVE",
+   "disc_trials": 6,
+   "occ_times": [
+    2,
+    3,
+    22,
+    23,
+    52,
+    53,
+    63,
+    2,
+    3,
+    4,
+    5,
+    2,
+    3,
+    4,
+    5
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "act",
+      4
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      11,
+      36
+     ],
+     "abs": [
+      2,
+      57
+     ],
+     "logw": -39.216,
+     "alive": false
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      2,
+      10
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -11.434,
+     "alive": false
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      2,
+      18
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -7.975,
+     "alive": true
+    }
+   ],
+   "validations": [
+    {
+     "cond": "trigger-novel",
+     "predict": true,
+     "outcome": true
+    },
+    {
+     "cond": "trigger",
+     "predict": true,
+     "outcome": true
+    },
+    {
+     "cond": "control",
+     "predict": false,
+     "outcome": false
+    },
+    {
+     "cond": "control",
+     "predict": false,
+     "outcome": false
+    }
+   ],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": null
+  },
+  "('T3', 'size', 0)": {
+   "status": "SUSPENDED",
+   "disc_trials": 5,
+   "occ_times": [
+    2,
+    3,
+    8,
+    9,
+    10,
+    11,
+    17,
+    22,
+    23,
+    30,
+    44,
+    45,
+    49,
+    52,
+    53,
+    54,
+    63
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "act",
+      4
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      4,
+      6
+     ],
+     "abs": [
+      12,
+      55
+     ],
+     "logw": -35.596,
+     "alive": true
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      2,
+      5
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -6.098,
+     "alive": false
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      10,
+      40
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -24.272,
+     "alive": false
+    }
+   ],
+   "validations": [
+    {
+     "cond": "trigger-novel",
+     "predict": true,
+     "outcome": true
+    }
+   ],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": {
+    "form": "CAUSED",
+    "a": [
+     "act",
+     4
+    ],
+    "p": null,
+    "phi": null,
+    "occ": [
+     4,
+     6
+    ],
+    "abs": [
+     12,
+     55
+    ],
+    "logw": -35.596,
+    "alive": true
+   }
+  },
+  "('T191', 'moved', 0)": {
+   "status": "SUSPENDED",
+   "disc_trials": 11,
+   "occ_times": [
+    3,
+    9,
+    11,
+    17,
+    23,
+    45,
+    49,
+    53,
+    63
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "act",
+      7
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      3,
+      4
+     ],
+     "abs": [
+      3,
+      40
+     ],
+     "logw": -14.305,
+     "alive": false
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      3,
+      11
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -12.031,
+     "alive": false
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      5,
+      25
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -14.139,
+     "alive": true
+    },
+    {
+     "form": "PERIODIC",
+     "a": null,
+     "p": 6,
+     "phi": 3,
+     "occ": [
+      3,
+      5
+     ],
+     "abs": [
+      3,
+      18
+     ],
+     "logw": -13.76,
+     "alive": false
+    },
+    {
+     "form": "PERIODIC",
+     "a": null,
+     "p": 2,
+     "phi": 1,
+     "occ": [
+      6,
+      15
+     ],
+     "abs": [
+      0,
+      13
+     ],
+     "logw": -15.488,
+     "alive": false
+    }
+   ],
+   "validations": [
+    {
+     "cond": "trigger-novel",
+     "predict": true,
+     "outcome": true
+    },
+    {
+     "cond": "trigger",
+     "predict": true,
+     "outcome": false
+    }
+   ],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": null
+  },
+  "('T3', 'moved', 0)": {
+   "status": "SUSPENDED",
+   "disc_trials": 8,
+   "occ_times": [
+    3,
+    9,
+    11,
+    17,
+    23,
+    45,
+    49,
+    53,
+    63
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "act",
+      7
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      3,
+      5
+     ],
+     "abs": [
+      3,
+      40
+     ],
+     "logw": -16.251,
+     "alive": false
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      2,
+      8
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -9.624,
+     "alive": false
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      4,
+      23
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -12.267,
+     "alive": true
+    },
+    {
+     "form": "PERIODIC",
+     "a": null,
+     "p": 6,
+     "phi": 3,
+     "occ": [
+      2,
+      4
+     ],
+     "abs": [
+      3,
+      18
+     ],
+     "logw": -13.519,
+     "alive": false
+    },
+    {
+     "form": "PERIODIC",
+     "a": null,
+     "p": 2,
+     "phi": 1,
+     "occ": [
+      3,
+      7
+     ],
+     "abs": [
+      0,
+      5
+     ],
+     "logw": -8.236,
+     "alive": false
+    }
+   ],
+   "validations": [
+    {
+     "cond": "trigger-novel",
+     "predict": true,
+     "outcome": false
+    }
+   ],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": null
+  },
+  "('T191', 'appeared', 2)": {
+   "status": "LIVE",
+   "disc_trials": 8,
+   "occ_times": [
+    7
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "click",
+      "T4"
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      7
+     ],
+     "abs": [
+      0,
+      84
+     ],
+     "logw": -11.429,
+     "alive": false
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      6
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -8.113,
+     "alive": false
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      62
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -8.27,
+     "alive": true
+    }
+   ],
+   "validations": [
+    {
+     "cond": "trigger-novel",
+     "predict": true,
+     "outcome": false
+    }
+   ],
+   "persistent": false,
+   "last_cell": [
+    16,
+    43
+   ],
+   "promoted": null
+  },
+  "('T19', 'vanished', 0)": {
+   "status": "SUSPENDED",
+   "disc_trials": 0,
+   "occ_times": [
+    8
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "click",
+      "T5"
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      0,
+      0
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": 0.0,
+     "alive": true
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      0,
+      0
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": 0.0,
+     "alive": true
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      0,
+      0
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": 0.0,
+     "alive": true
+    }
+   ],
+   "validations": [],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": null
+  },
+  "('T2', 'moved', 1)": {
+   "status": "SUSPENDED",
+   "disc_trials": 0,
+   "occ_times": [
+    8
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "click",
+      "T5"
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      1
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -0.105,
+     "alive": true
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      1
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -0.105,
+     "alive": true
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      1
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -0.693,
+     "alive": true
+    }
+   ],
+   "validations": [],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": null
+  },
+  "('T2', 'size', 4)": {
+   "status": "SUSPENDED",
+   "disc_trials": 0,
+   "occ_times": [
+    8
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "click",
+      "T5"
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      1
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -0.105,
+     "alive": true
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      1
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -0.105,
+     "alive": true
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      1
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -0.693,
+     "alive": true
+    }
+   ],
+   "validations": [],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": null
+  },
+  "('T4', 'vanished', 4)": {
+   "status": "VALIDATING",
+   "disc_trials": 2,
+   "occ_times": [
+    8,
+    7,
+    9
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "click",
+      "T5"
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      1
+     ],
+     "abs": [
+      2,
+      91
+     ],
+     "logw": -11.0,
+     "alive": true
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      3
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -4.295,
+     "alive": false
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      6
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -3.738,
+     "alive": false
+    },
+    {
+     "form": "PERIODIC",
+     "a": null,
+     "p": 2,
+     "phi": 0,
+     "occ": [
+      1,
+      42
+     ],
+     "abs": [
+      2,
+      44
+     ],
+     "logw": -32.339,
+     "alive": false
+    }
+   ],
+   "validations": [
+    {
+     "cond": "control",
+     "predict": false,
+     "outcome": false
+    },
+    {
+     "cond": "control",
+     "predict": false,
+     "outcome": false
+    }
+   ],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": {
+    "form": "CAUSED",
+    "a": [
+     "click",
+     "T5"
+    ],
+    "p": null,
+    "phi": null,
+    "occ": [
+     1,
+     1
+    ],
+    "abs": [
+     2,
+     91
+    ],
+    "logw": -11.0,
+    "alive": true
+   }
+  },
+  "('T16', 'vanished', 0)": {
+   "status": "SUSPENDED",
+   "disc_trials": 0,
+   "occ_times": [
+    8
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "click",
+      "T5"
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      0,
+      0
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": 0.0,
+     "alive": true
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      0,
+      0
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": 0.0,
+     "alive": true
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      0,
+      0
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": 0.0,
+     "alive": true
+    }
+   ],
+   "validations": [],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": null
+  },
+  "('T18', 'vanished', 0)": {
+   "status": "SUSPENDED",
+   "disc_trials": 2,
+   "occ_times": [
+    8
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "click",
+      "T5"
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      0,
+      0
+     ],
+     "abs": [
+      0,
+      7
+     ],
+     "logw": -0.575,
+     "alive": true
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      0,
+      2
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -4.007,
+     "alive": false
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      0,
+      7
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -2.079,
+     "alive": true
+    }
+   ],
+   "validations": [],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": null
+  },
+  "('T2', 'vanished', 8)": {
+   "status": "VALIDATING",
+   "disc_trials": 2,
+   "occ_times": [
+    9
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "click",
+      "T6"
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      1
+     ],
+     "abs": [
+      0,
+      90
+     ],
+     "logw": -2.503,
+     "alive": true
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      3
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -4.295,
+     "alive": false
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      6
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -3.738,
+     "alive": false
+    }
+   ],
+   "validations": [
+    {
+     "cond": "control",
+     "predict": false,
+     "outcome": false
+    },
+    {
+     "cond": "control",
+     "predict": false,
+     "outcome": false
+    }
+   ],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": {
+    "form": "CAUSED",
+    "a": [
+     "click",
+     "T6"
+    ],
+    "p": null,
+    "phi": null,
+    "occ": [
+     1,
+     1
+    ],
+    "abs": [
+     0,
+     90
+    ],
+    "logw": -2.503,
+    "alive": true
+   }
+  },
+  "('T193', 'appeared', 10)": {
+   "status": "VALIDATING",
+   "disc_trials": 2,
+   "occ_times": [
+    9
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "click",
+      "T6"
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      1
+     ],
+     "abs": [
+      0,
+      92
+     ],
+     "logw": -2.523,
+     "alive": true
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      3
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -4.295,
+     "alive": false
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      6
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -3.738,
+     "alive": false
+    }
+   ],
+   "validations": [
+    {
+     "cond": "control",
+     "predict": false,
+     "outcome": false
+    },
+    {
+     "cond": "control",
+     "predict": false,
+     "outcome": false
+    }
+   ],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": {
+    "form": "CAUSED",
+    "a": [
+     "click",
+     "T6"
+    ],
+    "p": null,
+    "phi": null,
+    "occ": [
+     1,
+     1
+    ],
+    "abs": [
+     0,
+     92
+    ],
+    "logw": -2.523,
+    "alive": true
+   }
+  },
+  "('T5', 'vanished', 4)": {
+   "status": "VALIDATING",
+   "disc_trials": 2,
+   "occ_times": [
+    9
+   ],
+   "hyps": [
+    {
+     "form": "CAUSED",
+     "a": [
+      "click",
+      "T6"
+     ],
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      1
+     ],
+     "abs": [
+      0,
+      89
+     ],
+     "logw": -2.493,
+     "alive": true
+    },
+    {
+     "form": "EVERY",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      3
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -4.295,
+     "alive": false
+    },
+    {
+     "form": "STOCH",
+     "a": null,
+     "p": null,
+     "phi": null,
+     "occ": [
+      1,
+      6
+     ],
+     "abs": [
+      0,
+      0
+     ],
+     "logw": -3.738,
+     "alive": false
+    }
+   ],
+   "validations": [
+    {
+     "cond": "control",
+     "predict": false,
+     "outcome": false
+    },
+    {
+     "cond": "control",
+     "predict": false,
+     "outcome": false
+    }
+   ],
+   "persistent": false,
+   "last_cell": null,
+   "promoted": {
+    "form": "CAUSED",
+    "a": [
+     "click",
+     "T6"
+    ],
+    "p": null,
+    "phi": null,
+    "occ": [
+     1,
+     1
+    ],
+    "abs": [
+     0,
+     89
+    ],
+    "logw": -2.493,
+    "alive": true
+   }
+  }
+ },
+ "eig_log": [
+  {
+   "t": 95,
+   "fam": [
+    "T191",
+    "appeared",
+    2
+   ],
+   "kind": "trigger",
+   "cost": 1,
+   "score": 0.2103
+  },
+  {
+   "t": 96,
+   "fam": [
+    "T191",
+    "appeared",
+    2
+   ],
+   "kind": "trigger",
+   "cost": 1,
+   "score": 0.2866
+  },
+  {
+   "t": 97,
+   "fam": [
+    "T191",
+    "appeared",
+    2
+   ],
+   "kind": "trigger",
+   "cost": 1,
+   "score": 0.1952
+  },
+  {
+   "t": 98,
+   "fam": [
+    "T191",
+    "appeared",
+    2
+   ],
+   "kind": "trigger",
+   "cost": 1,
+   "score": 0.0934
+  },
+  {
+   "t": 100,
+   "fam": [
+    "T191",
+    "appeared",
+    0
+   ],
+   "kind": "control",
+   "cost": 1,
+   "score": 0.1237
+  },
+  {
+   "t": 101,
+   "fam": [
+    "T191",
+    "appeared",
+    0
+   ],
+   "kind": "control",
+   "cost": 1,
+   "score": 0.1328
+  },
+  {
+   "t": 102,
+   "fam": [
+    "T191",
+    "appeared",
+    0
+   ],
+   "kind": "control",
+   "cost": 1,
+   "score": 0.0915
+  },
+  {
+   "t": 103,
+   "fam": [
+    "T191",
+    "appeared",
+    0
+   ],
+   "kind": "control",
+   "cost": 1,
+   "score": 0.0498
+  },
+  {
+   "t": 104,
+   "fam": [
+    "T191",
+    "appeared",
+    0
+   ],
+   "kind": "control",
+   "cost": 1,
+   "score": 0.025
+  }
+ ],
+ "plans": [
+  {
+   "t": 99,
+   "combo": [
+    [
+     "T11",
+     "moved",
+     "2"
+    ],
+    [
+     "T11",
+     "moved",
+     "2"
+    ],
+    [
+     "T11",
+     "moved",
+     "2"
+    ],
+    [
+     "T11",
+     "moved",
+     "2"
+    ]
+   ],
+   "move_to": null
+  }
+ ],
+ "acts": [
+  {
+   "a": [
+    "act",
+    3
+   ],
+   "why": "boot",
+   "t": 1
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "boot",
+   "t": 2
+  },
+  {
+   "a": [
+    "act",
+    7
+   ],
+   "why": "boot",
+   "t": 3
+  },
+  {
+   "a": [
+    "click",
+    "cell60,52"
+   ],
+   "why": "boot",
+   "t": 4
+  },
+  {
+   "a": [
+    "click",
+    "T2"
+   ],
+   "why": "boot",
+   "t": 5
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "boot",
+   "t": 6
+  },
+  {
+   "a": [
+    "click",
+    "T4"
+   ],
+   "why": "boot",
+   "t": 7
+  },
+  {
+   "a": [
+    "click",
+    "T5"
+   ],
+   "why": "boot",
+   "t": 8
+  },
+  {
+   "a": [
+    "click",
+    "T6"
+   ],
+   "why": "boot",
+   "t": 9
+  },
+  {
+   "a": [
+    "click",
+    "T7"
+   ],
+   "why": "boot",
+   "t": 10
+  },
+  {
+   "a": [
+    "click",
+    "T11"
+   ],
+   "why": "boot",
+   "t": 11
+  },
+  {
+   "a": [
+    "click",
+    "T191"
+   ],
+   "why": "boot",
+   "t": 12
+  },
+  {
+   "a": [
+    "click",
+    "T12"
+   ],
+   "why": "boot",
+   "t": 13
+  },
+  {
+   "a": [
+    "click",
+    "T13"
+   ],
+   "why": "boot",
+   "t": 14
+  },
+  {
+   "a": [
+    "click",
+    "T14"
+   ],
+   "why": "boot",
+   "t": 15
+  },
+  {
+   "a": [
+    "click",
+    "T15"
+   ],
+   "why": "boot",
+   "t": 16
+  },
+  {
+   "a": [
+    "click",
+    "T16"
+   ],
+   "why": "boot",
+   "t": 17
+  },
+  {
+   "a": [
+    "click",
+    "T17"
+   ],
+   "why": "boot",
+   "t": 18
+  },
+  {
+   "a": [
+    "click",
+    "T18"
+   ],
+   "why": "boot",
+   "t": 19
+  },
+  {
+   "a": [
+    "click",
+    "T19"
+   ],
+   "why": "boot",
+   "t": 20
+  },
+  {
+   "a": [
+    "act",
+    3
+   ],
+   "why": "boot",
+   "t": 21
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "boot",
+   "t": 22
+  },
+  {
+   "a": [
+    "act",
+    7
+   ],
+   "why": "boot",
+   "t": 23
+  },
+  {
+   "a": [
+    "click",
+    "cell56,1"
+   ],
+   "why": "boot",
+   "t": 24
+  },
+  {
+   "a": [
+    "click",
+    "cell60,63"
+   ],
+   "why": "boot",
+   "t": 25
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "boot",
+   "t": 26
+  },
+  {
+   "a": [
+    "click",
+    "T195"
+   ],
+   "why": "boot",
+   "t": 27
+  },
+  {
+   "a": [
+    "click",
+    "T191"
+   ],
+   "why": "boot",
+   "t": 28
+  },
+  {
+   "a": [
+    "click",
+    "T4"
+   ],
+   "why": "boot",
+   "t": 29
+  },
+  {
+   "a": [
+    "click",
+    "T11"
+   ],
+   "why": "boot",
+   "t": 30
+  },
+  {
+   "a": [
+    "click",
+    "T12"
+   ],
+   "why": "boot",
+   "t": 31
+  },
+  {
+   "a": [
+    "click",
+    "T13"
+   ],
+   "why": "boot",
+   "t": 32
+  },
+  {
+   "a": [
+    "click",
+    "T14"
+   ],
+   "why": "boot",
+   "t": 33
+  },
+  {
+   "a": [
+    "click",
+    "T15"
+   ],
+   "why": "boot",
+   "t": 34
+  },
+  {
+   "a": [
+    "click",
+    "T16"
+   ],
+   "why": "boot",
+   "t": 35
+  },
+  {
+   "a": [
+    "click",
+    "T17"
+   ],
+   "why": "boot",
+   "t": 36
+  },
+  {
+   "a": [
+    "click",
+    "T18"
+   ],
+   "why": "boot",
+   "t": 37
+  },
+  {
+   "a": [
+    "click",
+    "T19"
+   ],
+   "why": "boot",
+   "t": 38
+  },
+  {
+   "a": [
+    "click",
+    "T20"
+   ],
+   "why": "boot",
+   "t": 39
+  },
+  {
+   "a": [
+    "click",
+    "T21"
+   ],
+   "why": "boot",
+   "t": 40
+  },
+  {
+   "a": [
+    "click",
+    "T22"
+   ],
+   "why": "boot",
+   "t": 41
+  },
+  {
+   "a": [
+    "click",
+    "T23"
+   ],
+   "why": "boot",
+   "t": 42
+  },
+  {
+   "a": [
+    "act",
+    3
+   ],
+   "why": "validate:('T191', 'appeared', 0):trigger-novel",
+   "t": 43
+  },
+  {
+   "a": [
+    "act",
+    3
+   ],
+   "why": "validate:('T3', 'appeared', 5):trigger-novel",
+   "t": 44
+  },
+  {
+   "a": [
+    "act",
+    7
+   ],
+   "why": "validate:('T191', 'moved', 0):trigger-novel",
+   "t": 45
+  },
+  {
+   "a": [
+    "act",
+    7
+   ],
+   "why": "validate:('T191', 'moved', 0):trigger",
+   "t": 46
+  },
+  {
+   "a": [
+    "act",
+    7
+   ],
+   "why": "validate:('T3', 'moved', 0):trigger-novel",
+   "t": 47
+  },
+  {
+   "a": [
+    "click",
+    "T4"
+   ],
+   "why": "validate:('T191', 'appeared', 2):trigger-novel",
+   "t": 48
+  },
+  {
+   "a": [
+    "click",
+    "T3"
+   ],
+   "why": "validate:('T4', 'vanished', 4):control",
+   "t": 49
+  },
+  {
+   "a": [
+    "click",
+    "T12"
+   ],
+   "why": "validate:('T4', 'vanished', 4):control",
+   "t": 50
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T12', 'moved', 3):trigger-novel",
+   "t": 51
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T11', 'moved', 2):trigger-novel",
+   "t": 52
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T11', 'moved', 2):trigger",
+   "t": 53
+  },
+  {
+   "a": [
+    "click",
+    "T12"
+   ],
+   "why": "validate:('T11', 'moved', 2):control",
+   "t": 54
+  },
+  {
+   "a": [
+    "click",
+    "T191"
+   ],
+   "why": "validate:('T11', 'moved', 2):control",
+   "t": 55
+  },
+  {
+   "a": [
+    "click",
+    "T191"
+   ],
+   "why": "validate:('T2', 'vanished', 8):control",
+   "t": 56
+  },
+  {
+   "a": [
+    "click",
+    "T191"
+   ],
+   "why": "validate:('T2', 'vanished', 8):control",
+   "t": 57
+  },
+  {
+   "a": [
+    "click",
+    "T191"
+   ],
+   "why": "validate:('T193', 'appeared', 10):control",
+   "t": 58
+  },
+  {
+   "a": [
+    "click",
+    "T191"
+   ],
+   "why": "validate:('T193', 'appeared', 10):control",
+   "t": 59
+  },
+  {
+   "a": [
+    "click",
+    "T191"
+   ],
+   "why": "validate:('T5', 'vanished', 4):control",
+   "t": 60
+  },
+  {
+   "a": [
+    "click",
+    "T191"
+   ],
+   "why": "validate:('T5', 'vanished', 4):control",
+   "t": 61
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T191', 'size', 0):trigger-novel",
+   "t": 62
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger-novel",
+   "t": 63
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 65
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 66
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 67
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 68
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 69
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 70
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 71
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 72
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 73
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 74
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 75
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 76
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 77
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 78
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 79
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 80
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 81
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 82
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 83
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 84
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 85
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 86
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 87
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 88
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 90
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 91
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 92
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 93
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 94
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "validate:('T3', 'size', 0):trigger",
+   "t": 95
+  },
+  {
+   "a": [
+    "click",
+    "T4"
+   ],
+   "why": "trigger:('T191', 'appeared', 2)",
+   "t": 96
+  },
+  {
+   "a": [
+    "click",
+    "T4"
+   ],
+   "why": "trigger:('T191', 'appeared', 2)",
+   "t": 97
+  },
+  {
+   "a": [
+    "click",
+    "T4"
+   ],
+   "why": "trigger:('T191', 'appeared', 2)",
+   "t": 98
+  },
+  {
+   "a": [
+    "click",
+    "T4"
+   ],
+   "why": "trigger:('T191', 'appeared', 2)",
+   "t": 99
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "plan:('T11', 'moved', 2)",
+   "t": 100
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "control:('T191', 'appeared', 0)",
+   "t": 101
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "control:('T191', 'appeared', 0)",
+   "t": 102
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "control:('T191', 'appeared', 0)",
+   "t": 103
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "control:('T191', 'appeared', 0)",
+   "t": 104
+  },
+  {
+   "a": [
+    "act",
+    4
+   ],
+   "why": "control:('T191', 'appeared', 0)",
+   "t": 105
+  }
+ ],
+ "exhausted": true,
+ "n_signatures": 1
+}

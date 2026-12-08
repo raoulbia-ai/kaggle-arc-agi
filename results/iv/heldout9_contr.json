@@ -1,0 +1,283 @@
+{
+ "actions": 8001,
+ "levels": 0,
+ "deaths": 49,
+ "diverged": null,
+ "win": false,
+ "certified_n": 1,
+ "options_n": 2,
+ "levelup_options": 0,
+ "abstract_states": 24,
+ "raw_states": 1069,
+ "dup_exp": 1331,
+ "total_exp": 1856,
+ "compositions": [
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((1, 2), 10, 11)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 2,
+   "ops": [
+    "('D', frozenset({((1, 2), 11, 10)}))",
+    "('D', frozenset({((1, 2), 10, 11)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((1, 2), 10, 11)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((1, 2), 11, 10)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((1, 2), 11, 10)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((9, 8), 18, 19)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((1, 2), 10, 11)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((1, 2), 11, 10)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((1, 2), 11, 10)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 2,
+   "ops": [
+    "('D', frozenset({((1, 2), 10, 11)}))",
+    "('D', frozenset({((1, 2), 11, 10)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((1, 2), 10, 11)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((1, 2), 11, 10)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((1, 2), 10, 11)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 3,
+   "ops": [
+    "('D', frozenset({((1, 2), 10, 11)}))",
+    "('D', frozenset({((1, 2), 11, 10)}))",
+    "('D', frozenset({((1, 2), 10, 11)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 2,
+   "ops": [
+    "('D', frozenset({((1, 2), 11, 10)}))",
+    "('D', frozenset({((1, 2), 10, 11)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 2,
+   "ops": [
+    "('D', frozenset({((1, 2), 10, 11)}))",
+    "('D', frozenset({((1, 2), 11, 10)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 2,
+   "ops": [
+    "('D', frozenset({((1, 2), 10, 11)}))",
+    "('D', frozenset({((1, 2), 11, 10)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 2,
+   "ops": [
+    "('D', frozenset({((1, 2), 11, 10)}))",
+    "('D', frozenset({((1, 2), 10, 11)}))"
+   ],
+   "novel_state": false
+  }
+ ],
+ "max_comp_depth": 3,
+ "level_actions": [],
+ "classes": {
+  "(1, 1)": "autonomous",
+  "(1, 2)": "autonomous",
+  "(3, 7)": "persistent+reset-restored",
+  "(9, 1)": "reversible",
+  "(9, 2)": "reversible",
+  "(9, 8)": "persistent+reset-restored",
+  "(10, 1)": "reversible",
+  "(10, 2)": "reversible"
+ },
+ "reexec_frac": 0.371,
+ "deliberate": {
+  "(('D', frozenset({((1, 2), 11, 10)})), 'fire', None, 3)": 2,
+  "(('D', frozenset({((1, 2), 10, 11)})), 'fire', None, 4)": 2,
+  "(('D', frozenset({((1, 2), 11, 10)})), 'fire', None, 2)": 1,
+  "(('D', frozenset({((3, 7), 14, 15)})), 'visit', 14, None)": 1,
+  "(('D', frozenset({((1, 2), 10, 11)})), 'fire', None, 2)": 1
+ },
+ "entry_conds": {
+  "12": "((1, 2), 11)"
+ },
+ "options": [
+  {
+   "outcome": "('D', frozenset({((9, 8), 18, 19)}))",
+   "kind": "visit",
+   "tval": 18,
+   "aid": null,
+   "attempts": 2,
+   "successes": 23,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {}
+  },
+  {
+   "outcome": "('D', frozenset({((3, 7), 14, 15)}))",
+   "kind": "visit",
+   "tval": 14,
+   "aid": null,
+   "attempts": 8,
+   "successes": 2,
+   "certified": false,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(1, 2)": 11,
+    "(1, 1)": 8
+   }
+  }
+ ],
+ "steps_seen": 7942,
+ "conds": {
+  "(('D', frozenset({((3, 7), 14, 15)})), 'visit', 14, None)": "(((1, 1), 8),)"
+ },
+ "actuated": [],
+ "trials": 7,
+ "trial_log": [
+  [
+   70,
+   "(('D', frozenset({((1, 2), 11, 10)})), 'fire', None, 3)",
+   "None",
+   "confirm",
+   false
+  ],
+  [
+   1194,
+   "(('D', frozenset({((1, 2), 10, 11)})), 'fire', None, 4)",
+   "None",
+   "confirm",
+   false
+  ],
+  [
+   1262,
+   "(('D', frozenset({((1, 2), 11, 10)})), 'fire', None, 2)",
+   "None",
+   "confirm",
+   false
+  ],
+  [
+   1411,
+   "(('D', frozenset({((3, 7), 14, 15)})), 'visit', 14, None)",
+   "(((1, 1), 8),)",
+   "converse",
+   false
+  ],
+  [
+   1870,
+   "(('D', frozenset({((1, 2), 11, 10)})), 'fire', None, 3)",
+   "(((1, 1), 2),)",
+   "converse",
+   true
+  ],
+  [
+   1876,
+   "(('D', frozenset({((1, 2), 10, 11)})), 'fire', None, 4)",
+   "(((1, 1), 2),)",
+   "converse",
+   true
+  ],
+  [
+   1902,
+   "(('D', frozenset({((1, 2), 10, 11)})), 'fire', None, 2)",
+   "(((1, 2), 10),)",
+   "converse",
+   true
+  ]
+ ],
+ "exp_steps": 406,
+ "exp_frac": 0.051,
+ "dup_suppressed": 0,
+ "wait_routes": 1,
+ "nulls_n": 13,
+ "resolved": {
+  "(\"(('D', frozenset({((3, 7), 14, 15)})), 'visit', 14, None)\", (1, 1), 8)": "accepted",
+  "(\"(('D', frozenset({((1, 2), 11, 10)})), 'fire', None, 3)\", (1, 1), 2)": "rejected",
+  "(\"(('D', frozenset({((1, 2), 10, 11)})), 'fire', None, 4)\", (1, 1), 2)": "rejected",
+  "(\"(('D', frozenset({((1, 2), 10, 11)})), 'fire', None, 2)\", (1, 2), 10)": "rejected"
+ },
+ "cand_states": {
+  "(('D', frozenset({((1, 2), 10, 11)})), 'fire', None, 3)": "active",
+  "(('D', frozenset({((1, 2), 11, 10)})), 'fire', None, 3)": "active",
+  "(('D', frozenset({((9, 8), 18, 19)})), 'visit', 18, None)": "active",
+  "(('D', frozenset({((1, 2), 11, 10)})), 'fire', None, 1)": "active",
+  "(('D', frozenset({((3, 7), 14, 15)})), 'visit', 14, None)": "accepted",
+  "(('D', frozenset({((1, 2), 10, 11)})), 'fire', None, 4)": "active",
+  "(('D', frozenset({((1, 2), 11, 10)})), 'fire', None, 4)": "active",
+  "(('D', frozenset({((1, 2), 11, 10)})), 'fire', None, 2)": "active",
+  "(('D', frozenset({((1, 2), 10, 11)})), 'fire', None, 2)": "active",
+  "(('D', frozenset({((1, 2), 10, 11)})), 'fire', None, 1)": "active"
+ },
+ "accounting_violation": false
+}

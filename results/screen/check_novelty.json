@@ -1,0 +1,26 @@
+{
+ "ar25": {
+  "novel": 0.15,
+  "n_test": 40,
+  "dropped": 0,
+  "residual_4000": 0.002506265664160401
+ },
+ "m0r0": {
+  "novel": 0.0,
+  "n_test": 40,
+  "dropped": 0,
+  "residual_4000": 0.0
+ },
+ "sp80": {
+  "novel": 0.25,
+  "n_test": 40,
+  "dropped": 0,
+  "residual_4000": 0.0
+ },
+ "re86": {
+  "novel": 0.2,
+  "n_test": 40,
+  "dropped": 0,
+  "residual_4000": 0.050505050505050504
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "tn36": {
+  "levels": 1,
+  "win_levels": 7,
+  "actions": 4000,
+  "score": 3.1636183885318836,
+  "seconds": 73.41217867680825,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   34,
+   3966,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   32,
+   72,
+   26,
+   40,
+   30,
+   55,
+   62
+  ]
+ }
+}

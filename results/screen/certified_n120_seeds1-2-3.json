@@ -1,0 +1,345 @@
+{
+ "steps": 120,
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "rule": "worst playthrough decides",
+ "certified": [
+  "ar25",
+  "bp35",
+  "cd82",
+  "cn04",
+  "dc22",
+  "g50t",
+  "ka59",
+  "ls20",
+  "m0r0",
+  "re86",
+  "s5i5",
+  "sc25",
+  "sk48",
+  "sp80",
+  "tr87",
+  "tu93",
+  "wa30"
+ ],
+ "rejected": [
+  "ft09",
+  "lf52",
+  "lp85",
+  "r11l",
+  "sb26",
+  "su15",
+  "tn36",
+  "vc33"
+ ],
+ "unstable_verdict": [
+  "r11l",
+  "sb26",
+  "tn36"
+ ],
+ "games": {
+  "ar25": {
+   "headroom_worst": 0.3851529411764705,
+   "headroom_best": 0.45505126050420164,
+   "headroom_spread": 0.06989831932773116,
+   "repeat_f1_max": 0.6148470588235295,
+   "verdicts": {
+    "1": "USABLE",
+    "2": "USABLE",
+    "3": "USABLE"
+   },
+   "worst_verdict": "USABLE"
+  },
+  "bp35": {
+   "headroom_worst": 0.2773109243697479,
+   "headroom_best": 0.4201680672268907,
+   "headroom_spread": 0.1428571428571428,
+   "repeat_f1_max": 0.6638655462184874,
+   "verdicts": {
+    "1": "USABLE",
+    "2": "USABLE",
+    "3": "USABLE"
+   },
+   "worst_verdict": "USABLE"
+  },
+  "cd82": {
+   "headroom_worst": 0.2857142857142857,
+   "headroom_best": 0.33613445378151263,
+   "headroom_spread": 0.050420168067226934,
+   "repeat_f1_max": 0.6794974789915965,
+   "verdicts": {
+    "1": "USABLE",
+    "2": "USABLE",
+    "3": "USABLE"
+   },
+   "worst_verdict": "USABLE"
+  },
+  "cn04": {
+   "headroom_worst": 0.7226890756302521,
+   "headroom_best": 0.7478991596638656,
+   "headroom_spread": 0.025210084033613467,
+   "repeat_f1_max": 0.1942159663865546,
+   "verdicts": {
+    "1": "USABLE",
+    "2": "USABLE",
+    "3": "USABLE"
+   },
+   "worst_verdict": "USABLE"
+  },
+  "dc22": {
+   "headroom_worst": 0.3697478991596639,
+   "headroom_best": 0.4789915966386554,
+   "headroom_spread": 0.10924369747899154,
+   "repeat_f1_max": 0.5966386554621849,
+   "verdicts": {
+    "1": "USABLE",
+    "2": "USABLE",
+    "3": "USABLE"
+   },
+   "worst_verdict": "USABLE"
+  },
+  "ft09": {
+   "headroom_worst": 0.10084033613445376,
+   "headroom_best": 0.18487394957983194,
+   "headroom_spread": 0.08403361344537819,
+   "repeat_f1_max": 0.8991596638655462,
+   "verdicts": {
+    "1": "low headroom",
+    "2": "low headroom",
+    "3": "low headroom"
+   },
+   "worst_verdict": "low headroom"
+  },
+  "g50t": {
+   "headroom_worst": 0.5210084033613445,
+   "headroom_best": 0.5707,
+   "headroom_spread": 0.04969159663865552,
+   "repeat_f1_max": 0.4629764705882353,
+   "verdicts": {
+    "1": "USABLE",
+    "2": "USABLE",
+    "3": "USABLE"
+   },
+   "worst_verdict": "USABLE"
+  },
+  "ka59": {
+   "headroom_worst": 0.46218487394957986,
+   "headroom_best": 0.4957983193277311,
+   "headroom_spread": 0.03361344537815125,
+   "repeat_f1_max": 0.5378151260504201,
+   "verdicts": {
+    "1": "USABLE",
+    "2": "USABLE",
+    "3": "USABLE"
+   },
+   "worst_verdict": "USABLE"
+  },
+  "lf52": {
+   "headroom_worst": 0.025210084033613467,
+   "headroom_best": 0.04201680672268904,
+   "headroom_spread": 0.01680672268907557,
+   "repeat_f1_max": 0.9663865546218487,
+   "verdicts": {
+    "1": "DEAD (almost nothing ever changes)",
+    "2": "DEAD (almost nothing ever changes)",
+    "3": "DEAD (almost nothing ever changes)"
+   },
+   "worst_verdict": "DEAD (almost nothing ever changes)"
+  },
+  "lp85": {
+   "headroom_worst": 0.03361344537815125,
+   "headroom_best": 0.050420168067226934,
+   "headroom_spread": 0.01680672268907568,
+   "repeat_f1_max": 0.9663865546218487,
+   "verdicts": {
+    "1": "DEAD (almost nothing ever changes)",
+    "2": "DEAD (almost nothing ever changes)",
+    "3": "DEAD (almost nothing ever changes)"
+   },
+   "worst_verdict": "DEAD (almost nothing ever changes)"
+  },
+  "ls20": {
+   "headroom_worst": 0.8846588235294117,
+   "headroom_best": 0.9011361344537815,
+   "headroom_spread": 0.01647731092436977,
+   "repeat_f1_max": 0.11534117647058824,
+   "verdicts": {
+    "1": "USABLE",
+    "2": "USABLE",
+    "3": "USABLE"
+   },
+   "worst_verdict": "USABLE"
+  },
+  "m0r0": {
+   "headroom_worst": 0.32212857142857154,
+   "headroom_best": 0.38375294117647063,
+   "headroom_spread": 0.06162436974789909,
+   "repeat_f1_max": 0.6778714285714285,
+   "verdicts": {
+    "1": "USABLE",
+    "2": "USABLE",
+    "3": "USABLE"
+   },
+   "worst_verdict": "USABLE"
+  },
+  "r11l": {
+   "headroom_worst": 0.07563025210084029,
+   "headroom_best": 0.13426134453781502,
+   "headroom_spread": 0.05863109243697473,
+   "repeat_f1_max": 0.9243697478991597,
+   "verdicts": {
+    "1": "low headroom",
+    "2": "DEAD (almost nothing ever changes)",
+    "3": "low headroom"
+   },
+   "worst_verdict": "DEAD (almost nothing ever changes)"
+  },
+  "re86": {
+   "headroom_worst": 0.8929873949579832,
+   "headroom_best": 0.9058512605042017,
+   "headroom_spread": 0.012863865546218545,
+   "repeat_f1_max": 0.1070126050420168,
+   "verdicts": {
+    "1": "USABLE",
+    "2": "USABLE",
+    "3": "USABLE"
+   },
+   "worst_verdict": "USABLE"
+  },
+  "s5i5": {
+   "headroom_worst": 0.46175378151260504,
+   "headroom_best": 0.5630252100840336,
+   "headroom_spread": 0.10127142857142857,
+   "repeat_f1_max": 0.538246218487395,
+   "verdicts": {
+    "1": "USABLE",
+    "2": "USABLE",
+    "3": "USABLE"
+   },
+   "worst_verdict": "USABLE"
+  },
+  "sb26": {
+   "headroom_worst": 0.19327731092436973,
+   "headroom_best": 0.31932773109243695,
+   "headroom_spread": 0.12605042016806722,
+   "repeat_f1_max": 0.8067226890756303,
+   "verdicts": {
+    "1": "low headroom",
+    "2": "USABLE",
+    "3": "USABLE"
+   },
+   "worst_verdict": "low headroom"
+  },
+  "sc25": {
+   "headroom_worst": 0.5703067226890756,
+   "headroom_best": 0.6347336134453783,
+   "headroom_spread": 0.0644268907563027,
+   "repeat_f1_max": 0.42969327731092444,
+   "verdicts": {
+    "1": "USABLE",
+    "2": "USABLE",
+    "3": "USABLE"
+   },
+   "worst_verdict": "USABLE"
+  },
+  "sk48": {
+   "headroom_worst": 0.4668016806722689,
+   "headroom_best": 0.5350966386554622,
+   "headroom_spread": 0.0682949579831933,
+   "repeat_f1_max": 0.5331983193277311,
+   "verdicts": {
+    "1": "USABLE",
+    "2": "USABLE",
+    "3": "USABLE"
+   },
+   "worst_verdict": "USABLE"
+  },
+  "sp80": {
+   "headroom_worst": 0.34186638655462187,
+   "headroom_best": 0.40056050420168077,
+   "headroom_spread": 0.0586941176470589,
+   "repeat_f1_max": 0.6581336134453781,
+   "verdicts": {
+    "1": "USABLE",
+    "2": "USABLE",
+    "3": "USABLE"
+   },
+   "worst_verdict": "USABLE"
+  },
+  "su15": {
+   "headroom_worst": 0.0,
+   "headroom_best": 0.04201680672268904,
+   "headroom_spread": 0.04201680672268904,
+   "repeat_f1_max": 1.0,
+   "verdicts": {
+    "1": "DEAD (almost nothing ever changes)",
+    "2": "DEAD (almost nothing ever changes)",
+    "3": "DEAD (almost nothing ever changes)"
+   },
+   "worst_verdict": "DEAD (almost nothing ever changes)"
+  },
+  "tn36": {
+   "headroom_worst": 0.09243697478991597,
+   "headroom_best": 0.15966386554621848,
+   "headroom_spread": 0.0672268907563025,
+   "repeat_f1_max": 0.907563025210084,
+   "verdicts": {
+    "1": "DEAD (almost nothing ever changes)",
+    "2": "low headroom",
+    "3": "low headroom"
+   },
+   "worst_verdict": "DEAD (almost nothing ever changes)"
+  },
+  "tr87": {
+   "headroom_worst": 0.7899159663865546,
+   "headroom_best": 0.8333764705882353,
+   "headroom_spread": 0.04346050420168068,
+   "repeat_f1_max": 0.21008403361344538,
+   "verdicts": {
+    "1": "USABLE",
+    "2": "USABLE",
+    "3": "USABLE"
+   },
+   "worst_verdict": "USABLE"
+  },
+  "tu93": {
+   "headroom_worst": 0.3613445378151261,
+   "headroom_best": 0.4369747899159664,
+   "headroom_spread": 0.07563025210084029,
+   "repeat_f1_max": 0.5840336134453782,
+   "verdicts": {
+    "1": "USABLE",
+    "2": "USABLE",
+    "3": "USABLE"
+   },
+   "worst_verdict": "USABLE"
+  },
+  "vc33": {
+   "headroom_worst": 0.0,
+   "headroom_best": 0.03361344537815125,
+   "headroom_spread": 0.03361344537815125,
+   "repeat_f1_max": 1.0,
+   "verdicts": {
+    "1": "DEAD (almost nothing ever changes)",
+    "2": "DEAD (almost nothing ever changes)",
+    "3": "DEAD (almost nothing ever changes)"
+   },
+   "worst_verdict": "DEAD (almost nothing ever changes)"
+  },
+  "wa30": {
+   "headroom_worst": 0.6050420168067228,
+   "headroom_best": 0.7045899159663865,
+   "headroom_spread": 0.09954789915966378,
+   "repeat_f1_max": 0.3949579831932773,
+   "verdicts": {
+    "1": "USABLE",
+    "2": "USABLE",
+    "3": "USABLE"
+   },
+   "worst_verdict": "USABLE"
+  }
+ }
+}

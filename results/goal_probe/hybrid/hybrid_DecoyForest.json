@@ -1,0 +1,28 @@
+{
+ "arm": "hybrid",
+ "win": true,
+ "levels": 2,
+ "actions": 1459,
+ "steps_seen": 1449,
+ "resets": 9,
+ "judge_calls": 0,
+ "ledger": [],
+ "screened": 43,
+ "conds": {},
+ "entry_conds": {
+  "10": "((4, 5), 13)"
+ },
+ "deliberate": {
+  "(('D', frozenset({((2, 2), 2, 8)})), 'touch', 2, 4)": 5,
+  "(('D', frozenset({((2, 7), 2, 9)})), 'touch', 2, 3)": 4,
+  "(('D', frozenset({((7, 2), 11, 2)})), 'touch', 11, 1)": 2,
+  "(('D', frozenset({((2, 7), 9, 2)})), 'touch', 9, 1)": 2,
+  "(('D', frozenset({((7, 7), 2, 14)})), 'touch', 2, 4)": 2,
+  "(('D', frozenset({((7, 2), 11, 2)})), 'touch', 11, 2)": 1,
+  "(('D', frozenset({((2, 2), 8, 2)})), 'touch', 8, 2)": 1,
+  "(('D', frozenset({((7, 7), 14, 2)})), 'touch', 14, 1)": 1,
+  "(('D', frozenset({((7, 2), 11, 2)})), 'touch', 11, 3)": 1,
+  "(('D', frozenset({((2, 2), 8, 2)})), 'touch', 8, 3)": 1
+ },
+ "accounting_violation": false
+}

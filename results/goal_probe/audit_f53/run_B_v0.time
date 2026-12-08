@@ -1,0 +1,23 @@
+	Command being timed: "timeout 1200 env ARC_AE_PKG=/home/raoulbia/projects-misc/kaggle-arc-agi/src MPLBACKEND=agg /home/raoulbia/.python-vllm-custom/bin/python main.py --agent myagentv0 --game cd82,dc22,ft09,lf52,sb26,sc25,sp80"
+	User time (seconds): 376.10
+	System time (seconds): 26.64
+	Percent of CPU this job got: 80%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:17.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1592612
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 423794
+	Voluntary context switches: 396773
+	Involuntary context switches: 1584
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1042144
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

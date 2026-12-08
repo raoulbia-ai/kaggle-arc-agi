@@ -1,0 +1,134 @@
+{
+ "re86": {
+  "levels": 3,
+  "win_levels": 8,
+  "actions": 300,
+  "score": 14.201172799959064,
+  "seconds": 5.304565666010603,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   47,
+   51,
+   66,
+   136,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   26,
+   42,
+   86,
+   108,
+   189,
+   139,
+   424,
+   241
+  ]
+ },
+ "r11l": {
+  "levels": 1,
+  "win_levels": 6,
+  "actions": 300,
+  "score": 1.881438289601555,
+  "seconds": 7.716883471002802,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   35,
+   265,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   22,
+   33,
+   51,
+   26,
+   52,
+   49
+  ]
+ },
+ "tn36": {
+  "levels": 1,
+  "win_levels": 7,
+  "actions": 300,
+  "score": 3.1636183885318836,
+  "seconds": 10.457999308942817,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   34,
+   266,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   32,
+   72,
+   26,
+   40,
+   30,
+   55,
+   62
+  ]
+ },
+ "cn04": {
+  "levels": 1,
+  "win_levels": 6,
+  "actions": 300,
+  "score": 0.12782922866232257,
+  "seconds": 5.350094541092403,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   177,
+   123,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   29,
+   54,
+   85,
+   300,
+   208,
+   113
+  ]
+ },
+ "wa30": {
+  "levels": 0,
+  "win_levels": 9,
+  "actions": 300,
+  "score": 0.0,
+  "seconds": 23.884456244995818,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   300,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   71,
+   119,
+   183,
+   98,
+   368,
+   68,
+   79,
+   442,
+   415
+  ]
+ }
+}

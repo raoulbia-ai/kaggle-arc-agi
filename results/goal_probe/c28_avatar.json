@@ -1,0 +1,362 @@
+[
+ {
+  "seed": 700,
+  "spawn_bbox": "x26-37",
+  "av_wander_end": [
+   31,
+   50
+  ],
+  "d_wander": 12,
+  "av_commit": [
+   31,
+   50
+  ],
+  "d_commit": 12,
+  "in_region": false,
+  "obj_age": 0,
+  "t_arm_to_commit": 23,
+  "out": "fail"
+ },
+ {
+  "seed": 701,
+  "spawn_bbox": "x18-24",
+  "av_wander_end": [
+   19,
+   38
+  ],
+  "d_wander": 8,
+  "av_commit": [
+   20,
+   49
+  ],
+  "d_commit": 11,
+  "in_region": false,
+  "obj_age": 0,
+  "t_arm_to_commit": 20,
+  "out": "fail"
+ },
+ {
+  "seed": 702,
+  "spawn_bbox": "x39-45",
+  "av_wander_end": [
+   43,
+   38
+  ],
+  "d_wander": 7,
+  "av_commit": [
+   42,
+   49
+  ],
+  "d_commit": 11,
+  "in_region": false,
+  "obj_age": 0,
+  "t_arm_to_commit": 35,
+  "out": "CONV"
+ },
+ {
+  "seed": 703,
+  "spawn_bbox": "x35-47",
+  "av_wander_end": [
+   42,
+   49
+  ],
+  "d_wander": 11,
+  "av_commit": [
+   42,
+   49
+  ],
+  "d_commit": 11,
+  "in_region": false,
+  "obj_age": 0,
+  "t_arm_to_commit": 53,
+  "out": "CONV"
+ },
+ {
+  "seed": 704,
+  "spawn_bbox": "x35-47",
+  "av_wander_end": [
+   42,
+   27
+  ],
+  "d_wander": 7,
+  "av_commit": [
+   43,
+   38
+  ],
+  "d_commit": 7,
+  "in_region": false,
+  "obj_age": 0,
+  "t_arm_to_commit": 14,
+  "out": "fail"
+ },
+ {
+  "seed": 800,
+  "spawn_bbox": "x16-28",
+  "av_wander_end": [
+   20,
+   27
+  ],
+  "d_wander": 7,
+  "av_commit": [
+   19,
+   38
+  ],
+  "d_commit": 8,
+  "in_region": false,
+  "obj_age": 0,
+  "t_arm_to_commit": 47,
+  "out": "fail"
+ },
+ {
+  "seed": 801,
+  "spawn_bbox": "x35-47",
+  "av_wander_end": [
+   42,
+   49
+  ],
+  "d_wander": 11,
+  "av_commit": [
+   42,
+   49
+  ],
+  "d_commit": 11,
+  "in_region": false,
+  "obj_age": 0,
+  "t_arm_to_commit": 11,
+  "out": "CONV"
+ },
+ {
+  "seed": 802,
+  "spawn_bbox": "x35-47",
+  "av_wander_end": [
+   42,
+   27
+  ],
+  "d_wander": 7,
+  "av_commit": [
+   43,
+   38
+  ],
+  "d_commit": 7,
+  "in_region": false,
+  "obj_age": 0,
+  "t_arm_to_commit": 95,
+  "out": "fail"
+ },
+ {
+  "seed": 803,
+  "spawn_bbox": "x35-47",
+  "av_wander_end": [
+   42,
+   49
+  ],
+  "d_wander": 11,
+  "av_commit": [
+   42,
+   49
+  ],
+  "d_commit": 11,
+  "in_region": false,
+  "obj_age": 0,
+  "t_arm_to_commit": 23,
+  "out": "CONV"
+ },
+ {
+  "seed": 804,
+  "spawn_bbox": "x18-24",
+  "av_wander_end": [
+   19,
+   38
+  ],
+  "d_wander": 8,
+  "av_commit": [
+   20,
+   49
+  ],
+  "d_commit": 11,
+  "in_region": false,
+  "obj_age": 0,
+  "t_arm_to_commit": 17,
+  "out": "fail"
+ },
+ {
+  "seed": 900,
+  "spawn_bbox": "x26-37",
+  "av_wander_end": [
+   31,
+   26
+  ],
+  "d_wander": 8,
+  "av_commit": [
+   31,
+   26
+  ],
+  "d_commit": 8,
+  "in_region": false,
+  "obj_age": 0,
+  "t_arm_to_commit": 35,
+  "out": "fail"
+ },
+ {
+  "seed": 901,
+  "spawn_bbox": "x35-47",
+  "av_wander_end": [
+   42,
+   27
+  ],
+  "d_wander": 7,
+  "av_commit": [
+   43,
+   38
+  ],
+  "d_commit": 7,
+  "in_region": false,
+  "obj_age": 0,
+  "t_arm_to_commit": 5,
+  "out": "fail"
+ },
+ {
+  "seed": 902,
+  "spawn_bbox": "x16-28",
+  "av_wander_end": [
+   20,
+   27
+  ],
+  "d_wander": 7,
+  "av_commit": [
+   19,
+   38
+  ],
+  "d_commit": 8,
+  "in_region": false,
+  "obj_age": 0,
+  "t_arm_to_commit": 23,
+  "out": "fail"
+ },
+ {
+  "seed": 903,
+  "spawn_bbox": "x26-37",
+  "av_wander_end": [
+   31,
+   26
+  ],
+  "d_wander": 8,
+  "av_commit": [
+   31,
+   26
+  ],
+  "d_commit": 8,
+  "in_region": false,
+  "obj_age": 0,
+  "t_arm_to_commit": 17,
+  "out": "fail"
+ },
+ {
+  "seed": 904,
+  "spawn_bbox": "x35-47",
+  "av_wander_end": [
+   42,
+   49
+  ],
+  "d_wander": 11,
+  "av_commit": [
+   42,
+   49
+  ],
+  "d_commit": 11,
+  "in_region": false,
+  "obj_age": 0,
+  "t_arm_to_commit": 38,
+  "out": "CONV"
+ },
+ {
+  "seed": 1000,
+  "spawn_bbox": "x26-37",
+  "av_wander_end": [
+   31,
+   26
+  ],
+  "d_wander": 8,
+  "av_commit": [
+   31,
+   26
+  ],
+  "d_commit": 8,
+  "in_region": false,
+  "obj_age": 0,
+  "t_arm_to_commit": 5,
+  "out": "fail"
+ },
+ {
+  "seed": 1001,
+  "spawn_bbox": "x35-47",
+  "av_wander_end": [
+   42,
+   27
+  ],
+  "d_wander": 7,
+  "av_commit": [
+   43,
+   38
+  ],
+  "d_commit": 7,
+  "in_region": false,
+  "obj_age": 0,
+  "t_arm_to_commit": 11,
+  "out": "fail"
+ },
+ {
+  "seed": 1002,
+  "spawn_bbox": "x26-37",
+  "av_wander_end": [
+   31,
+   50
+  ],
+  "d_wander": 12,
+  "av_commit": [
+   31,
+   50
+  ],
+  "d_commit": 12,
+  "in_region": false,
+  "obj_age": 0,
+  "t_arm_to_commit": 5,
+  "out": "fail"
+ },
+ {
+  "seed": 1003,
+  "spawn_bbox": "x35-47",
+  "av_wander_end": [
+   42,
+   27
+  ],
+  "d_wander": 7,
+  "av_commit": [
+   43,
+   38
+  ],
+  "d_commit": 7,
+  "in_region": false,
+  "obj_age": 0,
+  "t_arm_to_commit": 5,
+  "out": "fail"
+ },
+ {
+  "seed": 1004,
+  "spawn_bbox": "x18-24",
+  "av_wander_end": [
+   19,
+   38
+  ],
+  "d_wander": 8,
+  "av_commit": [
+   20,
+   49
+  ],
+  "d_commit": 11,
+  "in_region": false,
+  "obj_age": 0,
+  "t_arm_to_commit": 17,
+  "out": "fail"
+ }
+]

@@ -1,0 +1,22 @@
+{
+ "ar25": {
+  "wrong_cells": 2349,
+  "move_pct": 100.0,
+  "shape_pct": 0.0
+ },
+ "m0r0": {
+  "wrong_cells": 1400,
+  "move_pct": 100.0,
+  "shape_pct": 0.0
+ },
+ "sp80": {
+  "wrong_cells": 3360,
+  "move_pct": 92.38095238095238,
+  "shape_pct": 7.6190476190476195
+ },
+ "re86": {
+  "wrong_cells": 879,
+  "move_pct": 84.98293515358361,
+  "shape_pct": 15.017064846416384
+ }
+}

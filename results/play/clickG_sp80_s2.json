@@ -1,0 +1,26 @@
+{
+ "sp80": {
+  "levels": 1,
+  "win_levels": 6,
+  "actions": 200,
+  "score": 4.761904761904762,
+  "seconds": 1.3633730099536479,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   18,
+   182,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   39,
+   58,
+   25,
+   148,
+   96,
+   152
+  ]
+ }
+}

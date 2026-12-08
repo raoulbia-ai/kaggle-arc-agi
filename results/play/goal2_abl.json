@@ -1,0 +1,30 @@
+{
+ "re86": {
+  "levels": 3,
+  "win_levels": 8,
+  "actions": 300,
+  "score": 16.50925925925926,
+  "seconds": 5.55408404301852,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   30,
+   45,
+   60,
+   165,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   26,
+   42,
+   86,
+   108,
+   189,
+   139,
+   424,
+   241
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "stage": "DONE",
+ "events": [
+  "2026-09-14T14:01:38 waiting for ['/home/raoulbia/projects-misc/kaggle-arc-agi/replicates/control/status.json']",
+  "2026-09-14T16:21:41 pushed raoulbiagioni/taaf-duck-nowipe-flashnext v1",
+  "2026-09-14T16:26:42 status QUEUED",
+  "2026-09-14T16:31:43 status RUNNING",
+  "2026-09-14T18:57:13 status COMPLETE",
+  "2026-09-14T18:57:54 DONE {'bundle': 6.052038015875532, 'levels': 32, 'runs': 25, 'transcripts': 25}"
+ ],
+ "wait_note": "waiting",
+ "updated": "2026-09-14T18:57:54",
+ "version": 1,
+ "kstatus": "COMPLETE",
+ "info": {
+  "bundle": 6.052038015875532,
+  "levels": 32,
+  "runs": 25,
+  "transcripts": 25
+ }
+}

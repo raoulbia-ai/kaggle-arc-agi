@@ -1,0 +1,110 @@
+{
+ "sb26": {
+  "levels": 0,
+  "win_levels": 8,
+  "actions": 4000,
+  "score": 0.0,
+  "seconds": 23.651884391903877,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   4000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   18,
+   28,
+   18,
+   19,
+   31,
+   23,
+   58,
+   18
+  ]
+ },
+ "lf52": {
+  "levels": 0,
+  "win_levels": 10,
+  "actions": 4000,
+  "score": 0.0,
+  "seconds": 39.31202941806987,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   4000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   32,
+   81,
+   60,
+   71,
+   205,
+   148,
+   244,
+   109,
+   164,
+   225
+  ]
+ },
+ "ft09": {
+  "levels": 0,
+  "win_levels": 6,
+  "actions": 4000,
+  "score": 0.0,
+  "seconds": 133.25687243591528,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   4000,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   43,
+   12,
+   23,
+   28,
+   65,
+   37
+  ]
+ },
+ "sp80": {
+  "levels": 1,
+  "win_levels": 6,
+  "actions": 4000,
+  "score": 0.4156828020464385,
+  "seconds": 161.75495601503644,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   132,
+   3868,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   39,
+   58,
+   25,
+   148,
+   96,
+   152
+  ]
+ }
+}

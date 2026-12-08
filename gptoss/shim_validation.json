@@ -1,0 +1,23 @@
+{
+ "at": "2026-09-13T08:29:43",
+ "what": "Shim validated against GENUINE vLLM 0.19.0 code on this box (supersedes the residual-risk line in PREREG_v2_amendment.md, which said 0.19 could not be executed locally). The amendment file itself is left byte-identical so its frozen hash still verifies.",
+ "how": "vllm==0.19.0 aarch64 wheel (vllm-0.19.0-cp38-abi3-manylinux_2_31_aarch64.whl) installed in a throwaway venv (duck-harness/gptoss/venv019), torch 2.10.0+cu130 resolved from the existing serving env by appending its site-packages LAST. The wheel's compiled extension links libcudart.so.12 while this box is CUDA 13, so vllm._C and vllm._C_stable_libtorch were stubbed; the harmony parse path never calls them.",
+ "correction": "My earlier claim that vLLM 0.19.0 is not on PyPI and is x86-only was WRONG - caused by passing --platform manylinux1_x86_64 to pip download, which filtered out every modern wheel. PyPI has both manylinux_2_31 aarch64 and x86_64 wheels for 0.19.0 (uploaded 2026-04-03).",
+ "control_shim_off": {
+  "well-formed": "OK",
+  "tool call + trailing text": "HarmonyError: Unexpected token 427 while expecting start token 200006",
+  "text after <|end|>": "HarmonyError: Unexpected token 10620 ...",
+  "fake tool-author turn": "HarmonyError: Unknown role: functions.python"
+ },
+ "treatment_shim_on": {
+  "well-formed": "OK (identical output)",
+  "tool call + trailing text": "OK - tool call {\"code\": \"print(1)\"} recovered",
+  "text after <|end|>": "OK - analysis recovered, no tool call",
+  "fake tool-author turn": "OK - analysis recovered"
+ },
+ "also_confirmed": "harmony_utils.parse_output_into_messages and openai_tool_parser.parse_output_into_messages are the SAME object, so patching both module attributes (as the shim does) is required; the sitecustomize import-hook delivery worked inside a real vLLM process (banner printed, modules patched at import).",
+ "sha256": {
+  "vllm_harmony_tolerance.py": "78ccf9848be46e0db5eaa2ca2eead922e3f70215a51561916a099a546a5d265d",
+  "vllmpatch/sitecustomize.py": "1de7b2fe54f70e3fd33fe85b40e59b94c0e3dc826cd4670c0de61ebab926cf38"
+ }
+}

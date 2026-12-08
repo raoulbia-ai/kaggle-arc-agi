@@ -1,0 +1,366 @@
+diff --git a/src/arc_action_economy/goal_agent.py b/src/arc_action_economy/goal_agent.py
+index 4bb09c7..adb7ad2 100644
+--- a/src/arc_action_economy/goal_agent.py
++++ b/src/arc_action_economy/goal_agent.py
+@@ -371,6 +371,19 @@ class GoalAgent(ClickMixin, NavAgent):
+                 self._learn_click_death(prev_G, self.last_click); ev["death_click"] = list(self.last_click)
+             for s in self.slots:
+                 s["anchor"] = None
++                if died and s.get("shape_key") and s["mask"]:
++                    # the frame is the source of truth: find the mover's owned colour and verify the shape
++                    pc = s.get("pix_colours")
++                    c0 = max(pc, key=pc.get) if pc else s["primary"]
++                    comps = _components(G, c0)
++                    if len(comps) == 1:
++                        x0, y0 = comps[0][0], comps[0][1]
++                        for cand in ((x0, y0), (x0, y0 - 1), (x0 - 1, y0)):
++                            n_ok = sum(1 for dx, dy in s["mask"] if 0 <= cand[0] + dx < G.shape[1] and 0 <= cand[1] + dy < G.shape[0]
++                                       and int(G[cand[1] + dy, cand[0] + dx]) in s["colours"])
++                            if n_ok >= 0.85 * len(s["mask"]):
++                                s["anchor"] = cand; ev.setdefault("re_anchored", []).append(cand); break
++                    continue
+                 sa = s.get("start_anchor")
+                 if died and sa is not None and s["mask"]:
+                     n_ok = sum(1 for dx, dy in s["mask"] if 0 <= sa[0] + dx < G.shape[1] and 0 <= sa[1] + dy < G.shape[0]
+@@ -388,16 +401,18 @@ class GoalAgent(ClickMixin, NavAgent):
+         if self.last_key in KEYS:
+             parent_moved = "moved" in ev
+             v = self._estimate_shift(prev_G, G, bg)
+-            feat = (self.last[3], self.last[4]) if self.last is not None else (None, None)
++            feat = (self.last[0], self.last[3], self.last[4]) if self.last is not None else (None, None, None)
+             if v is None:
+                 ev.pop("moved", None); ev["blocked"] = True
+                 self.path = []
+-                if parent_moved and feat[0] is not None:          # the parent counted a move: correct it
++                if self.last is not None and self.last[1] is not None:
++                    self.blocked_edges.add((self.last[1], self.last[0]))
++                if parent_moved and feat[1] is not None:          # the parent counted a move: correct it
+                     self.pass_tab[feat][0] = max(0, self.pass_tab[feat][0] - 1); self.pass_tab[feat][1] += 1
+             else:
+                 if ev.get("moved") != v:
+                     ev["moved"] = v; ev.pop("blocked", None)
+-                if not parent_moved and feat[0] is not None:
++                if not parent_moved and feat[1] is not None:
+                     self.pass_tab[feat][1] = max(0, self.pass_tab[feat][1] - 1); self.pass_tab[feat][0] += 1
+                 self.vec_hist[self.last_key][v] += 1
+                 v_mode = self.vec_hist[self.last_key].most_common(1)[0][0]
+@@ -422,6 +437,77 @@ class GoalAgent(ClickMixin, NavAgent):
+         self._update_static(G)
+         return ev
+ 
++    def _frame_read_identity(self, G, pix, v, ev):
++        """frame-extracted object identity for movers that own their colour: True if the move was handled."""
++        bg = self._bg(G)
++        owned = None
++        for c in {int(G[y, x]) for x, y in pix}:
++            if c == bg:
++                continue
++            comps = _components(G, c)
++            if len(comps) == 1 and comps[0][4] >= 0.6 * len(pix) and len(pix) >= 6:
++                x0, y0, x1, y1, n = comps[0]
++                cells = {(int(x) + x0, int(y) + y0) for y, x in zip(*np.where(G[y0:y1 + 1, x0:x1 + 1] == c))}
++                if len(cells & pix) >= 0.5 * len(cells):
++                    owned = (c, cells, (x0, y0, x1, y1)); break
++        if owned is None:
++            return False
++        c, cells, (bx0, by0, bx1, by1) = owned
++        # absorb markings of other colours that moved with it, strictly within the component's box (+1)
++        full = set(cells) | {p for p in pix if bx0 - 1 <= p[0] <= bx1 + 1 and by0 - 1 <= p[1] <= by1 + 1}
++        ax0 = min(p[0] for p in full); ay0 = min(p[1] for p in full)
++        shape = frozenset((x - ax0, y - ay0) for x, y in full)
++        anchor = (ax0, ay0)
++        i = None
++        for j, sl in enumerate(self.slots):
++            if sl.get("shape_key") == shape or (sl["mask"] and frozenset(sl["mask"]) == shape):
++                i = j; break
++        created = False
++        if i is None and not self.switch_pending and self.active is not None and self.slots[self.active]["mask"]:
++            m0 = frozenset(self.slots[self.active]["mask"])
++            if len(m0 & shape) >= 0.8 * min(len(m0), len(shape)) and abs(len(m0) - len(shape)) <= 0.3 * max(len(shape), 1):
++                i = self.active                                   # the same object with a marking flipped
++        if i is None:
++            if not self.switch_pending:
++                return False                                      # unexplained on an ordinary move: F37 path decides
++            self.slots.append({"mask": set(), "anchor": None, "colours": {c}, "primary": c,
++                               "rel_count": collections.Counter(), "nmask": 0, "axes": set(), "moves": 0,
++                               "placed": False, "shape_key": None, "pix_colours": collections.Counter()})
++            i = len(self.slots) - 1; created = True; ev["new_mover"] = i
++        sl = self.slots[i]
++        sl["rel_count"] = collections.Counter({r: 1 for r in shape}); sl["nmask"] = max(1, sl["nmask"])
++        sl["mask"] = set(shape); sl["anchor"] = anchor; sl["shape_key"] = shape
++        pc = collections.Counter(int(G[anchor[1] + dy, anchor[0] + dx]) for dx, dy in shape
++                                 if 0 <= anchor[0] + dx < G.shape[1] and 0 <= anchor[1] + dy < G.shape[0])
++        sl["colours"] = set(pc) or {c}; sl["pix_colours"] = pc
++        sl["moves"] += 1; sl["axes"].add(0 if v[0] else 1)
++        self.seen_level.add(i); self.discovered.add(i)
++        ev.setdefault("identity", {})[int(i)] = 1.0
++        if self.active != i:
++            ev["active_mover"] = i
++        if getattr(self, "attempt_t", 0) <= 1 and sl.get("start_anchor") is None:
++            sl["start_anchor"] = (anchor[0] - v[0], anchor[1] - v[1])
++        if self.switch_pending and self.switch_from is not None and self.switch_from != i:
++            self.order[self.switch_from] = i; ev["switch_order"] = [self.switch_from, i]
++            prev_s = self.slots[self.switch_from]
++            if prev_s["anchor"] is not None and prev_s["mask"]:
++                a0p = prev_s["anchor"]
++                n_ok = sum(1 for dx, dy in prev_s["mask"] if 0 <= a0p[0] + dx < G.shape[1] and 0 <= a0p[1] + dy < G.shape[0]
++                           and int(G[a0p[1] + dy, a0p[0] + dx]) in prev_s["colours"])
++                if n_ok < 0.5 * len(prev_s["mask"]):
++                    g = self.avatar.get(self.switch_from, self.avatar.get(i, min(self.switch_from, i)))
++                    self.avatar[self.switch_from] = g; self.avatar[i] = g
++                    mw0 = max(dx for dx, dy in prev_s["mask"]) + 1; mh0 = max(dy for dx, dy in prev_s["mask"]) + 1
++                    self.avatar_centre[g] = (a0p[0] + mw0 // 2, a0p[1] + mh0 // 2)
++                    prev_s["anchor"] = None; prev_s["placed"] = False
++                    ev["avatars"] = [self.switch_from, i, g]
++            if not created and i in self.seen_level:
++                self.discovery_done = True; ev["discovery_done"] = True
++        if sl["placed"]:
++            sl["placed"] = False
++        self.active = i; self.switch_pending = False; self.switch_from = None
++        return True
++
+     def _attribute_move(self, G, pix, lead, v, ev):
+         """which mover moved?  Identity from the LEADING EDGE (pixels that changed to the mover's
+         colours): a static structure lying along the move is shift-consistent but never changes, so
+@@ -430,6 +516,13 @@ class GoalAgent(ClickMixin, NavAgent):
+         cols = {int(G[y, x]) for x, y in pix}
+         i = None
+         lead = lead or pix
++        # ---- F44 unified perception: an OWNED colour (exactly one component on the board) is read off the
++        # frame -- exact pixels, exact anchor, identity by shape; the F37 frequency path below remains the
++        # fallback for shared-colour and occluded movers.
++        if not ABL_COLOUR_MOVERS:
++            handled = self._frame_read_identity(G, pix, v, ev)
++            if handled:
++                return
+         if ABL_COLOUR_MOVERS:                                        # v1 identity: by colour
+             for j, s in enumerate(self.slots):
+                 if s["colours"] & cols and (s["primary"] in cols):
+@@ -443,7 +536,7 @@ class GoalAgent(ClickMixin, NavAgent):
+                 a = (s["anchor"][0] + v[0], s["anchor"][1] + v[1])
+                 placed = {(a[0] + dx, a[1] + dy) for dx, dy in s["mask"]}
+                 ov = len(lead_j & placed)
+-                if ov >= 0.8 * min(len(lead_j), len(s["mask"])) and ov >= 0.5 * len(lead_j):
++                if ov >= 0.8 * min(len(lead_j), len(s["mask"])) and (s.get("shape_key") or ov >= 0.5 * len(lead_j)):
+                     best, best_score = self.active, 2.0
+             order = sorted(range(len(self.slots)), key=lambda j: (0 if self.slots[j]["anchor"] is not None else 1))
+             for j in (order if best is None else []):
+@@ -467,11 +560,23 @@ class GoalAgent(ClickMixin, NavAgent):
+                 expl = ov / max(1, min(len(lead_j), len(s["mask"])))
+                 present = sum(1 for (x, y) in placed if 0 <= x < G.shape[1] and 0 <= y < G.shape[0] and int(G[y, x]) in s["colours"]) / max(1, len(s["mask"]))
+                 score = expl + present
+-                if expl >= 0.8 and ov >= 0.5 * len(lead_j) and present >= 0.6 and score > best_score:
++                if expl >= 0.8 and (s.get("shape_key") or ov >= 0.5 * len(lead_j)) and present >= 0.6 and score > best_score:
+                     best, best_score = j, score
+             if best is not None:
+                 i = best
+                 ev.setdefault("identity", {})[int(i)] = round(best_score / 2, 2)
++        if i is None and not self.switch_pending and self.active is not None:
++            sa = self.slots[self.active]
++            if sa.get("shape_key") and sa["anchor"] is not None:
++                a0 = sa["anchor"]
++                n_ok = sum(1 for dx, dy in sa["mask"] if 0 <= a0[0] + dx < G.shape[1] and 0 <= a0[1] + dy < G.shape[0]
++                           and int(G[a0[1] + dy, a0[0] + dx]) in sa["colours"])
++                if n_ok >= 0.9 * len(sa["mask"]):
++                    ev["blocked"] = True; ev.pop("moved", None)   # the mover did not move; the change is scene churn
++                    self.path = []
++                    if self.last is not None and self.last[1] is not None:
++                        self.blocked_edges.add((self.last[1], self.last[0]))
++                    return
+         if i is None:
+             primary = max(cols, key=lambda c: sum(1 for x, y in pix if G[y, x] == c))
+             self.slots.append({"mask": set(), "anchor": None, "colours": set(cols), "primary": primary,
+@@ -514,7 +619,10 @@ class GoalAgent(ClickMixin, NavAgent):
+                 anchor, _n = self._fit(pix, slot["mask"], near=None)
+         if anchor is None:
+             return
+-        self._update_mask(slot, pix, anchor, G)
++        if slot.get("shape_key"):
++            slot["anchor"] = anchor                               # a frame-read mask is not diluted by partial evidence
++        else:
++            self._update_mask(slot, pix, anchor, G)
+         if len(slot["axes"]) >= 2 and slot["nmask"] >= 4:
+             self.discovered.add(i)
+ 
+@@ -775,13 +883,19 @@ class GoalAgent(ClickMixin, NavAgent):
+                 ny = len(slot.get("probe_keys", [])) - nx
+                 want_x = nx <= ny
+                 cand = [k for k, v in self.vec.items() if k in keys and ((v[0] != 0) if want_x else (v[1] != 0))] or keys
++                a0 = slot.get("anchor")
++                if a0 is not None:
++                    safe = [k for k in cand if (tuple(a0), k) not in self.death_edges and (tuple(a0), k) not in self.blocked_edges]
++                    cand = safe or cand
+                 pk = slot.setdefault("probe_keys", [])
+                 # go back along the last key of this axis when possible (stay near the start)
+                 last_same = [k for k in reversed(pk) if k in cand]
+                 key = ({1: 2, 2: 1, 3: 4, 4: 3}[last_same[0]] if last_same and {1: 2, 2: 1, 3: 4, 4: 3}[last_same[0]] in cand else self.rng.choice(cand))
+                 pk.append(key); reason = "probe axis"
+             else:
+-                order = sorted(keys, key=lambda k: (self.probe_counts[k], self.rng.random()))
++                a0 = slot.get("anchor") if slot is not None else None
++                kk = [k for k in keys if a0 is None or ((tuple(a0), k) not in self.death_edges and (tuple(a0), k) not in self.blocked_edges)] or keys
++                order = sorted(kk, key=lambda k: (self.probe_counts[k], self.rng.random()))
+                 key = order[0]; self.probe_counts[key] += 1; reason = "probe"
+         # ---- discover every mover (cycle the switch until a known mover recurs)
+         if key is None and modes and not self.discovery_done:
+@@ -841,6 +955,7 @@ class GoalAgent(ClickMixin, NavAgent):
+                                            "key": 0, "reason": f"plan {len(self.path)} > budget {left:.0f}: RESET", "events": ev})
+                         self.log(f"[goal] {self.game} s{self.step_n} L{self.level} RESET: plan {len(self.path)} > budget left {left:.0f}")
+                         self.attempt_actions = 0; self.counter_hist = []; self.path = []
++                        self.blocked_edges = set()
+                         for s2 in self.slots:
+                             s2["anchor"] = None
+                         self.assignments = []; self.attempted_assign = set(); self.pending = {}
+diff --git a/src/arc_action_economy/nav_agent.py b/src/arc_action_economy/nav_agent.py
+index 7be6ed9..26c2cec 100644
+--- a/src/arc_action_economy/nav_agent.py
++++ b/src/arc_action_economy/nav_agent.py
+@@ -103,6 +103,7 @@ class NavAgent:
+         self.death_rel: set = set()                                # (hazard sig, dx, dy, key): moving `key` into the cell at
+                                                                    # (dx, dy) from an object of this appearance -> death
+         self.tested: set[tuple[tuple[int, int], int]] = set()       # (cell, key) attempted this level
++        self.blocked_edges: set = set()                              # (cell, key) observed blocked this attempt
+         self.counter_hist: list[tuple[int, int]] = []               # (actions this attempt, counter pixels) for the budget estimate
+         self.attempt_actions = 0
+         self.budget_deaths = 0
+@@ -202,6 +203,7 @@ class NavAgent:
+             if explained is not None:
+                 ev["predicted_collision"] = explained
+             self.attempt_id += 1; self.attempt_t = 0; self.attempt_a = 0
++            self.blocked_edges = set()
+             if self.last is not None and not ABL_NO_DEATH and self.last[1] is not None and explained is None:
+                 key, pos, dest_cell, *_ = self.last
+                 self.death_edges.add((pos, key))
+@@ -245,8 +247,9 @@ class NavAgent:
+         if latest.levels_completed > self.level:
+             ev["level_up"] = latest.levels_completed
+             if self.last is not None and self.last[3] is not None:
+-                self.pass_tab[(self.last[3], self.last[4])][0] += 1   # the winning move was a move
++                self.pass_tab[(self.last[0], self.last[3], self.last[4])][0] += 1   # the winning move was a move
+             self.auto = {}; self.attempt_id = 0; self.attempt_t = 0; self.attempt_a = 0
++            self.blocked_edges = set()
+             if self.target is not None and not ABL_NO_CONFIRM:
+                 self.confirmed_target = (self.target[0], self.target[5])
+                 ev["confirmed_target"] = list(self.confirmed_target)
+@@ -314,10 +317,12 @@ class NavAgent:
+                         self.vec.setdefault(k, v)
+                     ev["moved"] = vec
+                 if dest_c is not None:
+-                    self.pass_tab[(dest_c, mid_c)][0] += 1
++                    self.pass_tab[(key, dest_c, mid_c)][0] += 1
+             else:
+                 if dest_c is not None:
+-                    self.pass_tab[(dest_c, mid_c)][1] += 1
++                    self.pass_tab[(key, dest_c, mid_c)][1] += 1
++                if pos is not None:
++                    self.blocked_edges.add((pos, key))
+                 ev["blocked"] = True
+                 if self.path:
+                     self.path = []                            # replan with the updated table
+@@ -449,6 +454,14 @@ class NavAgent:
+     def _auto_clock(self, rec):
+         return self.attempt_t if rec["clock"] == "moves" else self.attempt_a
+ 
++    def _pass_blocked_agg(self, dest, mid):
++        """direction-aggregated passability: blocked iff some key saw this (dest, mid) blocked and none passed."""
++        mv_t = bl_t = 0
++        for (kk, d2, m2), (mv, bl) in self.pass_tab.items():
++            if d2 == dest and (mid is None or m2 == mid):
++                mv_t += mv; bl_t += bl
++        return bl_t > 0 and mv_t == 0
++
+     def _auto_predictable(self, c):
+         rec = self.auto.get(c)
+         if rec is None:
+@@ -516,8 +529,7 @@ class NavAgent:
+                     blocked = not (0 <= cx < W and 0 <= cy < H)
+                     if not blocked:
+                         dest = int(S[cy, cx])
+-                        mv, bl = self.pass_tab.get((dest, dest), [0, 0])
+-                        blocked = bl > 0 and mv == 0
++                        blocked = self._pass_blocked_agg(dest, None)
+                     if blocked:
+                         v = (-v[0], -v[1]); nxt = (pos[0] + v[0], pos[1] + v[1])
+                     pos = nxt
+@@ -581,8 +593,7 @@ class NavAgent:
+             blocked = not (0 <= cx < W and 0 <= cy < H)
+             if not blocked:
+                 dest = int(S[cy, cx]); mid = int(S[min(H - 1, max(0, cy - v[1] // 2)), min(W - 1, max(0, cx - v[0] // 2))])
+-                mv, bl = self.pass_tab.get((dest, mid), [0, 0])
+-                blocked = bl > 0 and mv == 0
++                blocked = self._pass_blocked_agg(dest, mid)
+             if blocked:
+                 v = (-v[0], -v[1]); nxt = (pos[0] + v[0], pos[1] + v[1])
+             pos = nxt
+@@ -676,14 +687,14 @@ class NavAgent:
+             if len(dist) > 5000:
+                 break
+             for k, (dx, dy) in self.vec.items():
+-                if (p, k) in self.death_edges:
++                if (p, k) in self.death_edges or (p, k) in self.blocked_edges:
+                     continue
+                 q = (p[0] + dx, p[1] + dy)
+                 if q in self.death_cells or not self._in_bounds(q, pw, ph, w, h) or self._deadly(q, hz, key=k):
+                     continue
+                 cx, cy = p[0] + pw // 2, p[1] + ph // 2
+                 dest = self._colour_at(G, cx + dx, cy + dy); mid = self._colour_at(G, cx + dx // 2, cy + dy // 2)
+-                mv, bl = self.pass_tab.get((dest, mid), [0, 0])
++                mv, bl = self.pass_tab.get((k, dest, mid), [0, 0])
+                 if bl > 0 and mv == 0:
+                     continue
+                 cost = 1.0 if mv > 0 else UNKNOWN_COST
+@@ -713,14 +724,14 @@ class NavAgent:
+             if t - t0 >= max_t or len(dist) > 20000:
+                 continue
+             for k, (dx, dy) in self.vec.items():
+-                if (p, k) in self.death_edges:
++                if (p, k) in self.death_edges or (p, k) in self.blocked_edges:
+                     continue
+                 q = (p[0] + dx, p[1] + dy)
+                 if q in self.death_cells or not self._in_bounds(q, pw, ph, w, h) or self._deadly(q, hz, key=k):
+                     continue
+                 cx, cy = p[0] + pw // 2, p[1] + ph // 2
+                 dest = self._colour_at(G, cx + dx, cy + dy); mid = self._colour_at(G, cx + dx // 2, cy + dy // 2)
+-                mv, bl = self.pass_tab.get((dest, mid), [0, 0])
++                mv, bl = self.pass_tab.get((k, dest, mid), [0, 0])
+                 if bl > 0 and mv == 0:
+                     continue
+                 if self._collides(G, p, q, t + 1):
+@@ -799,14 +810,14 @@ class NavAgent:
+             if d > dist.get(p, 1e9):
+                 continue
+             for k, (dx, dy) in self.vec.items():
+-                if (p, k) in self.death_edges:
++                if (p, k) in self.death_edges or (p, k) in self.blocked_edges:
+                     continue
+                 q = (p[0] + dx, p[1] + dy)
+                 if q in self.death_cells or not self._in_bounds(q, pw, ph, w, h) or self._deadly(q, hz, key=k):
+                     continue
+                 cx, cy = p[0] + pw // 2, p[1] + ph // 2
+                 dest = self._colour_at(G, cx + dx, cy + dy); mid = self._colour_at(G, cx + dx // 2, cy + dy // 2)
+-                mv, bl = self.pass_tab.get((dest, mid), [0, 0])
++                mv, bl = self.pass_tab.get((k, dest, mid), [0, 0])
+                 if self._collides(G, p, q, self.attempt_t + 1 + int(d)):
+                     continue                                      # a predicted autonomous object will be there
+                 if (p, k) not in self.tested and not (bl > 0 and mv == 0):   # untested edge: go here and try it
+@@ -880,6 +891,7 @@ class NavAgent:
+                                    "key": 0, "reason": f"plan {len(self.path)} > budget {left:.0f}: RESET", "events": {"reset": True}})
+                 self.log(f"[nav] {self.game} s{self.step_n} L{self.level} RESET: plan {len(self.path)} > budget left {left:.0f}")
+                 self.attempt_actions = 0; self.counter_hist = []; self.path = []; self.target = None
++                self.blocked_edges = set()
+                 self.last = None; self.prev_G = None; self.prev_stats = None
+                 return GameAction.RESET, None
+         if self.phase == "plan" and key is None:
+diff --git a/src/arc_action_economy/program_control.py b/src/arc_action_economy/program_control.py
+index 27d16fa..487e377 100644
+--- a/src/arc_action_economy/program_control.py
++++ b/src/arc_action_economy/program_control.py
+@@ -130,7 +130,7 @@ class ProgramMixin:
+                 if mode != (0, 0):
+                     self.vec = {st: mode}
+                     dest_c, mid_c = self._edge_features(prev_G, pos, st)
+-                    self.pass_tab[(dest_c, mid_c)][0 if v != (0, 0) else 1] += 1
++                    self.pass_tab[(st, dest_c, mid_c)][0 if v != (0, 0) else 1] += 1
+                     pos = (pos[0] + v[0], pos[1] + v[1])
+         ev["program"] = {"button": list(on_obj["pos"]), "slots": len(slots), "mover": mover_i,
+                          "steps": {str(k)[:12]: {str(v): n for v, n in c.most_common(2)} for k, c in list(self.step_tab.items())[:8]}}

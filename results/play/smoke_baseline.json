@@ -1,0 +1,18 @@
+{
+ "re86": {
+  "levels": 0,
+  "win_levels": 8,
+  "actions": 300,
+  "score": null,
+  "seconds": 0.030634002992883325,
+  "state": "GameState.NOT_FINISHED"
+ },
+ "ar25": {
+  "levels": 0,
+  "win_levels": 8,
+  "actions": 300,
+  "score": null,
+  "seconds": 0.05140393110923469,
+  "state": "GameState.NOT_FINISHED"
+ }
+}

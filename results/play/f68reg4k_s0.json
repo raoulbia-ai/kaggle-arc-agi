@@ -1,0 +1,26 @@
+{
+ "r11l": {
+  "levels": 1,
+  "win_levels": 6,
+  "actions": 4000,
+  "score": 1.881438289601555,
+  "seconds": 69.91020422498696,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   35,
+   3965,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   22,
+   33,
+   51,
+   26,
+   52,
+   49
+  ]
+ }
+}

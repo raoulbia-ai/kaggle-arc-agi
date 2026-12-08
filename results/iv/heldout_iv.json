@@ -1,0 +1,1103 @@
+{
+ "actions": 48001,
+ "levels": 0,
+ "deaths": 0,
+ "diverged": null,
+ "replays": 2244,
+ "replay_verified_frames": 32191,
+ "validated_n": 7,
+ "conditional_n": 7,
+ "validated": [
+  {
+   "sig": [
+    "a",
+    1
+   ],
+   "event": "1 moved -1 0",
+   "rule": {
+    "kind": "cond",
+    "sep": [
+     [
+      "cy1",
+      ">",
+      1.5
+     ]
+    ]
+   },
+   "perm_p": 0.0
+  },
+  {
+   "sig": [
+    "a",
+    1
+   ],
+   "event": "4 appeared 0",
+   "rule": {
+    "kind": "cond",
+    "sep": [
+     [
+      "cx1",
+      "<=",
+      2.5
+     ],
+     [
+      "d1_5",
+      "<=",
+      6.5
+     ]
+    ]
+   },
+   "perm_p": 0.0
+  },
+  {
+   "sig": [
+    "a",
+    2
+   ],
+   "event": "4 appeared 0",
+   "rule": {
+    "kind": "cond",
+    "sep": [
+     [
+      "cx1",
+      "<=",
+      2.5
+     ],
+     [
+      "d1_5",
+      "<=",
+      6.5
+     ]
+    ]
+   },
+   "perm_p": 0.0
+  },
+  {
+   "sig": [
+    "a",
+    2
+   ],
+   "event": "4 vanished 0",
+   "rule": {
+    "kind": "cond",
+    "sep": [
+     [
+      "nl4",
+      ">",
+      0.5
+     ]
+    ]
+   },
+   "perm_p": 0.0
+  },
+  {
+   "sig": [
+    "a",
+    3
+   ],
+   "event": "1 moved 1 0",
+   "rule": {
+    "kind": "cond",
+    "sep": [
+     [
+      "cy1",
+      "<=",
+      8.5
+     ]
+    ]
+   },
+   "perm_p": 0.0
+  },
+  {
+   "sig": [
+    "a",
+    4
+   ],
+   "event": "1 moved 0 -1",
+   "rule": {
+    "kind": "cond",
+    "sep": [
+     [
+      "cx1",
+      ">",
+      1.5
+     ]
+    ]
+   },
+   "perm_p": 0.0
+  },
+  {
+   "sig": [
+    "a",
+    4
+   ],
+   "event": "4 vanished 0",
+   "rule": {
+    "kind": "cond",
+    "sep": [
+     [
+      "nr4",
+      ">",
+      0.5
+     ]
+    ]
+   },
+   "perm_p": 0.0
+  }
+ ],
+ "families": {
+  "('a', 1)": {
+   "sig": [
+    "a",
+    1
+   ],
+   "n_states": 155,
+   "inert": false,
+   "events": {
+    "1 moved -1 0": {
+     "event": [
+      "1",
+      "moved",
+      "-1",
+      "0"
+     ],
+     "status": "VALIDATED",
+     "n_states": 157,
+     "n_present": 140,
+     "demotions": 1,
+     "perm_p": 0.0,
+     "n_tied": 10,
+     "val": [
+      {
+       "state": "(0, (('c', 'bg'),))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('a', 1)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('a', 2)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('a', 3)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('c', 'bg'), ('a', 3)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 2), ('a', 1), ('a', 1), ('a', 2), ('a', 5), ('a', 5), ('a', 5), ('c', 'bg'), ('a', 2)))",
+       "predicted": false,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('c', 'bg'), ('a', 4)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 2), ('a', 1), ('a', 1), ('a', 2), ('a', 5), ('a', 5), ('a', 5), ('c', 'bg'), ('a', 4)))",
+       "predicted": false,
+       "ok": true
+      }
+     ],
+     "rule": {
+      "kind": "cond",
+      "sep": [
+       [
+        "cy1",
+        ">",
+        1.5
+       ]
+      ]
+     }
+    },
+    "2 vanished 0": {
+     "event": [
+      "2",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 155,
+     "n_present": 5,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "3 vanished 0": {
+     "event": [
+      "3",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 155,
+     "n_present": 4,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "4 appeared 0": {
+     "event": [
+      "4",
+      "appeared",
+      "0"
+     ],
+     "status": "VALIDATED",
+     "n_states": 160,
+     "n_present": 10,
+     "demotions": 0,
+     "perm_p": 0.0,
+     "n_tied": 49,
+     "val": [
+      {
+       "state": "(0, (('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 2), ('a', 1), ('a', 1), ('a', 2), ('a', 5), ('a', 5), ('a', 5), ('c', 'bg'), ('a', 3), ('a', 4), ('a', 4), ('a', 1), ('c', 'bg'), ('a', 3)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('c', 'bg'), ('c', 'bg'), ('a', 3)))",
+       "predicted": false,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 2), ('a', 1), ('a', 1), ('a', 2), ('a', 5), ('a', 5), ('a', 5), ('c', 'bg'), ('a', 3), ('a', 4), ('a', 4), ('a', 4), ('a', 2)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('c', 'bg'), ('c', 'bg'), ('a', 4)))",
+       "predicted": false,
+       "ok": true
+      }
+     ],
+     "rule": {
+      "kind": "cond",
+      "sep": [
+       [
+        "cx1",
+        "<=",
+        2.5
+       ],
+       [
+        "d1_5",
+        "<=",
+        6.5
+       ]
+      ]
+     }
+    },
+    "10 vanished 0": {
+     "event": [
+      "10",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 155,
+     "n_present": 5,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "11 vanished 0": {
+     "event": [
+      "11",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 155,
+     "n_present": 5,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "5 appeared 0": {
+     "event": [
+      "5",
+      "appeared",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 155,
+     "n_present": 1,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "6 vanished 0": {
+     "event": [
+      "6",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 155,
+     "n_present": 5,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    }
+   }
+  },
+  "('a', 2)": {
+   "sig": [
+    "a",
+    2
+   ],
+   "n_states": 151,
+   "inert": false,
+   "events": {
+    "1 moved 0 1": {
+     "event": [
+      "1",
+      "moved",
+      "0",
+      "1"
+     ],
+     "status": "LEARNING",
+     "n_states": 151,
+     "n_present": 146,
+     "demotions": 1,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": [
+      {
+       "state": "(0, (('a', 1), ('a', 4)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 2), ('a', 1)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 2), ('a', 2)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 2), ('a', 3)))",
+       "predicted": true,
+       "ok": true
+      }
+     ]
+    },
+    "3 vanished 0": {
+     "event": [
+      "3",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 151,
+     "n_present": 5,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "10 vanished 0": {
+     "event": [
+      "10",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 151,
+     "n_present": 1,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "11 vanished 0": {
+     "event": [
+      "11",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 151,
+     "n_present": 1,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "2 vanished 0": {
+     "event": [
+      "2",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 151,
+     "n_present": 1,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "4 appeared 0": {
+     "event": [
+      "4",
+      "appeared",
+      "0"
+     ],
+     "status": "VALIDATED",
+     "n_states": 156,
+     "n_present": 10,
+     "demotions": 0,
+     "perm_p": 0.0,
+     "n_tied": 49,
+     "val": [
+      {
+       "state": "(0, (('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 2), ('a', 1), ('a', 1), ('a', 2), ('a', 5), ('a', 5), ('a', 5), ('c', 'bg'), ('a', 3), ('a', 4), ('c', 'bg'), ('a', 4)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('c', 'bg'), ('c', 'bg'), ('a', 3)))",
+       "predicted": false,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 2), ('a', 1), ('a', 1), ('a', 2), ('a', 5), ('a', 5), ('a', 5), ('c', 'bg'), ('a', 3), ('a', 4), ('a', 4), ('a', 1), ('a', 3)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('c', 'bg'), ('c', 'bg'), ('a', 4)))",
+       "predicted": false,
+       "ok": true
+      }
+     ],
+     "rule": {
+      "kind": "cond",
+      "sep": [
+       [
+        "cx1",
+        "<=",
+        2.5
+       ],
+       [
+        "d1_5",
+        "<=",
+        6.5
+       ]
+      ]
+     }
+    },
+    "5 vanished 0": {
+     "event": [
+      "5",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 151,
+     "n_present": 5,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "4 vanished 0": {
+     "event": [
+      "4",
+      "vanished",
+      "0"
+     ],
+     "status": "VALIDATED",
+     "n_states": 156,
+     "n_present": 10,
+     "demotions": 0,
+     "perm_p": 0.0,
+     "n_tied": 64,
+     "val": [
+      {
+       "state": "(0, (('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 2), ('a', 1), ('a', 2), ('a', 2), ('a', 2), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('c', 'bg'), ('c', 'bg'), ('c', 'bg'), ('a', 3), ('c', 'bg'), ('c', 'bg'), ('c', 'bg'), ('a', 4), ('c', 'bg'), ('c', 'bg'), ('c', 'bg'), ('a', 4), ('c', 'bg'), ('c', 'bg'), ('a', 4), ('c', 'bg'), ('c', 'bg'), ('a', 4), ('a', 4)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('c', 'bg'), ('c', 'bg'), ('a', 3)))",
+       "predicted": false,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 2), ('a', 1), ('a', 2), ('a', 2), ('a', 2), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('c', 'bg'), ('c', 'bg'), ('c', 'bg'), ('a', 3), ('c', 'bg'), ('c', 'bg'), ('c', 'bg'), ('a', 4), ('c', 'bg'), ('c', 'bg'), ('c', 'bg'), ('a', 4), ('c', 'bg'), ('c', 'bg'), ('a', 4), ('c', 'bg'), ('c', 'bg'), ('a', 4), ('c', 'bg'), ('a', 4)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('c', 'bg'), ('c', 'bg'), ('a', 4)))",
+       "predicted": false,
+       "ok": true
+      }
+     ],
+     "rule": {
+      "kind": "cond",
+      "sep": [
+       [
+        "nl4",
+        ">",
+        0.5
+       ]
+      ]
+     }
+    },
+    "5 appeared 0": {
+     "event": [
+      "5",
+      "appeared",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 151,
+     "n_present": 1,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    }
+   }
+  },
+  "('a', 3)": {
+   "sig": [
+    "a",
+    3
+   ],
+   "n_states": 145,
+   "inert": false,
+   "events": {
+    "1 moved 1 0": {
+     "event": [
+      "1",
+      "moved",
+      "1",
+      "0"
+     ],
+     "status": "VALIDATED",
+     "n_states": 147,
+     "n_present": 131,
+     "demotions": 0,
+     "perm_p": 0.0,
+     "n_tied": 3,
+     "val": [
+      {
+       "state": "(0, (('a', 1), ('c', 'bg'), ('c', 'bg'), ('a', 1)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 4), ('a', 3)))",
+       "predicted": false,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('c', 'bg'), ('c', 'bg'), ('a', 2)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('c', 'bg'), ('a', 3)))",
+       "predicted": false,
+       "ok": true
+      }
+     ],
+     "rule": {
+      "kind": "cond",
+      "sep": [
+       [
+        "cy1",
+        "<=",
+        8.5
+       ]
+      ]
+     }
+    },
+    "4 appeared 0": {
+     "event": [
+      "4",
+      "appeared",
+      "0"
+     ],
+     "status": "UNSEPARATED",
+     "n_states": 149,
+     "n_present": 10,
+     "demotions": 1,
+     "perm_p": 0.0,
+     "n_tied": 0,
+     "val": [
+      {
+       "state": "(0, (('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 2), ('a', 1), ('a', 1), ('a', 2), ('a', 5), ('a', 5), ('a', 5), ('c', 'bg'), ('a', 3), ('a', 4), ('c', 'bg'), ('a', 5), ('a', 4)))",
+       "predicted": true,
+       "ok": false
+      }
+     ]
+    },
+    "4 vanished 0": {
+     "event": [
+      "4",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 145,
+     "n_present": 5,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "5 appeared 0": {
+     "event": [
+      "5",
+      "appeared",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 145,
+     "n_present": 1,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    }
+   }
+  },
+  "('a', 4)": {
+   "sig": [
+    "a",
+    4
+   ],
+   "n_states": 147,
+   "inert": false,
+   "events": {
+    "1 moved 0 -1": {
+     "event": [
+      "1",
+      "moved",
+      "0",
+      "-1"
+     ],
+     "status": "VALIDATED",
+     "n_states": 148,
+     "n_present": 114,
+     "demotions": 0,
+     "perm_p": 0.0,
+     "n_tied": 2,
+     "val": [
+      {
+       "state": "(0, (('a', 1), ('c', 'bg'), ('a', 1)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('c', 'bg'), ('a', 4)))",
+       "predicted": false,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('c', 'bg'), ('a', 2)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('c', 'bg'), ('c', 'bg'), ('a', 4)))",
+       "predicted": false,
+       "ok": true
+      }
+     ],
+     "rule": {
+      "kind": "cond",
+      "sep": [
+       [
+        "cx1",
+        ">",
+        1.5
+       ]
+      ]
+     }
+    },
+    "4 vanished 0": {
+     "event": [
+      "4",
+      "vanished",
+      "0"
+     ],
+     "status": "VALIDATED",
+     "n_states": 150,
+     "n_present": 10,
+     "demotions": 0,
+     "perm_p": 0.0,
+     "n_tied": 64,
+     "val": [
+      {
+       "state": "(0, (('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 2), ('a', 1), ('a', 1), ('a', 2), ('a', 5), ('a', 5), ('a', 5), ('c', 'bg'), ('c', 'bg'), ('c', 'bg'), ('a', 4), ('c', 'bg'), ('a', 3)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('c', 'bg'), ('c', 'bg'), ('a', 3)))",
+       "predicted": false,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 2), ('a', 1), ('a', 2), ('a', 2), ('a', 2), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('c', 'bg'), ('c', 'bg'), ('c', 'bg'), ('a', 3), ('c', 'bg'), ('c', 'bg'), ('c', 'bg'), ('a', 4), ('c', 'bg'), ('c', 'bg'), ('c', 'bg'), ('a', 4), ('a', 4)))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('c', 'bg'), ('c', 'bg'), ('a', 4)))",
+       "predicted": false,
+       "ok": true
+      }
+     ],
+     "rule": {
+      "kind": "cond",
+      "sep": [
+       [
+        "nr4",
+        ">",
+        0.5
+       ]
+      ]
+     }
+    },
+    "11 vanished 0": {
+     "event": [
+      "11",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 147,
+     "n_present": 1,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "4 appeared 0": {
+     "event": [
+      "4",
+      "appeared",
+      "0"
+     ],
+     "status": "UNSEPARATED",
+     "n_states": 152,
+     "n_present": 10,
+     "demotions": 1,
+     "perm_p": 0.0,
+     "n_tied": 0,
+     "val": [
+      {
+       "state": "(0, (('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 2), ('a', 1), ('a', 1), ('a', 2), ('a', 5), ('a', 5), ('a', 5), ('c', 'bg'), ('a', 3), ('a', 4), ('a', 4), ('c', 'bg')))",
+       "predicted": true,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('c', 'bg'), ('c', 'bg'), ('a', 3)))",
+       "predicted": false,
+       "ok": true
+      },
+      {
+       "state": "(0, (('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 1), ('a', 2), ('a', 1), ('a', 1), ('a', 2), ('a', 5), ('a', 5), ('a', 5), ('c', 'bg'), ('a', 3), ('a', 4), ('c', 'bg'), ('a', 5), ('a', 4)))",
+       "predicted": true,
+       "ok": false
+      }
+     ]
+    },
+    "2 vanished 0": {
+     "event": [
+      "2",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 147,
+     "n_present": 1,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "12 vanished 0": {
+     "event": [
+      "12",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 147,
+     "n_present": 1,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "5 appeared 0": {
+     "event": [
+      "5",
+      "appeared",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 147,
+     "n_present": 1,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "5 vanished 0": {
+     "event": [
+      "5",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 147,
+     "n_present": 3,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "3 vanished 0": {
+     "event": [
+      "3",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 147,
+     "n_present": 1,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "6 vanished 0": {
+     "event": [
+      "6",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 147,
+     "n_present": 1,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "10 vanished 0": {
+     "event": [
+      "10",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 147,
+     "n_present": 1,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    }
+   }
+  },
+  "('c', 2)": {
+   "sig": [
+    "c",
+    2
+   ],
+   "n_states": 44,
+   "inert": true,
+   "events": {}
+  },
+  "('c', 4)": {
+   "sig": [
+    "c",
+    4
+   ],
+   "n_states": 128,
+   "inert": true,
+   "events": {}
+  },
+  "('c', 5)": {
+   "sig": [
+    "c",
+    5
+   ],
+   "n_states": 138,
+   "inert": true,
+   "events": {}
+  },
+  "('c', 6)": {
+   "sig": [
+    "c",
+    6
+   ],
+   "n_states": 139,
+   "inert": true,
+   "events": {}
+  },
+  "('c', 1)": {
+   "sig": [
+    "c",
+    1
+   ],
+   "n_states": 139,
+   "inert": true,
+   "events": {}
+  },
+  "('c', 9)": {
+   "sig": [
+    "c",
+    9
+   ],
+   "n_states": 139,
+   "inert": true,
+   "events": {}
+  },
+  "('c', 'bg')": {
+   "sig": [
+    "c",
+    "bg"
+   ],
+   "n_states": 139,
+   "inert": true,
+   "events": {}
+  },
+  "('a', 5)": {
+   "sig": [
+    "a",
+    5
+   ],
+   "n_states": 140,
+   "inert": false,
+   "events": {
+    "4 vanished 0": {
+     "event": [
+      "4",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 140,
+     "n_present": 3,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "12 appeared 0": {
+     "event": [
+      "12",
+      "appeared",
+      "0"
+     ],
+     "status": "UNSEPARATED",
+     "n_states": 140,
+     "n_present": 5,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "5 vanished 0": {
+     "event": [
+      "5",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 140,
+     "n_present": 1,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    },
+    "6 vanished 0": {
+     "event": [
+      "6",
+      "vanished",
+      "0"
+     ],
+     "status": "LEARNING",
+     "n_states": 140,
+     "n_present": 1,
+     "demotions": 0,
+     "perm_p": null,
+     "n_tied": 0,
+     "val": []
+    }
+   }
+  },
+  "('c', 3)": {
+   "sig": [
+    "c",
+    3
+   ],
+   "n_states": 24,
+   "inert": true,
+   "events": {}
+  },
+  "('c', 10)": {
+   "sig": [
+    "c",
+    10
+   ],
+   "n_states": 32,
+   "inert": true,
+   "events": {}
+  },
+  "('c', 11)": {
+   "sig": [
+    "c",
+    11
+   ],
+   "n_states": 39,
+   "inert": true,
+   "events": {}
+  },
+  "('c', 12)": {
+   "sig": [
+    "c",
+    12
+   ],
+   "n_states": 1,
+   "inert": false,
+   "events": {}
+  }
+ },
+ "levels_detail": [
+  {
+   "level": 0,
+   "states_tested": 139
+  }
+ ]
+}

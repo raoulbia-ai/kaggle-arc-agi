@@ -1,0 +1,10 @@
+{
+ "runs == 25": true,
+ "transcripts == 25": true,
+ "no crashed runs": true,
+ "Flash-Next named in kernel log": true,
+ "SELWIPE ACTIVE banner": true,
+ "bundle 8.617 >= 3.87 (lowest base cell)": true,
+ "deaths/run 1.64 <= 1.0 (base 0.76-0.88, trio selwipe 1.00)": false,
+ "next-seq fatal repeat 44% <= 36 (control)": false
+}

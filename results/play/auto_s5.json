@@ -1,0 +1,26 @@
+{
+ "cd82": {
+  "levels": 1,
+  "win_levels": 6,
+  "actions": 8000,
+  "score": 0.003495537844830475,
+  "seconds": 84.55716813821346,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   2030,
+   5970,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   55,
+   8,
+   41,
+   21,
+   23,
+   23
+  ]
+ }
+}

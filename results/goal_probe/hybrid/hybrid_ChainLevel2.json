@@ -1,0 +1,196 @@
+{
+ "arm": "hybrid",
+ "win": false,
+ "levels": 0,
+ "actions": 8001,
+ "steps_seen": 7938,
+ "resets": 62,
+ "judge_calls": 10,
+ "ledger": [
+  {
+   "trigger": "STUCK: exploration stalled; the deterministic policy is about to voluntarily reset",
+   "counterfactual": "deterministic policy: voluntary reset now",
+   "candidates": [
+    "probe_6",
+    "probe_10",
+    "probe_12",
+    "reset"
+   ],
+   "decision": "probe_6",
+   "resp": "DECISION: probe_6  \nGOAL: Determine the effect of interacting with value\u20116 tiles to break the exploration stall.  \nWHY: Remote effects show that touches on value\u20116 tiles consistently alter cells (1,1) and (1,2), yet all prior direct interactions with value\u20116 have been null, indicating an undiscovered mechanism. Probing value\u20116 in new contexts is the only candidate with evidence of latent impact.  \nREJECT: none  \nSTOP CONDITION: A change is observed in cell (1,1) or (1,2) following a value\u20116 interaction.",
+   "actions_at_call": 96,
+   "wall_s": 32.3,
+   "tokens": 924,
+   "outcome": null
+  },
+  {
+   "trigger": "STUCK: exploration stalled; the deterministic policy is about to voluntarily reset",
+   "counterfactual": "deterministic policy: voluntary reset now",
+   "candidates": [
+    "probe_6",
+    "probe_10",
+    "probe_11",
+    "reset"
+   ],
+   "decision": "probe_6",
+   "resp": "DECISION: probe_6  \nGOAL: Uncover a non\u2011null interaction for value\u20116 tiles to break the current stall.  \nWHY: Remote effects show that touching value\u20116 tiles consistently alters cells (1,1) and (1,2), indicating a latent deterministic transition; all prior probes of value\u20116 yielded null results only because contexts haven\u2019t been varied yet. Probing other values (10, 11) lacks any supporting evidence, and resetting would merely repeat the known, unproductive prefix.  \nREJECT: probe_10, probe_11, reset  \nSTOP CONDITION: Observation of a non\u2011null effect (e.g., a change in any cell) resulting from a value\u20116 interaction, or the agent resumes purposeful exploration beyond the stalled state.",
+   "actions_at_call": 280,
+   "wall_s": 23.9,
+   "tokens": 1067,
+   "outcome": null
+  },
+  {
+   "trigger": "UNRESOLVED: candidate (('D', frozenset({((1, 2), 11, 10)})), 'touch', 6, 3) used its trial target (6) without resolution",
+   "counterfactual": "deterministic policy: sleep 8 and move on",
+   "candidates": [
+    "cross_12",
+    "cross_13",
+    "test_251",
+    "test_355",
+    "probe_12"
+   ],
+   "decision": "probe_12",
+   "resp": "DECISION: probe_12  \nGOAL: Obtain a successful interaction with a value\u201112 tile to confirm the ((1,2),\u202f11) gate is traversable.  \nWHY: \u2013 All 32 prior attempts on value\u201112 tiles yielded null contexts, indicating the gate has not yet been opened.  \n   \u2013 The gate\u2019s condition ((1,2),\u202f11) is already satisfied (value\u202f11 is present at (1,2)), so probing under new contexts is the most direct way to generate a success.  \n   \u2013 Remote\u2011effect data show touch\u2011value\u20116 reliably affects (1,2), suggesting varied contexts (e.g., different surrounding values) may finally trigger entry.  \nREJECT: none  \nSTOP CONDITION: The agent moves onto a tile with value\u202f12 (first successful entry), confirming the gate has been crossed.",
+   "actions_at_call": 1037,
+   "wall_s": 64.6,
+   "tokens": 3568,
+   "outcome": null
+  },
+  {
+   "trigger": "STUCK: exploration stalled; the deterministic policy is about to voluntarily reset",
+   "counterfactual": "deterministic policy: voluntary reset now",
+   "candidates": [
+    "cross_12",
+    "cross_13",
+    "test_251",
+    "test_355",
+    "probe_13"
+   ],
+   "decision": "cross_12",
+   "resp": "DECISION: cross_12  \nGOAL: satisfy the ((1,\u202f2),\u202f11) condition with a certified fire action and cross the value\u201112 gate to reach new tiles.  \nWHY: Certified fire(None) transitions repeatedly toggle (1,\u202f2) between 10 and 11, guaranteeing the required condition for value\u202f12; other candidates depend on unproven or counter\u2011exampled hypotheses (touch on (1,\u202f2) rejected, value\u202f13 condition unverified, (3,\u202f7) transition unknown).  \nREJECT: test_355, probe_13  \nSTOP CONDITION: the mover successfully steps onto a value\u201112 tile (gate crossed) and new cells become reachable.",
+   "actions_at_call": 1833,
+   "wall_s": 57.9,
+   "tokens": 3346,
+   "outcome": "crossed"
+  },
+  {
+   "trigger": "STUCK: exploration stalled; the deterministic policy is about to voluntarily reset",
+   "counterfactual": "deterministic policy: voluntary reset now",
+   "candidates": [
+    "cross_12",
+    "cross_13",
+    "test_251",
+    "test_355",
+    "probe_13"
+   ],
+   "decision": "cross_12",
+   "resp": "DECISION: cross_12  \nGOAL: Cross the conditional gate for value\u202f12 (requires ((1,\u202f2),\u202f11)) and move into the newly reachable area.  \nWHY: 1) REACHABILITY states value\u202f12 is enterable iff ((1,\u202f2),\u202f11), and the board already contains value\u202f11 at (1,\u202f2). 2) Certified fire transitions for ((1,\u202f2),\u202f10\u219411) are abundant, confirming a reliable mechanism to maintain the required condition. 3) Crossing value\u202f12 is the only currently reachable new value, offering the highest chance of progress before a reset.  \nREJECT: test_355, probe_13, test_251, cross_13, other untested touch\u2011based hypotheses.  \nSTOP CONDITION: The mover successfully occupies a cell with value\u202f12 (or passes the gate into the region beyond it).",
+   "actions_at_call": 2467,
+   "wall_s": 40.5,
+   "tokens": 2920,
+   "outcome": "crossed"
+  },
+  {
+   "trigger": "STUCK: exploration stalled; the deterministic policy is about to voluntarily reset",
+   "counterfactual": "deterministic policy: voluntary reset now",
+   "candidates": [
+    "cross_12",
+    "cross_13",
+    "test_251",
+    "test_355",
+    "probe_13"
+   ],
+   "decision": "cross_12",
+   "resp": "DECISION: cross_12  \nGOAL: Cross the conditional gate for value\u202f12 (requires ((1,\u202f2),\u202f11)) and continue exploration.  \nWHY: 1) The gate\u2019s condition is precisely ((1,\u202f2),\u202f11), and certified fire actions have repeatedly succeeded in toggling (1,\u202f2) between 10 and 11, proving the condition is reachable. 2) Remote\u2011effect data shows touch\u2011value\u20116 interactions reliably affect (1,\u202f2), offering an additional method to set the required state. 3) No evidence rules out crossing value\u202f12, whereas the conditions for value\u202f13 remain unverified.  \nREJECT: none  \nSTOP CONDITION: The agent successfully moves onto a tile with value\u202f12 (or beyond the gate), confirming the condition ((1,\u202f2),\u202f11) was met.",
+   "actions_at_call": 2774,
+   "wall_s": 45.6,
+   "tokens": 3034,
+   "outcome": "crossed"
+  },
+  {
+   "trigger": "UNRESOLVED: candidate (('D', frozenset({((3, 7), 14, 15)})), 'visit', 14, None) used its trial target (6) without resolution",
+   "counterfactual": "deterministic policy: sleep 8 and move on",
+   "candidates": [
+    "cross_12",
+    "cross_13",
+    "test_251",
+    "test_355",
+    "probe_13"
+   ],
+   "decision": "cross_12",
+   "resp": "DECISION: cross_12  \nGOAL: cross the conditional gate value\u202f12 (requires (1,2)=11) to reach a new region.  \nWHY: \u2013 Reachability states value\u202f12 is enterable iff ((1,\u202f2),\u202f11), and the board currently shows (1,\u202f2) at value\u202f11, so the gate is ready to be crossed.  \n   \u2013 Value\u202f13\u2019s condition ((1,\u202f1),\u202f{2,\u202f3}) is not satisfied, making cross_13 unlikely to succeed now.  \n   \u2013 The unresolved D transition at (3,\u202f7) has many null contexts and no certified successes, so testing it is riskier than the already\u2011satisfied gate.  \nREJECT: test_355, probe_13, cross_13, test_251  \nSTOP CONDITION: observation of the mover entering a cell with value\u202f12 (gate successfully crossed).",
+   "actions_at_call": 3188,
+   "wall_s": 68.8,
+   "tokens": 3632,
+   "outcome": "crossed"
+  },
+  {
+   "trigger": "STUCK: exploration stalled; the deterministic policy is about to voluntarily reset",
+   "counterfactual": "deterministic policy: voluntary reset now",
+   "candidates": [
+    "cross_12",
+    "cross_13",
+    "test_251",
+    "test_355",
+    "probe_13"
+   ],
+   "decision": "cross_12",
+   "resp": "DECISION: cross_12  \nGOAL: Reach a value\u201112 tile by first ensuring ((1,\u202f2),\u202f11) holds and then crossing the conditional gate.  \nWHY: \u2013 Reachability explicitly states value\u202f12 is enterable iff ((1,\u202f2),\u202f11).  \n   \u2013 Certified fire transitions have repeatedly succeeded in setting (1,\u202f2) from 10\u202f\u2192\u202f11 (65+ successes).  \n   \u2013 No counter\u2011examples or null contexts reject this path, making it the most evidence\u2011supported route.  \nREJECT: test_355 (touch\u2011value\u20116 hypotheses already screened by counterexamples)  \nSTOP CONDITION: The mover occupies a value\u201112 cell (gate crossed) or a reset occurs after a failed crossing attempt.",
+   "actions_at_call": 3485,
+   "wall_s": 43.1,
+   "tokens": 2981,
+   "outcome": "crossed"
+  },
+  {
+   "trigger": "STUCK: exploration stalled; the deterministic policy is about to voluntarily reset",
+   "counterfactual": "deterministic policy: voluntary reset now",
+   "candidates": [
+    "cross_12",
+    "cross_13",
+    "test_251",
+    "test_355",
+    "probe_13"
+   ],
+   "decision": "cross_12",
+   "resp": "DECISION: cross_12  \nGOAL: Cross the conditional gate for value\u202f12 (requires ((1,\u202f2),\u202f11)) and reach the previously inaccessible region.  \nWHY: \u2013 REACHABILITY states value\u202f12 is enterable iff ((1,\u202f2),\u202f11); we have certified fire transitions that reliably toggle (1,\u202f2) between 10 and 11. \u2013 No other candidate has a verified entry condition (cross_13 lacks any observed ((1,\u202f1),\u202f{2,\u202f3}) state, test_355 repeats known fire behavior, probe_13 has only null interactions, and test_251 targets an unproven hypothesis). \u2013 Crossing value\u202f12 is the only path to new exploration beyond the current stuck state.  \nREJECT: cross_13, test_355, probe_13, test_251  \nSTOP CONDITION: The mover successfully occupies a tile with value\u202f12, confirming the gate was crossed and new cells become observable.",
+   "actions_at_call": 3883,
+   "wall_s": 39.2,
+   "tokens": 2885,
+   "outcome": "crossed"
+  },
+  {
+   "trigger": "STUCK: exploration stalled; the deterministic policy is about to voluntarily reset",
+   "counterfactual": "deterministic policy: voluntary reset now",
+   "candidates": [
+    "cross_12",
+    "cross_13",
+    "test_251",
+    "test_355",
+    "probe_13"
+   ],
+   "decision": "cross_12",
+   "resp": "DECISION: cross_12  \nGOAL: Cross the conditional gate for value\u202f12 (requires ((1,\u202f2),\u202f11)) and continue exploration.  \nWHY: 1) Reachability states value\u202f12 is enterable iff ((1,\u202f2),\u202f11); 2) Certified fire transitions repeatedly succeed in toggling (1,\u202f2) between 10 and 11, providing a reliable way to achieve the required condition; 3) Crossing this gate opens new, unvisited regions, directly addressing the current stall.  \nREJECT: test_355, probe_13, test_251 (lower evidence of success or higher uncertainty)  \nSTOP CONDITION: The mover occupies a tile with value\u202f12 (gate crossed) or 80 actions elapse without doing so.",
+   "actions_at_call": 4233,
+   "wall_s": 38.3,
+   "tokens": 2861,
+   "outcome": "crossed"
+  }
+ ],
+ "screened": 15,
+ "conds": {},
+ "entry_conds": {
+  "12": "((1, 2), 11)",
+  "13": "((1, 1), frozenset({2, 3}))"
+ },
+ "deliberate": {
+  "(('D', frozenset({((1, 2), 11, 10)})), 'touch', 6, 3)": 10,
+  "(('D', frozenset({((3, 7), 14, 15)})), 'visit', 14, None)": 10,
+  "('ACTU', (1, 2))": 2,
+  "(('D', frozenset({((1, 2), 10, 11)})), 'fire', None, 2)": 1,
+  "(('D', frozenset({((1, 2), 10, 11)})), 'touch', 6, 3)": 1,
+  "(('D', frozenset({((1, 2), 10, 11)})), 'fire', None, 3)": 1,
+  "(('D', frozenset({((1, 2), 11, 10)})), 'fire', None, 3)": 1,
+  "(('D', frozenset({((1, 2), 11, 10)})), 'fire', None, 2)": 1
+ },
+ "accounting_violation": false
+}

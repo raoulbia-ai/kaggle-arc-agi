@@ -1,0 +1,65 @@
+{
+ "dc22": {
+  "game": "dc22",
+  "verdict": "DET",
+  "frames_compared": 61,
+  "first_divergence": null,
+  "actions": 123,
+  "seconds": 0.81,
+  "aps": 152.2
+ },
+ "re86": {
+  "game": "re86",
+  "verdict": "DET",
+  "frames_compared": 61,
+  "first_divergence": null,
+  "actions": 123,
+  "seconds": 0.18,
+  "aps": 683.7
+ },
+ "tu93": {
+  "game": "tu93",
+  "verdict": "DET",
+  "frames_compared": 62,
+  "first_divergence": null,
+  "actions": 125,
+  "seconds": 0.06,
+  "aps": 1936.2
+ },
+ "sb26": {
+  "game": "sb26",
+  "verdict": "DET",
+  "frames_compared": 61,
+  "first_divergence": null,
+  "actions": 123,
+  "seconds": 0.24,
+  "aps": 514.3
+ },
+ "lf52": {
+  "game": "lf52",
+  "verdict": "DET",
+  "frames_compared": 61,
+  "first_divergence": null,
+  "actions": 123,
+  "seconds": 0.16,
+  "aps": 764.0
+ },
+ "ft09": {
+  "game": "ft09",
+  "verdict": "DET",
+  "frames_compared": 61,
+  "first_divergence": null,
+  "actions": 123,
+  "seconds": 0.15,
+  "aps": 833.2
+ },
+ "sp80": {
+  "game": "sp80",
+  "verdict": "DET",
+  "frames_compared": 63,
+  "first_divergence": null,
+  "actions": 127,
+  "seconds": 0.08,
+  "aps": 1609.7
+ }
+}

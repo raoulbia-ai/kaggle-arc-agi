@@ -1,0 +1,15 @@
+{
+ "id": "raoulbiagioni/arc-action-economy-v1",
+ "title": "arc-action-economy-v1",
+ "code_file": "arc-action-economy-v1.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": "true",
+ "enable_gpu": "false",
+ "enable_internet": "false",
+ "competition_sources": [
+  "arc-prize-2026-arc-agi-3"
+ ],
+ "dataset_sources": [],
+ "kernel_sources": []
+}

@@ -1,0 +1,642 @@
+{
+ "actions": 1459,
+ "levels": 2,
+ "deaths": 5,
+ "diverged": null,
+ "win": true,
+ "certified_n": 14,
+ "options_n": 19,
+ "levelup_options": 1,
+ "abstract_states": 23,
+ "raw_states": 438,
+ "dup_exp": 25,
+ "total_exp": 213,
+ "compositions": [
+  {
+   "depth": 2,
+   "ops": [
+    "('D', frozenset({((7, 2), 11, 2)}))",
+    "('D', frozenset({((7, 2), 2, 11)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 2,
+   "ops": [
+    "('D', frozenset({((7, 2), 11, 2)}))",
+    "('D', frozenset({((7, 2), 2, 11)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((7, 2), 11, 2)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((2, 2), 8, 2)}))"
+   ],
+   "novel_state": true
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((7, 7), 14, 2)}))"
+   ],
+   "novel_state": true
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((2, 7), 9, 2)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 2,
+   "ops": [
+    "('D', frozenset({((7, 7), 14, 2)}))",
+    "('D', frozenset({((2, 7), 9, 2)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((7, 2), 11, 2)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((7, 2), 11, 2)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 2,
+   "ops": [
+    "('D', frozenset({((7, 7), 14, 2)}))",
+    "('D', frozenset({((7, 7), 2, 14)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 2,
+   "ops": [
+    "('D', frozenset({((7, 7), 14, 2)}))",
+    "('D', frozenset({((7, 7), 2, 14)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((4, 5), 12, 13)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 2,
+   "ops": [
+    "('D', frozenset({((2, 7), 9, 2)}))",
+    "('D', frozenset({((2, 7), 2, 9)}))"
+   ],
+   "novel_state": false
+  }
+ ],
+ "max_comp_depth": 2,
+ "level_actions": [
+  1393,
+  1459
+ ],
+ "classes": {
+  "(2, 2)": "reversible",
+  "(2, 7)": "reversible",
+  "(4, 2)": "reversible",
+  "(4, 3)": "reversible",
+  "(4, 5)": "persistent+reset-restored",
+  "(5, 2)": "reversible",
+  "(5, 3)": "reversible",
+  "(7, 2)": "reversible",
+  "(7, 7)": "reversible"
+ },
+ "reexec_frac": 0.019,
+ "deliberate": {
+  "(('D', frozenset({((2, 2), 2, 8)})), 'touch', 2, 4)": 5,
+  "(('D', frozenset({((2, 7), 2, 9)})), 'touch', 2, 3)": 4,
+  "(('D', frozenset({((7, 2), 11, 2)})), 'touch', 11, 1)": 2,
+  "(('D', frozenset({((2, 7), 9, 2)})), 'touch', 9, 1)": 2,
+  "(('D', frozenset({((7, 7), 2, 14)})), 'touch', 2, 4)": 2,
+  "(('D', frozenset({((7, 2), 11, 2)})), 'touch', 11, 2)": 1,
+  "(('D', frozenset({((2, 2), 8, 2)})), 'touch', 8, 2)": 1,
+  "(('D', frozenset({((7, 7), 14, 2)})), 'touch', 14, 1)": 1,
+  "(('D', frozenset({((7, 2), 11, 2)})), 'touch', 11, 3)": 1,
+  "(('D', frozenset({((2, 2), 8, 2)})), 'touch', 8, 3)": 1
+ },
+ "entry_conds": {
+  "10": "((4, 5), 13)"
+ },
+ "options": [
+  {
+   "outcome": "('D', frozenset({((2, 7), 9, 2)}))",
+   "kind": "touch",
+   "tval": 9,
+   "aid": 1,
+   "attempts": 22,
+   "successes": 24,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(2, 2)": 2,
+    "(7, 7)": 2,
+    "(4, 5)": 13,
+    "(7, 2)": 2
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((2, 7), 2, 9)}))",
+   "kind": "touch",
+   "tval": 2,
+   "aid": 4,
+   "attempts": 1,
+   "successes": 13,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(2, 7)": 2,
+    "(2, 2)": 2,
+    "(7, 7)": 2,
+    "(4, 5)": 13,
+    "(7, 2)": 2
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((7, 2), 11, 2)}))",
+   "kind": "touch",
+   "tval": 11,
+   "aid": 1,
+   "attempts": 8,
+   "successes": 9,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(4, 5)": 12
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((7, 7), 14, 2)}))",
+   "kind": "touch",
+   "tval": 14,
+   "aid": 1,
+   "attempts": 5,
+   "successes": 7,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(2, 2)": 2
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((2, 2), 8, 2)}))",
+   "kind": "touch",
+   "tval": 8,
+   "aid": 2,
+   "attempts": 5,
+   "successes": 6,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(2, 2)": 8,
+    "(4, 5)": 12
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((4, 5), 12, 13)}))",
+   "kind": "touch",
+   "tval": 12,
+   "aid": 1,
+   "attempts": 4,
+   "successes": 6,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(4, 5)": 12
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((7, 2), 2, 11)}))",
+   "kind": "touch",
+   "tval": 2,
+   "aid": 3,
+   "attempts": 0,
+   "successes": 6,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(2, 7)": 2,
+    "(2, 2)": 2,
+    "(4, 5)": 13,
+    "(7, 2)": 2
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((2, 7), 2, 9)}))",
+   "kind": "touch",
+   "tval": 2,
+   "aid": 1,
+   "attempts": 2,
+   "successes": 5,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(2, 7)": 2,
+    "(7, 7)": 2,
+    "(4, 5)": 13,
+    "(7, 2)": 2
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((7, 2), 2, 11)}))",
+   "kind": "touch",
+   "tval": 2,
+   "aid": 2,
+   "attempts": 2,
+   "successes": 4,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(7, 2)": 2
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((7, 2), 11, 2)}))",
+   "kind": "touch",
+   "tval": 11,
+   "aid": 3,
+   "attempts": 2,
+   "successes": 4,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(2, 7)": 2,
+    "(2, 2)": 2,
+    "(4, 5)": 13
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((7, 2), 2, 11)}))",
+   "kind": "touch",
+   "tval": 2,
+   "aid": 1,
+   "attempts": 2,
+   "successes": 3,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(7, 2)": 2
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((7, 2), 11, 2)}))",
+   "kind": "touch",
+   "tval": 11,
+   "aid": 2,
+   "attempts": 2,
+   "successes": 3,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {}
+  },
+  {
+   "outcome": "('D', frozenset({((7, 7), 2, 14)}))",
+   "kind": "touch",
+   "tval": 2,
+   "aid": 4,
+   "attempts": 9,
+   "successes": 3,
+   "certified": false,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(2, 7)": 2,
+    "(2, 2)": 2,
+    "(7, 7)": 2,
+    "(4, 5)": 13
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((7, 7), 2, 14)}))",
+   "kind": "touch",
+   "tval": 2,
+   "aid": 3,
+   "attempts": 2,
+   "successes": 3,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(2, 7)": 2,
+    "(2, 2)": 2,
+    "(7, 7)": 2,
+    "(4, 5)": 13,
+    "(7, 2)": 2
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((7, 7), 14, 2)}))",
+   "kind": "touch",
+   "tval": 14,
+   "aid": 3,
+   "attempts": 0,
+   "successes": 3,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(2, 2)": 2
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((2, 7), 2, 9)}))",
+   "kind": "touch",
+   "tval": 2,
+   "aid": 3,
+   "attempts": 7,
+   "successes": 1,
+   "certified": false,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(2, 7)": 2,
+    "(4, 5)": 13,
+    "(7, 2)": 2,
+    "(2, 2)": 2
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((2, 2), 2, 8)}))",
+   "kind": "touch",
+   "tval": 2,
+   "aid": 4,
+   "attempts": 8,
+   "successes": 1,
+   "certified": false,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(7, 7)": 2,
+    "(2, 7)": 2,
+    "(4, 5)": 13,
+    "(7, 2)": 2,
+    "(2, 2)": 2
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((2, 2), 8, 2)}))",
+   "kind": "touch",
+   "tval": 8,
+   "aid": 3,
+   "attempts": 1,
+   "successes": 1,
+   "certified": false,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(7, 7)": 2,
+    "(4, 5)": 13,
+    "(7, 2)": 2,
+    "(2, 2)": 8
+   }
+  },
+  {
+   "outcome": "('LEVELUP',)",
+   "kind": "touch",
+   "tval": 6,
+   "aid": 2,
+   "attempts": 0,
+   "successes": 1,
+   "certified": false,
+   "reward": 0.0,
+   "levelups": 1,
+   "req": {
+    "(4, 5)": 13,
+    "(2, 2)": 8
+   }
+  }
+ ],
+ "steps_seen": 1449,
+ "conds": {},
+ "actuated": [],
+ "trials": 20,
+ "trial_log": [
+  [
+   73,
+   "(('D', frozenset({((7, 2), 11, 2)})), 'touch', 11, 1)",
+   "None",
+   "confirm",
+   false
+  ],
+  [
+   85,
+   "(('D', frozenset({((7, 2), 11, 2)})), 'touch', 11, 1)",
+   "None",
+   "confirm",
+   false
+  ],
+  [
+   144,
+   "(('D', frozenset({((7, 2), 11, 2)})), 'touch', 11, 2)",
+   "None",
+   "confirm",
+   true
+  ],
+  [
+   278,
+   "(('D', frozenset({((2, 2), 8, 2)})), 'touch', 8, 2)",
+   "None",
+   "confirm",
+   true
+  ],
+  [
+   302,
+   "(('D', frozenset({((7, 7), 14, 2)})), 'touch', 14, 1)",
+   "None",
+   "confirm",
+   true
+  ],
+  [
+   314,
+   "(('D', frozenset({((2, 7), 9, 2)})), 'touch', 9, 1)",
+   "None",
+   "confirm",
+   true
+  ],
+  [
+   427,
+   "(('D', frozenset({((2, 7), 9, 2)})), 'touch', 9, 1)",
+   "None",
+   "confirm",
+   true
+  ],
+  [
+   437,
+   "(('D', frozenset({((2, 7), 2, 9)})), 'touch', 2, 3)",
+   "None",
+   "confirm",
+   false
+  ],
+  [
+   461,
+   "(('D', frozenset({((2, 7), 2, 9)})), 'touch', 2, 3)",
+   "None",
+   "confirm",
+   false
+  ],
+  [
+   481,
+   "(('D', frozenset({((7, 2), 11, 2)})), 'touch', 11, 3)",
+   "None",
+   "confirm",
+   true
+  ],
+  [
+   693,
+   "(('D', frozenset({((2, 7), 2, 9)})), 'touch', 2, 3)",
+   "None",
+   "confirm",
+   false
+  ],
+  [
+   703,
+   "(('D', frozenset({((2, 7), 2, 9)})), 'touch', 2, 3)",
+   "None",
+   "confirm",
+   false
+  ],
+  [
+   993,
+   "(('D', frozenset({((2, 2), 2, 8)})), 'touch', 2, 4)",
+   "None",
+   "confirm",
+   false
+  ],
+  [
+   1016,
+   "(('D', frozenset({((2, 2), 2, 8)})), 'touch', 2, 4)",
+   "None",
+   "confirm",
+   false
+  ],
+  [
+   1029,
+   "(('D', frozenset({((2, 2), 8, 2)})), 'touch', 8, 3)",
+   "None",
+   "confirm",
+   false
+  ],
+  [
+   1177,
+   "(('D', frozenset({((2, 2), 2, 8)})), 'touch', 2, 4)",
+   "None",
+   "confirm",
+   false
+  ],
+  [
+   1214,
+   "(('D', frozenset({((2, 2), 2, 8)})), 'touch', 2, 4)",
+   "None",
+   "confirm",
+   false
+  ],
+  [
+   1228,
+   "(('D', frozenset({((7, 7), 2, 14)})), 'touch', 2, 4)",
+   "None",
+   "confirm",
+   false
+  ],
+  [
+   1242,
+   "(('D', frozenset({((2, 2), 2, 8)})), 'touch', 2, 4)",
+   "None",
+   "confirm",
+   false
+  ],
+  [
+   1256,
+   "(('D', frozenset({((7, 7), 2, 14)})), 'touch', 2, 4)",
+   "None",
+   "confirm",
+   false
+  ]
+ ],
+ "exp_steps": 314,
+ "exp_frac": 0.217,
+ "dup_suppressed": 0,
+ "wait_routes": 0,
+ "screened": 43,
+ "frontier_comps": 0,
+ "nulls_n": 12,
+ "resolved": {
+  "(\"(('D', frozenset({((7, 2), 2, 11)})), 'touch', 2, 2)\", (7, 2), 2)": "rejected",
+  "(\"(('D', frozenset({((7, 2), 11, 2)})), 'touch', 11, 1)\", (7, 2), 11)": "rejected",
+  "(\"(('D', frozenset({((7, 2), 11, 2)})), 'touch', 11, 2)\", (7, 2), 11)": "rejected",
+  "(\"(('D', frozenset({((7, 2), 2, 11)})), 'touch', 2, 1)\", (7, 2), 2)": "rejected",
+  "(\"(('D', frozenset({((7, 7), 14, 2)})), 'touch', 14, 1)\", (7, 2), 2)": "rejected",
+  "(\"(('D', frozenset({((7, 7), 14, 2)})), 'touch', 14, 1)\", (7, 7), 14)": "rejected",
+  "(\"(('D', frozenset({((2, 7), 9, 2)})), 'touch', 9, 1)\", (7, 7), 2)": "rejected",
+  "(\"(('D', frozenset({((2, 7), 9, 2)})), 'touch', 9, 1)\", (2, 7), 9)": "rejected",
+  "(\"(('D', frozenset({((7, 7), 2, 14)})), 'touch', 2, 4)\", (7, 7), 2)": "rejected",
+  "(\"(('D', frozenset({((7, 7), 14, 2)})), 'touch', 14, 1)\", (2, 7), 9)": "rejected",
+  "(\"(('D', frozenset({((4, 5), 12, 13)})), 'touch', 12, 1)\", (7, 7), 2)": "rejected",
+  "(\"(('D', frozenset({((2, 7), 2, 9)})), 'touch', 2, 3)\", (7, 7), 14)": "rejected",
+  "(\"(('D', frozenset({((2, 7), 2, 9)})), 'touch', 2, 3)\", (2, 7), 2)": "rejected",
+  "(\"(('D', frozenset({((4, 5), 12, 13)})), 'touch', 12, 1)\", (2, 7), 2)": "rejected",
+  "(\"(('D', frozenset({((7, 7), 2, 14)})), 'touch', 2, 4)\", (2, 7), 2)": "rejected",
+  "(\"(('D', frozenset({((7, 7), 2, 14)})), 'touch', 2, 3)\", (7, 7), 2)": "rejected",
+  "(\"(('D', frozenset({((2, 7), 2, 9)})), 'touch', 2, 3)\", (7, 2), 2)": "rejected",
+  "(\"(('D', frozenset({((7, 2), 2, 11)})), 'touch', 2, 3)\", (7, 7), 14)": "rejected",
+  "(\"(('D', frozenset({((7, 2), 2, 11)})), 'touch', 2, 3)\", (2, 7), 2)": "rejected",
+  "(\"(('D', frozenset({((7, 2), 2, 11)})), 'touch', 2, 3)\", (7, 2), 2)": "rejected"
+ },
+ "cand_states": {
+  "(('D', frozenset({((7, 2), 11, 2)})), 'touch', 11, 1)": "active",
+  "(('D', frozenset({((7, 2), 2, 11)})), 'touch', 2, 2)": "active",
+  "(('D', frozenset({((7, 2), 2, 11)})), 'touch', 2, 1)": "active",
+  "(('D', frozenset({((7, 2), 11, 2)})), 'touch', 11, 2)": "active",
+  "(('D', frozenset({((7, 7), 14, 2)})), 'touch', 14, 1)": "active",
+  "(('D', frozenset({((2, 2), 8, 2)})), 'touch', 8, 2)": "active",
+  "(('D', frozenset({((2, 7), 9, 2)})), 'touch', 9, 1)": "active",
+  "(('D', frozenset({((4, 5), 12, 13)})), 'touch', 12, 1)": "active",
+  "(('D', frozenset({((7, 7), 2, 14)})), 'touch', 2, 4)": "active",
+  "(('D', frozenset({((2, 7), 2, 9)})), 'touch', 2, 3)": "active",
+  "(('D', frozenset({((7, 7), 2, 14)})), 'touch', 2, 3)": "active",
+  "(('D', frozenset({((7, 2), 2, 11)})), 'touch', 2, 3)": "active",
+  "(('D', frozenset({((7, 2), 11, 2)})), 'touch', 11, 3)": "active",
+  "(('D', frozenset({((7, 7), 14, 2)})), 'touch', 14, 3)": "active",
+  "(('D', frozenset({((2, 7), 2, 9)})), 'touch', 2, 4)": "active",
+  "(('D', frozenset({((2, 7), 2, 9)})), 'touch', 2, 1)": "active",
+  "(('D', frozenset({((2, 2), 2, 8)})), 'touch', 2, 4)": "active",
+  "(('D', frozenset({((2, 2), 8, 2)})), 'touch', 8, 3)": "active"
+ },
+ "accounting_violation": false,
+ "arm": "cons"
+}

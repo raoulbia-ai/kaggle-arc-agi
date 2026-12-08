@@ -1,0 +1,23 @@
+{
+ "stage": "STOPPED_NO_SUBMIT",
+ "events": [
+  "2026-09-13T22:44:40 save-run status RUNNING",
+  "2026-09-14T01:09:56 save-run status COMPLETE",
+  "2026-09-14T01:19:06 VALID: bundle 3.869, levels 26, req_err/run 1.00",
+  "2026-09-14T01:24:06 save-run VALID but NOT submitted: pure copy of public work; ALLOW_SUBMIT absent"
+ ],
+ "kstatus": "COMPLETE",
+ "updated": "2026-09-14T01:24:06",
+ "gates": {
+  "runs == 25": true,
+  "transcripts == 25": true,
+  "no crashed runs": true,
+  "Flash-Next named in kernel log": true,
+  "bundle 3.869 >= floor 1.589": true
+ },
+ "info": {
+  "bundle": 3.869222746158104,
+  "levels": 26,
+  "req_err_per_run": 1.0
+ }
+}

@@ -1,0 +1,477 @@
+{
+ "ar25": {
+  "cells": [
+   [
+    54,
+    0.967
+   ],
+   [
+    52,
+    0.966
+   ],
+   [
+    47,
+    0.896
+   ]
+  ],
+  "verdict": "too easy",
+  "mean_mcc": 0.943,
+  "min_mcc": 0.896
+ },
+ "bp35": {
+  "cells": [
+   [
+    18,
+    0.187
+   ],
+   [
+    20,
+    0.35
+   ],
+   [
+    24,
+    0.447
+   ]
+  ],
+  "verdict": "CERTIFIED",
+  "mean_mcc": 0.328,
+  "min_mcc": 0.187
+ },
+ "cd82": {
+  "cells": [
+   [
+    40,
+    0.196
+   ],
+   [
+    42,
+    0.334
+   ],
+   [
+    33,
+    0.22
+   ]
+  ],
+  "verdict": "CERTIFIED",
+  "mean_mcc": 0.25,
+  "min_mcc": 0.196
+ },
+ "cn04": {
+  "cells": [
+   [
+    34,
+    0.817
+   ],
+   [
+    34,
+    0.718
+   ],
+   [
+    31,
+    0.614
+   ]
+  ],
+  "verdict": "too easy",
+  "mean_mcc": 0.7163333333333333,
+  "min_mcc": 0.614
+ },
+ "dc22": {
+  "cells": [
+   [
+    48,
+    0.498
+   ],
+   [
+    56,
+    0.63
+   ],
+   [
+    44,
+    0.538
+   ]
+  ],
+  "verdict": "CERTIFIED",
+  "mean_mcc": 0.5553333333333333,
+  "min_mcc": 0.498
+ },
+ "ft09": {
+  "cells": [
+   [
+    19,
+    0.0
+   ],
+   [
+    23,
+    0.0
+   ],
+   [
+    13,
+    0.168
+   ]
+  ],
+  "verdict": "no signal",
+  "mean_mcc": 0.056,
+  "min_mcc": 0.0
+ },
+ "g50t": {
+  "cells": [
+   [
+    51,
+    0.236
+   ],
+   [
+    57,
+    0.178
+   ],
+   [
+    55,
+    0.512
+   ]
+  ],
+  "verdict": "CERTIFIED",
+  "mean_mcc": 0.30866666666666664,
+  "min_mcc": 0.178
+ },
+ "ka59": {
+  "cells": [
+   [
+    59,
+    0.518
+   ],
+   [
+    59,
+    0.561
+   ],
+   [
+    58,
+    0.516
+   ]
+  ],
+  "verdict": "CERTIFIED",
+  "mean_mcc": 0.5316666666666667,
+  "min_mcc": 0.516
+ },
+ "lf52": {
+  "cells": [
+   [
+    2,
+    null
+   ],
+   [
+    3,
+    null
+   ],
+   [
+    1,
+    null
+   ]
+  ],
+  "verdict": "DEAD",
+  "mean_mcc": null,
+  "min_mcc": null
+ },
+ "lp85": {
+  "cells": [
+   [
+    6,
+    null
+   ],
+   [
+    5,
+    null
+   ],
+   [
+    4,
+    null
+   ]
+  ],
+  "verdict": "DEAD",
+  "mean_mcc": null,
+  "min_mcc": null
+ },
+ "ls20": {
+  "cells": [
+   [
+    25,
+    -0.024
+   ],
+   [
+    30,
+    0.385
+   ],
+   [
+    28,
+    0.166
+   ]
+  ],
+  "verdict": "no signal",
+  "mean_mcc": 0.17566666666666667,
+  "min_mcc": -0.024
+ },
+ "m0r0": {
+  "cells": [
+   [
+    47,
+    0.88
+   ],
+   [
+    53,
+    0.804
+   ],
+   [
+    42,
+    0.67
+   ]
+  ],
+  "verdict": "too easy",
+  "mean_mcc": 0.7846666666666667,
+  "min_mcc": 0.67
+ },
+ "r11l": {
+  "cells": [
+   [
+    14,
+    -0.059
+   ],
+   [
+    8,
+    0.0
+   ],
+   [
+    15,
+    0.0
+   ]
+  ],
+  "verdict": "no signal",
+  "mean_mcc": -0.019666666666666666,
+  "min_mcc": -0.059
+ },
+ "re86": {
+  "cells": [
+   [
+    0,
+    null
+   ],
+   [
+    0,
+    null
+   ],
+   [
+    0,
+    null
+   ]
+  ],
+  "verdict": "DEAD",
+  "mean_mcc": null,
+  "min_mcc": null
+ },
+ "s5i5": {
+  "cells": [
+   [
+    53,
+    -0.007
+   ],
+   [
+    55,
+    -0.108
+   ],
+   [
+    59,
+    0.152
+   ]
+  ],
+  "verdict": "no signal",
+  "mean_mcc": 0.012333333333333332,
+  "min_mcc": -0.108
+ },
+ "sb26": {
+  "cells": [
+   [
+    23,
+    0.582
+   ],
+   [
+    37,
+    0.614
+   ],
+   [
+    37,
+    0.741
+   ]
+  ],
+  "verdict": "too easy",
+  "mean_mcc": 0.6456666666666666,
+  "min_mcc": 0.582
+ },
+ "sc25": {
+  "cells": [
+   [
+    43,
+    0.291
+   ],
+   [
+    39,
+    0.225
+   ],
+   [
+    48,
+    0.113
+   ]
+  ],
+  "verdict": "CERTIFIED",
+  "mean_mcc": 0.20966666666666667,
+  "min_mcc": 0.113
+ },
+ "sk48": {
+  "cells": [
+   [
+    49,
+    0.779
+   ],
+   [
+    46,
+    0.814
+   ],
+   [
+    54,
+    0.85
+   ]
+  ],
+  "verdict": "too easy",
+  "mean_mcc": 0.8143333333333334,
+  "min_mcc": 0.779
+ },
+ "sp80": {
+  "cells": [
+   [
+    57,
+    0.869
+   ],
+   [
+    46,
+    0.826
+   ],
+   [
+    58,
+    0.851
+   ]
+  ],
+  "verdict": "too easy",
+  "mean_mcc": 0.8486666666666667,
+  "min_mcc": 0.826
+ },
+ "su15": {
+  "cells": [
+   [
+    5,
+    null
+   ],
+   [
+    3,
+    null
+   ],
+   [
+    0,
+    null
+   ]
+  ],
+  "verdict": "DEAD",
+  "mean_mcc": null,
+  "min_mcc": null
+ },
+ "tn36": {
+  "cells": [
+   [
+    10,
+    0.0
+   ],
+   [
+    15,
+    0.0
+   ],
+   [
+    18,
+    0.0
+   ]
+  ],
+  "verdict": "no signal",
+  "mean_mcc": 0.0,
+  "min_mcc": 0.0
+ },
+ "tr87": {
+  "cells": [
+   [
+    0,
+    null
+   ],
+   [
+    0,
+    null
+   ],
+   [
+    0,
+    null
+   ]
+  ],
+  "verdict": "DEAD",
+  "mean_mcc": null,
+  "min_mcc": null
+ },
+ "tu93": {
+  "cells": [
+   [
+    50,
+    -0.212
+   ],
+   [
+    44,
+    0.096
+   ],
+   [
+    51,
+    -0.043
+   ]
+  ],
+  "verdict": "no signal",
+  "mean_mcc": -0.053,
+  "min_mcc": -0.212
+ },
+ "vc33": {
+  "cells": [
+   [
+    1,
+    null
+   ],
+   [
+    0,
+    null
+   ],
+   [
+    3,
+    null
+   ]
+  ],
+  "verdict": "DEAD",
+  "mean_mcc": null,
+  "min_mcc": null
+ },
+ "wa30": {
+  "cells": [
+   [
+    32,
+    0.957
+   ],
+   [
+    33,
+    0.859
+   ],
+   [
+    34,
+    0.855
+   ]
+  ],
+  "verdict": "too easy",
+  "mean_mcc": 0.8903333333333333,
+  "min_mcc": 0.855
+ }
+}

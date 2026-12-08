@@ -1,0 +1,4 @@
+2026-09-13T22:38:51+01:00 Gate paused by decision, not by its rule: public competition notebooks show evolved Duck variants already running
+Qwen3.8-27B (one titled "LB-9 ... duck v12 with Qwen 3.8 27B") and Qwen3.8-Flash-Next NVFP4+MTP. Auto-pushing Stage A would
+spend ~7 h of weekly GPU quota re-deriving a less evolved version. Smoke test left running. Resume: rm GATE_PAUSED, run
+duck-harness/qwen38/ensure_gate_q38.sh and re-add its cron line. Nothing was pushed; the pre-registration stays unfrozen.

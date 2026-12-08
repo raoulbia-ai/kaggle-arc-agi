@@ -1,0 +1,15 @@
+{
+ "frozen_at": "2026-09-12T22:19:48",
+ "note": "Stage A analysis + Stage B submit notebook frozen before any Stage A result; implements PREREG.md unchanged",
+ "sha256": {
+  "analyze_stageA.py": "15b7860594aad8875a0db1faf9e474e8c45103d227e173ece782643534423ad6",
+  "make_gptoss_notebook.py (v2)": "8cb71bc27d1198cf21e5f29e63c10839344080917a6c42956670c9d994e9c66c",
+  "taaf-duck-step2-gptoss.ipynb (eval v2, pushed as kernel v2)": "fb1106f5a38fc7d3a78986755061d6bde5e7c2bd2f42b3af210cd56422a84092",
+  "taaf-duck-step2-gptoss-submit.ipynb (Stage B)": "baa64b6fe1d55789a328f3abb05432be3c387509becfc839a0233ec18d758769",
+  "PREREG.md": "19d80ebb10eb6507ac4c4c89836744c85f94dbdd7414a09ebe4c1b5d26b054ad"
+ },
+ "analysis_tests": {
+  "ctrl3_stand_in_banner_on": "INVALID (banners absent) - correct",
+  "ctrl3_stand_in_banner_off": "PROCEED, S=+0.077, p_improve=0.4264, p_harm=0.5737, LOGO_min=-0.018; diagnostics reproduce earlier independent values (text-only 0.88%, 63,806 tokens/run, req_err 1.04/run)"
+ }
+}

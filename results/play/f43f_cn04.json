@@ -1,0 +1,26 @@
+{
+ "cn04": {
+  "levels": 1,
+  "win_levels": 6,
+  "actions": 250,
+  "score": 3.464326907233482,
+  "seconds": 2.515537206083536,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   34,
+   216,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   29,
+   54,
+   85,
+   300,
+   208,
+   113
+  ]
+ }
+}

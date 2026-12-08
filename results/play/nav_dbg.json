@@ -1,0 +1,34 @@
+{
+ "lf52": {
+  "levels": 0,
+  "win_levels": 10,
+  "actions": 60,
+  "score": 0.0,
+  "seconds": 0.0572875349316746,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   60,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   32,
+   81,
+   60,
+   71,
+   205,
+   148,
+   244,
+   109,
+   164,
+   225
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "STOPPED_NO_SUBMIT",
+ "events": [
+  "2026-09-13T22:53:05 waiting: floor stage=WAIT_SAVE dataset_ready=False",
+  "2026-09-13T22:53:07 waiting: floor stage=WAIT_SAVE dataset_ready=False",
+  "2026-09-13T22:58:08 waiting: floor stage=WAIT_SAVE dataset_ready=True",
+  "2026-09-13T23:03:09 waiting: floor stage=WAIT_SAVE dataset_ready=True",
+  "2026-09-13T23:08:10 waiting: floor stage=WAIT_SAVE dataset_ready=True",
+  "2026-09-13T23:13:11 waiting: floor stage=WAIT_SAVE dataset_ready=True",
+  "2026-09-13T23:18:12 waiting: floor stage=WAIT_SAVE dataset_ready=True",
+  "2026-09-13T23:19:26 waiting: floor stage=WAIT_SAVE dataset_ready=True",
+  "2026-09-13T23:24:28 waiting: floor stage=WAIT_SAVE dataset_ready=True",
+  "2026-09-13T23:29:28 waiting: floor stage=WAIT_SAVE dataset_ready=True",
+  "2026-09-13T23:34:30 waiting: floor stage=WAIT_SAVE dataset_ready=True",
+  "2026-09-13T23:36:44 waiting: floor stage=WAIT_SAVE dataset_ready=True ledger stage=None (ledger cell goes first)",
+  "2026-09-13T23:41:45 waiting: floor stage=WAIT_SAVE dataset_ready=True ledger stage=PUSH_WAIT (ledger cell goes first)",
+  "2026-09-14T01:12:07 waiting: floor stage=VALIDATE dataset_ready=True ledger stage=PUSH_WAIT (ledger cell goes first)",
+  "2026-09-14T01:17:08 waiting: floor stage=VALIDATE dataset_ready=True ledger stage=WAIT_SAVE (ledger cell goes first)",
+  "2026-09-14T01:22:09 waiting: floor stage=SUBMIT dataset_ready=True ledger stage=WAIT_SAVE (ledger cell goes first)",
+  "2026-09-14T01:27:10 waiting: floor stage=STOPPED_NO_SUBMIT dataset_ready=True ledger stage=WAIT_SAVE (ledger cell goes first)",
+  "2026-09-14T03:42:41 pushed raoulbiagioni/taaf-duck-anim-flashnext v1 (floor bundle 3.869222746158104)",
+  "2026-09-14T03:47:42 save-run status QUEUED",
+  "2026-09-14T04:52:55 save-run status RUNNING",
+  "2026-09-14T07:13:22 save-run status COMPLETE",
+  "2026-09-14T07:22:33 VALID: bundle 5.503, levels 34, req_err/run 1.00",
+  "2026-09-14T07:27:33 save-run VALID but NOT submitted: pure copy of public work; ALLOW_SUBMIT absent"
+ ],
+ "wait_note": [
+  "STOPPED_NO_SUBMIT",
+  true,
+  "WAIT_SAVE"
+ ],
+ "updated": "2026-09-14T07:27:33",
+ "version": 1,
+ "floor_bundle": 3.869222746158104,
+ "kstatus": "COMPLETE",
+ "gates": {
+  "runs == 25": true,
+  "transcripts == 25": true,
+  "no crashed runs": true,
+  "Flash-Next named in kernel log": true,
+  "ANIM ACTIVE banner": true,
+  "bundle 5.503 >= 0.5 x max(floor 3.869222746158104, 1.589) = 1.935": true
+ },
+ "info": {
+  "bundle": 5.502712742401068,
+  "levels": 34,
+  "req_err_per_run": 1.0
+ }
+}

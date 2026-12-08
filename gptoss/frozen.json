@@ -1,0 +1,43 @@
+{
+ "frozen_at": "2026-09-12T22:06:00",
+ "experiment": "step2-gptoss-2026-09-12",
+ "sha256": {
+  "PREREG.md": "19d80ebb10eb6507ac4c4c89836744c85f94dbdd7414a09ebe4c1b5d26b054ad",
+  "make_gptoss_notebook.py": "c94859d6168588109885bcb8a4fb968498b316ee3e065b03c11862eade55266b",
+  "duck_toolname_normalize.py": "d6a967debc427cbfef43131b581634969fe888a08b401433fd7a9319741ee420",
+  "sitecustomize.py": "301ecfdcab803dff978697394b8c7c8c76e971bf992aec2492b3390372a3bf91",
+  "taaf-duck-step2-gptoss.ipynb": "f179e03e03a8c5c88fdb3b88def0633d3f28cf3894192f9427c1ebc50add9810",
+  "taaf-duck-step2-qwen-textonly.ipynb": "8853bc0096e74249d4c70546751a5920b34971d838edeee8c20bca304f049006",
+  "share_notebook": "40712c5775d9ad02263857fa1a25b1bc16291f88abfeec9c1e782a039e557e6e",
+  "bundle_setup_commands.json": "650c2cfe94b972c38883861a2c648e4e32f35d7eefb6af43afaa5b844d0a6bf6",
+  "control_gate_benchmark.json": "67367a57dc7d8cbe84fc5d781dae50fb565298736e42ee7e90061c41c6218191",
+  "control_ctrl3_benchmark.json": "e5242b9b25cd7cbc3971d4120ddc9cbbec52f62a044d828cda4b6856a7f31ea6"
+ },
+ "git": {
+  "kaggle-arc-agi": {
+   "head": "3a633938b682671b723835dc015edd0b1654f1df",
+   "dirty_entries": 4
+  },
+  "duck-harness": {
+   "head": "7652836056c59e044f093e3c13ed7438c814169e",
+   "dirty_entries": 19
+  }
+ },
+ "kaggle": {
+  "treatment_eval_kernel": "raoulbiagioni/taaf-duck-step2-gptoss",
+  "model_source": "danielhanchen/gpt-oss-120b/Transformers/default/1",
+  "wheelhouse": "driessmit1/arc3-vllm-h100-wheelhouse-v3",
+  "tiktoken_kernel": "andreasbis/aimo-3-utils",
+  "bundle": "jeroencottaar/taaf-kaggle-source-share",
+  "control_kernels": [
+   "raoulbiagioni/taaf-duck-gate v1",
+   "raoulbiagioni/taaf-duck-ctrl3 v1"
+  ],
+  "duck_floor_submission": 56188449
+ },
+ "bars": {
+  "stage_a_harm": -0.62,
+  "stage_b_confirm": 0.62
+ },
+ "control_bundle_score": 1.589
+}

@@ -1,0 +1,464 @@
+{
+ "at": "2026-09-14T01:20:30",
+ "totals": {
+  "bundle": 3.869,
+  "levels": 26,
+  "games_with_a_level": 21,
+  "req_err_per_run": 1,
+  "dead_s_per_run": 93,
+  "text_only_rate": 0.002,
+  "noop_repeats_total": 0,
+  "tokens_per_run": 81097,
+  "runs_with_any_carried_model": 25,
+  "runs_with_zero_assistant_content": 0
+ },
+ "per_game": [
+  {
+   "game": "ft09",
+   "levels": 3,
+   "of": 6,
+   "score": 28.57,
+   "carried_model_turns": 32,
+   "assistant_content_msgs": 32,
+   "actions": 56,
+   "actions_over_baseline_per_completed_level": [
+    0.47,
+    0.58,
+    0.78
+   ],
+   "responses": 51,
+   "text_only_stops": 1,
+   "request_errors": 1,
+   "timeout_dead_s": 114,
+   "noop_repeats": 0,
+   "tokens": 76188
+  },
+  {
+   "game": "m0r0",
+   "levels": 2,
+   "of": 6,
+   "score": 14.29,
+   "carried_model_turns": 28,
+   "assistant_content_msgs": 35,
+   "actions": 86,
+   "actions_over_baseline_per_completed_level": [
+    0.93,
+    0.33
+   ],
+   "responses": 52,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 106,
+   "noop_repeats": 0,
+   "tokens": 62107
+  },
+  {
+   "game": "tu93",
+   "levels": 2,
+   "of": 9,
+   "score": 5.59,
+   "carried_model_turns": 34,
+   "assistant_content_msgs": 18,
+   "actions": 52,
+   "actions_over_baseline_per_completed_level": [
+    1.16,
+    1.06
+   ],
+   "responses": 51,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 64,
+   "noop_repeats": 0,
+   "tokens": 83696
+  },
+  {
+   "game": "cn04",
+   "levels": 1,
+   "of": 6,
+   "score": 4.76,
+   "carried_model_turns": 41,
+   "assistant_content_msgs": 41,
+   "actions": 37,
+   "actions_over_baseline_per_completed_level": [
+    0.83
+   ],
+   "responses": 51,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 38,
+   "noop_repeats": 0,
+   "tokens": 94942
+  },
+  {
+   "game": "r11l",
+   "levels": 1,
+   "of": 6,
+   "score": 4.76,
+   "carried_model_turns": 43,
+   "assistant_content_msgs": 25,
+   "actions": 43,
+   "actions_over_baseline_per_completed_level": [
+    0.73
+   ],
+   "responses": 52,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 99,
+   "noop_repeats": 0,
+   "tokens": 64634
+  },
+  {
+   "game": "dc22",
+   "levels": 1,
+   "of": 6,
+   "score": 4.76,
+   "carried_model_turns": 32,
+   "assistant_content_msgs": 37,
+   "actions": 82,
+   "actions_over_baseline_per_completed_level": [
+    0.54
+   ],
+   "responses": 51,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 108,
+   "noop_repeats": 0,
+   "tokens": 86695
+  },
+  {
+   "game": "tr87",
+   "levels": 1,
+   "of": 6,
+   "score": 4.59,
+   "carried_model_turns": 1,
+   "assistant_content_msgs": 4,
+   "actions": 71,
+   "actions_over_baseline_per_completed_level": [
+    1.02
+   ],
+   "responses": 51,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 58,
+   "noop_repeats": 0,
+   "tokens": 81411
+  },
+  {
+   "game": "vc33",
+   "levels": 2,
+   "of": 7,
+   "score": 3.44,
+   "carried_model_turns": 13,
+   "assistant_content_msgs": 31,
+   "actions": 199,
+   "actions_over_baseline_per_completed_level": [
+    2.71,
+    1.56
+   ],
+   "responses": 52,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 6,
+   "noop_repeats": 0,
+   "tokens": 63754
+  },
+  {
+   "game": "ka59",
+   "levels": 1,
+   "of": 7,
+   "score": 3.33,
+   "carried_model_turns": 29,
+   "assistant_content_msgs": 31,
+   "actions": 49,
+   "actions_over_baseline_per_completed_level": [
+    1.04
+   ],
+   "responses": 48,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 161,
+   "noop_repeats": 0,
+   "tokens": 115932
+  },
+  {
+   "game": "lp85",
+   "levels": 1,
+   "of": 8,
+   "score": 2.78,
+   "carried_model_turns": 6,
+   "assistant_content_msgs": 38,
+   "actions": 38,
+   "actions_over_baseline_per_completed_level": [
+    0.47
+   ],
+   "responses": 51,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 128,
+   "noop_repeats": 0,
+   "tokens": 79283
+  },
+  {
+   "game": "ar25",
+   "levels": 1,
+   "of": 8,
+   "score": 2.78,
+   "carried_model_turns": 25,
+   "assistant_content_msgs": 23,
+   "actions": 104,
+   "actions_over_baseline_per_completed_level": [
+    0.66
+   ],
+   "responses": 51,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 14,
+   "noop_repeats": 0,
+   "tokens": 96864
+  },
+  {
+   "game": "re86",
+   "levels": 1,
+   "of": 8,
+   "score": 2.78,
+   "carried_model_turns": 7,
+   "assistant_content_msgs": 1,
+   "actions": 49,
+   "actions_over_baseline_per_completed_level": [
+    0.96
+   ],
+   "responses": 50,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 146,
+   "noop_repeats": 0,
+   "tokens": 86474
+  },
+  {
+   "game": "sb26",
+   "levels": 1,
+   "of": 8,
+   "score": 2.78,
+   "carried_model_turns": 21,
+   "assistant_content_msgs": 8,
+   "actions": 108,
+   "actions_over_baseline_per_completed_level": [
+    0.5
+   ],
+   "responses": 53,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 12,
+   "noop_repeats": 0,
+   "tokens": 59182
+  },
+  {
+   "game": "tn36",
+   "levels": 1,
+   "of": 7,
+   "score": 2.29,
+   "carried_model_turns": 43,
+   "assistant_content_msgs": 46,
+   "actions": 152,
+   "actions_over_baseline_per_completed_level": [
+    1.25
+   ],
+   "responses": 51,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 121,
+   "noop_repeats": 0,
+   "tokens": 69590
+  },
+  {
+   "game": "wa30",
+   "levels": 1,
+   "of": 9,
+   "score": 2.22,
+   "carried_model_turns": 38,
+   "assistant_content_msgs": 42,
+   "actions": 246,
+   "actions_over_baseline_per_completed_level": [
+    1.0
+   ],
+   "responses": 51,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 67,
+   "noop_repeats": 0,
+   "tokens": 84705
+  },
+  {
+   "game": "su15",
+   "levels": 1,
+   "of": 9,
+   "score": 2.03,
+   "carried_model_turns": 16,
+   "assistant_content_msgs": 16,
+   "actions": 88,
+   "actions_over_baseline_per_completed_level": [
+    1.05
+   ],
+   "responses": 52,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 27,
+   "noop_repeats": 0,
+   "tokens": 81606
+  },
+  {
+   "game": "ls20",
+   "levels": 1,
+   "of": 7,
+   "score": 1.92,
+   "carried_model_turns": 15,
+   "assistant_content_msgs": 21,
+   "actions": 70,
+   "actions_over_baseline_per_completed_level": [
+    1.36
+   ],
+   "responses": 50,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 76,
+   "noop_repeats": 0,
+   "tokens": 94953
+  },
+  {
+   "game": "lf52",
+   "levels": 1,
+   "of": 10,
+   "score": 1.82,
+   "carried_model_turns": 48,
+   "assistant_content_msgs": 37,
+   "actions": 155,
+   "actions_over_baseline_per_completed_level": [
+    0.62
+   ],
+   "responses": 53,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 45,
+   "noop_repeats": 0,
+   "tokens": 58851
+  },
+  {
+   "game": "sp80",
+   "levels": 1,
+   "of": 6,
+   "score": 0.75,
+   "carried_model_turns": 12,
+   "assistant_content_msgs": 41,
+   "actions": 197,
+   "actions_over_baseline_per_completed_level": [
+    2.51
+   ],
+   "responses": 50,
+   "text_only_stops": 1,
+   "request_errors": 1,
+   "timeout_dead_s": 121,
+   "noop_repeats": 0,
+   "tokens": 99376
+  },
+  {
+   "game": "bp35",
+   "levels": 1,
+   "of": 9,
+   "score": 0.44,
+   "carried_model_turns": 32,
+   "assistant_content_msgs": 27,
+   "actions": 70,
+   "actions_over_baseline_per_completed_level": [
+    2.24
+   ],
+   "responses": 51,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 181,
+   "noop_repeats": 0,
+   "tokens": 71184
+  },
+  {
+   "game": "s5i5",
+   "levels": 1,
+   "of": 8,
+   "score": 0.05,
+   "carried_model_turns": 17,
+   "assistant_content_msgs": 19,
+   "actions": 209,
+   "actions_over_baseline_per_completed_level": [
+    7.6
+   ],
+   "responses": 51,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 117,
+   "noop_repeats": 0,
+   "tokens": 64729
+  },
+  {
+   "game": "sc25",
+   "levels": 0,
+   "of": 6,
+   "score": 0.0,
+   "carried_model_turns": 33,
+   "assistant_content_msgs": 47,
+   "actions": 108,
+   "actions_over_baseline_per_completed_level": [],
+   "responses": 52,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 154,
+   "noop_repeats": 0,
+   "tokens": 61415
+  },
+  {
+   "game": "sk48",
+   "levels": 0,
+   "of": 8,
+   "score": 0.0,
+   "carried_model_turns": 22,
+   "assistant_content_msgs": 11,
+   "actions": 154,
+   "actions_over_baseline_per_completed_level": [],
+   "responses": 48,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 147,
+   "noop_repeats": 0,
+   "tokens": 131750
+  },
+  {
+   "game": "cd82",
+   "levels": 0,
+   "of": 6,
+   "score": 0.0,
+   "carried_model_turns": 46,
+   "assistant_content_msgs": 43,
+   "actions": 116,
+   "actions_over_baseline_per_completed_level": [],
+   "responses": 51,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 142,
+   "noop_repeats": 0,
+   "tokens": 72033
+  },
+  {
+   "game": "g50t",
+   "levels": 0,
+   "of": 7,
+   "score": 0.0,
+   "carried_model_turns": 24,
+   "assistant_content_msgs": 12,
+   "actions": 126,
+   "actions_over_baseline_per_completed_level": [],
+   "responses": 51,
+   "text_only_stops": 0,
+   "request_errors": 1,
+   "timeout_dead_s": 85,
+   "noop_repeats": 0,
+   "tokens": 86064
+  }
+ ]
+}

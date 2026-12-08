@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+environment_files/
+recordings/
+.env
+.claude/settings.local.json
+results/adapters/
+submission/dataset/
+results/kaggle/visible_v7/recordings/
+results/screen/probes_*_n4000.json
+results/kaggle/visible_v7/ARC-AGI-3-Agents/
+.worktrees/
+*.pid
+# local model weights, servers and experiment runs (72 GB, never committed)
+local/
+*.bak.*
+# bulk experiment output is kept locally only
+*.log
+*.npz
+results/**/*.safetensors

@@ -1,0 +1,145 @@
+{
+ "trace": [
+  {
+   "tool": "survey_action_channels",
+   "args": {},
+   "result": "[action 1] press 1: ACTION-CONDITIONED: colour-2 object (4px) moved by (dy=-2,dx=0) to (14, 4); colour-11 object (1px) appeared at (1, 1) (9 px changed in total) | press 2: ACTION-CONDITIONED: colour-2 object (4px) moved by (dy=-2,dx=0) to (12, 4); colour-11 object (1px) gone from (1, 1) (9 px chang",
+   "actions": 8,
+   "levels": 0
+  },
+  {
+   "tool": "survey_interactive_objects",
+   "args": {},
+   "result": "[colour 5 @ (16, 16)] clicked (16,16): no action-conditioned change - only expected ambient background evolution (1 px: colour-11 object (1px) appeared at (1, 1))\n[colour 9 @ (17, 30)] clicked (30,17): no action-conditioned change - only expected ambient background evolution (1 px: colour-11 object ",
+   "actions": 11,
+   "levels": 0
+  },
+  {
+   "tool": "repeat_test",
+   "args": {
+    "effect": "C1",
+    "n": 2
+   },
+   "result": "repeat 1: clicked (28,28): ACTION-CONDITIONED: colour-5 object (28px) appeared at (15, 16) (29 px changed in total) || ambient background evolution (expected, ignore unless relevant): colour-11 object (1px) gone from (1, 1)\nrepeat 2: clicked (28,28): ACTION-CONDITIONED: colour-5 object (28px) gone f",
+   "actions": 13,
+   "levels": 0
+  },
+  {
+   "tool": "toggle_then_test",
+   "args": {
+    "effect": "C1",
+    "test": "movement"
+   },
+   "result": "trigger C1 -> clicked (28,28): ACTION-CONDITIONED: colour-5 object (28px) appeared at (15, 16) (29 px changed in total) || ambient background evolution (expected, ignore unle\ntest 'movement': NO DIFFERENCE",
+   "actions": 30,
+   "levels": 0
+  },
+  {
+   "tool": "toggle_then_test",
+   "args": {
+    "effect": "C1",
+    "test": "reachability:obj0"
+   },
+   "result": "trigger C1 -> clicked (28,28): ACTION-CONDITIONED: colour-5 object (28px) gone from (15, 16) (29 px changed in total) || ambient background evolution (expected, ignore unless\ntest 'reachability:obj0': CHANGED:\n  before: route to colour-5 target at (15, 16): found, length 5\n  after:  target (colour 5",
+   "actions": 31,
+   "levels": 0
+  },
+  {
+   "end": "WIN",
+   "actions": 43,
+   "levels": 1
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "text": "clicking cell (28, 28) (colour 7) has a repeatable action-conditioned effect: colour-5 object (28px) gone from (15, 16) (29 px changed in total) || ambient background evolution (expected, ignore unl",
+   "evidence": "C1"
+  },
+  {
+   "id": "F2",
+   "text": "effect C1 at (28, 28) is repeatable (2x)",
+   "evidence": "C1"
+  },
+  {
+   "id": "F3",
+   "text": "triggering C1 changes 'reachability:obj0': route to colour-5 target at (15, 16): found, length 5 -> target (colour 5 near (15, 16)) not on board",
+   "evidence": "C1"
+  }
+ ],
+ "effects": [
+  {
+   "id": "C1",
+   "cell": [
+    28,
+    28
+   ],
+   "colour": 7,
+   "action": "click",
+   "consequence": "colour-5 object (28px) gone from (15, 16) (29 px changed in total) || ambient background evolution (expected, ignore unless relevant): colour-11 object (1px) appeared at (1, 1)",
+   "repeats": 1,
+   "last_exp": "E2"
+  }
+ ],
+ "hypotheses": [],
+ "rejected": [],
+ "goals": [],
+ "strategy": "",
+ "experiments": [
+  {
+   "id": "E1",
+   "tool": "survey_action_channels",
+   "args": {},
+   "prediction": "",
+   "result": "[action 1] press 1: ACTION-CONDITIONED: colour-2 object (4px) moved by (dy=-2,dx=0) to (14, 4); colour-11 object (1px) appeared at (1, 1) (9 px changed in total) | press 2: ACTION-CONDITIONED: colour-2 object (4px) moved by (dy=-2,dx=0) to (12, 4); colour-11 object (1px) gone from (1, 1) (9 px changed in total)\n[action 2] press 1: ACTION-CONDITIONED: colour-2 object (4px) moved by (dy=2,dx=0) to (14, 4); colour-11 object (1px) appeared at (1, 1) (9 px changed in total) | press 2: ACTION-CONDITIONED: colour-2 object (4px) moved by (dy=2,dx=0) to (16, 4); colour-11 object (1px) gone from (1, 1) (9 px changed in total)\n[action 3] press 1: ACTION-CONDITIONED: colour-2 object (4px) moved by (dy=0",
+   "new_fact": true
+  },
+  {
+   "id": "E2",
+   "tool": "survey_interactive_objects",
+   "args": {},
+   "prediction": "",
+   "result": "[colour 5 @ (16, 16)] clicked (16,16): no action-conditioned change - only expected ambient background evolution (1 px: colour-11 object (1px) appeared at (1, 1))\n[colour 9 @ (17, 30)] clicked (30,17): no action-conditioned change - only expected ambient background evolution (1 px: colour-11 object (1px) gone from (1, 1))\n[colour 7 @ (28, 28)] clicked (28,28): ACTION-CONDITIONED: colour-5 object (28px) gone from (15, 16) (29 px changed in total) || ambient background evolution (expected, ignore unless relevant): colour-11 object (1px) appeared at (1, 1)",
+   "new_fact": true
+  },
+  {
+   "id": "E3",
+   "tool": "repeat_test",
+   "args": {
+    "effect": "C1",
+    "n": 2
+   },
+   "prediction": "",
+   "result": "repeat 1: clicked (28,28): ACTION-CONDITIONED: colour-5 object (28px) appeared at (15, 16) (29 px changed in total) || ambient background evolution (expected, ignore unless relevant): colour-11 object (1px) gone from (1, 1)\nrepeat 2: clicked (28,28): ACTION-CONDITIONED: colour-5 object (28px) gone from (15, 16) (29 px changed in total) || ambient background evolution (expected, ignore unless relevant): colour-11 object (1px) appeared at (1, 1)\n=> effect C1 is REPEATABLE",
+   "new_fact": true
+  },
+  {
+   "id": "E4",
+   "tool": "toggle_then_test",
+   "args": {
+    "effect": "C1",
+    "test": "movement"
+   },
+   "prediction": "",
+   "result": "trigger C1 -> clicked (28,28): ACTION-CONDITIONED: colour-5 object (28px) appeared at (15, 16) (29 px changed in total) || ambient background evolution (expected, ignore unle\ntest 'movement': NO DIFFERENCE",
+   "new_fact": false
+  },
+  {
+   "id": "E5",
+   "tool": "toggle_then_test",
+   "args": {
+    "effect": "C1",
+    "test": "reachability:obj0"
+   },
+   "prediction": "",
+   "result": "trigger C1 -> clicked (28,28): ACTION-CONDITIONED: colour-5 object (28px) gone from (15, 16) (29 px changed in total) || ambient background evolution (expected, ignore unless\ntest 'reachability:obj0': CHANGED:\n  before: route to colour-5 target at (15, 16): found, length 5\n  after:  target (colour 5 near (15, 16)) not on board",
+   "new_fact": true
+  }
+ ],
+ "actions": 43,
+ "levels": 1,
+ "deaths": 0,
+ "distinct_states": 23,
+ "llm_calls": 0,
+ "wall_s": 0
+}

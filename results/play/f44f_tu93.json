@@ -1,0 +1,32 @@
+{
+ "tu93": {
+  "levels": 2,
+  "win_levels": 9,
+  "actions": 1000,
+  "score": 2.452095717116293,
+  "seconds": 26.497215321986005,
+  "state": "GameState.GAME_OVER",
+  "level_actions": [
+   30,
+   27,
+   943,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   19,
+   16,
+   34,
+   42,
+   123,
+   80,
+   14,
+   23,
+   111
+  ]
+ }
+}

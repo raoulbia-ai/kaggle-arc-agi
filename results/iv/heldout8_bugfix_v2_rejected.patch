@@ -1,0 +1,24 @@
+diff --git a/src/arc_intervene/actv.py b/src/arc_intervene/actv.py
+index 431fc73..1274fc9 100644
+--- a/src/arc_intervene/actv.py
++++ b/src/arc_intervene/actv.py
+@@ -795,6 +795,7 @@ class ActvAgent:
+         if est is False:
+             row["sleep"] = 6
+             return False
++        att0 = o.attempts
+         self.deliberate[key] += 1
+         self._wait_boost = True
+         try:
+@@ -820,6 +821,11 @@ class ActvAgent:
+                 row["sleep"] = 4
+         elif not r:
+             row["sleep"] = 2
++        if not r and o.attempts == att0:
++            # BUGFIX (V8 run 1 livelock): the launch made no approach/fire, so
++            # it is not progress - fall through to certify/explore instead of
++            # spinning on zero-action experiment launches until stall-reset.
++            return False
+         return True
+ 
+     def _worth_holding(self):

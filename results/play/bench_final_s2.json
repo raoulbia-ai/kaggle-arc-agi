@@ -1,0 +1,166 @@
+{
+ "cd82": {
+  "levels": 1,
+  "win_levels": 6,
+  "actions": 4000,
+  "score": 0.0015556152054706186,
+  "seconds": 46.49047775706276,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   3043,
+   957,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   55,
+   8,
+   41,
+   21,
+   23,
+   23
+  ]
+ },
+ "r11l": {
+  "levels": 0,
+  "win_levels": 6,
+  "actions": 4000,
+  "score": 0.0,
+  "seconds": 19.45692091109231,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   1029,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   22,
+   33,
+   51,
+   26,
+   52,
+   49
+  ]
+ },
+ "re86": {
+  "levels": 3,
+  "win_levels": 8,
+  "actions": 4000,
+  "score": 14.178669410150892,
+  "seconds": 24.087040415033698,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   39,
+   54,
+   63,
+   3844,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   26,
+   42,
+   86,
+   108,
+   189,
+   139,
+   424,
+   241
+  ]
+ },
+ "tu93": {
+  "levels": 5,
+  "win_levels": 9,
+  "actions": 4000,
+  "score": 31.922633931046054,
+  "seconds": 66.0667505231686,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   43,
+   19,
+   38,
+   22,
+   108,
+   3770,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   19,
+   16,
+   34,
+   42,
+   123,
+   80,
+   14,
+   23,
+   111
+  ]
+ },
+ "tn36": {
+  "levels": 0,
+  "win_levels": 7,
+  "actions": 4000,
+  "score": 0.0,
+  "seconds": 91.97885648394004,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   32,
+   72,
+   26,
+   40,
+   30,
+   55,
+   62
+  ]
+ },
+ "lf52": {
+  "levels": 0,
+  "win_levels": 10,
+  "actions": 4000,
+  "score": 0.0,
+  "seconds": 13.731453433865681,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   4000,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   32,
+   81,
+   60,
+   71,
+   205,
+   148,
+   244,
+   109,
+   164,
+   225
+  ]
+ }
+}

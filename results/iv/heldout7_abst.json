@@ -1,0 +1,230 @@
+{
+ "actions": 8001,
+ "levels": 0,
+ "deaths": 12,
+ "diverged": null,
+ "win": false,
+ "certified_n": 8,
+ "options_n": 11,
+ "levelup_options": 0,
+ "abstract_states": 14,
+ "raw_states": 236,
+ "dup_exp": 283,
+ "total_exp": 527,
+ "compositions": [
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((1, 1), 1, 2)}))"
+   ],
+   "novel_state": true
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((8, 8), 12, 15)}))"
+   ],
+   "novel_state": true
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('MOVE', 1, (0, 1))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('MOVE', 1, (0, 1))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((1, 1), 1, 2)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((1, 1), 1, 2)}))"
+   ],
+   "novel_state": false
+  },
+  {
+   "depth": 1,
+   "ops": [
+    "('D', frozenset({((1, 1), 1, 2)}))"
+   ],
+   "novel_state": false
+  }
+ ],
+ "max_comp_depth": 1,
+ "level_actions": [],
+ "classes": {
+  "(1, 1)": "persistent+reset-restored",
+  "(2, 8)": "persistent+reset-restored",
+  "(8, 8)": "persistent+reset-restored"
+ },
+ "options": [
+  {
+   "outcome": "('MOVE', 1, (0, -1))",
+   "kind": "touch",
+   "tval": 1,
+   "aid": 4,
+   "attempts": 0,
+   "successes": 151,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(1, 1)": 2
+   }
+  },
+  {
+   "outcome": "('MOVE', 2, (0, 1))",
+   "kind": "touch",
+   "tval": 2,
+   "aid": 4,
+   "attempts": 1,
+   "successes": 151,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(1, 1)": 2
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((1, 1), 1, 2)}))",
+   "kind": "fire",
+   "tval": null,
+   "aid": 3,
+   "attempts": 126,
+   "successes": 135,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(1, 2)": 1,
+    "(1, 1)": 1
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((8, 8), 12, 15)}))",
+   "kind": "visit",
+   "tval": 12,
+   "aid": null,
+   "attempts": 22,
+   "successes": 46,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {}
+  },
+  {
+   "outcome": "('MOVE', 1, (0, 1))",
+   "kind": "touch",
+   "tval": 1,
+   "aid": 1,
+   "attempts": 2,
+   "successes": 15,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(1, 2)": 1
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((1, 1), 1, 2)}))",
+   "kind": "fire",
+   "tval": null,
+   "aid": 2,
+   "attempts": 1,
+   "successes": 12,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(1, 2)": 1
+   }
+  },
+  {
+   "outcome": "('MOVE', 1, (0, -1))",
+   "kind": "touch",
+   "tval": 1,
+   "aid": 3,
+   "attempts": 0,
+   "successes": 10,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(1, 2)": 1
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((1, 1), 1, 2)}))",
+   "kind": "fire",
+   "tval": null,
+   "aid": 1,
+   "attempts": 3,
+   "successes": 6,
+   "certified": true,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(1, 2)": 1
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((2, 8), 8, 9)}))",
+   "kind": "visit",
+   "tval": 8,
+   "aid": null,
+   "attempts": 147,
+   "successes": 2,
+   "certified": false,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(1, 2)": 1,
+    "(1, 1)": 2
+   }
+  },
+  {
+   "outcome": "('MOVE', 2, (0, 1))",
+   "kind": "touch",
+   "tval": 2,
+   "aid": 3,
+   "attempts": 0,
+   "successes": 2,
+   "certified": false,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(1, 2)": 1,
+    "(1, 1)": 2,
+    "(2, 8)": 9
+   }
+  },
+  {
+   "outcome": "('D', frozenset({((1, 1), 1, 2)}))",
+   "kind": "fire",
+   "tval": null,
+   "aid": 4,
+   "attempts": 8,
+   "successes": 2,
+   "certified": false,
+   "reward": 0.0,
+   "levelups": 0,
+   "req": {
+    "(1, 1)": 1
+   }
+  }
+ ]
+}

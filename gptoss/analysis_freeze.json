@@ -1,0 +1,34 @@
+{
+ "frozen_at": "2026-09-13T07:53:24",
+ "note": "AMENDMENT v2 freeze: two disclosed compatibility shims + request-error validity gate. Frozen before any data from the amended arm exists. PREREG.md unchanged; PREREG_v2_amendment.md states every change.",
+ "sha256": {
+  "PREREG.md": "19d80ebb10eb6507ac4c4c89836744c85f94dbdd7414a09ebe4c1b5d26b054ad",
+  "PREREG_v2_amendment.md": "d7bd8c6090c2f795c64793ed35f265675ace05ef4a74fb83325c88be432caecc",
+  "analyze_stageA.py": "8e5e6b6a0b3a9897eac438228e8e29933989b753677d0534fe442a304a7aac58",
+  "make_gptoss_notebook.py (v3)": "7afe1d8671dbbf5a6234303eeb5dc2eb2a929309f3518fb9ec399fa8c07606d2",
+  "duck_toolname_normalize.py": "5fd8fa659c76448e13ff33e4e9eb2e8038cb778132745152c493996722f44561",
+  "vllm_harmony_tolerance.py": "78ccf9848be46e0db5eaa2ca2eead922e3f70215a51561916a099a546a5d265d",
+  "vllmpatch/sitecustomize.py": "1de7b2fe54f70e3fd33fe85b40e59b94c0e3dc826cd4670c0de61ebab926cf38",
+  "taaf-duck-step2-gptoss.ipynb (eval v3)": "93980bd9d9bc8263a382e5f30009f80e8b2f797ff8bd20e736393f874f8365ba",
+  "taaf-duck-step2-gptoss-submit.ipynb (Stage B)": "c8b6d3669a20f85519d1265b358609c400bd8d5b9d9a75bd4a40c3990de32a81"
+ },
+ "gates_added": {
+  "request errors/run <= 3x control": "3.09",
+  "server banner": "VLLM HARMONY TOLERANCE ACTIVE"
+ },
+ "prior_run": {
+  "kernel_version": 2,
+  "verdict_as_frozen_then": "HARM",
+  "verdict_under_amended_rule": "INVALID",
+  "cause": "vLLM 0.19 HarmonyError -> HTTP 500 on 1,426/1,717 requests; reproduced locally on harmony 0.0.8"
+ },
+ "amendment_v3": {
+  "frozen_at": "2026-09-13T16:10:23",
+  "note": "Gate corrected to server-side rejections only (bound 0.5/run; control 0.00). Frozen BEFORE S was computed for any gpt-oss run. Stage A v3 is re-analysed, not re-run: the treatment notebook is byte-identical.",
+  "sha256": {
+   "PREREG_v3_amendment.md": "e6a29b09db418c439aaaee4cfdfbfb1f3afc0be2bdcd1c68d3f1eab2156357f7",
+   "analyze_stageA.py": "6ac4c726ecf7f26103d43b53546d583a9fb0a86667399c15047e9812a43fac5a"
+  },
+  "correction": "First edit attempt silently failed (bad anchor) and an earlier write of this record captured the hash of the UNAMENDED script; corrected here. No score had been computed at any point."
+ }
+}

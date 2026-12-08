@@ -1,0 +1,32 @@
+{
+ "wa30": {
+  "levels": 1,
+  "win_levels": 9,
+  "actions": 250,
+  "score": 1.190585845703286,
+  "seconds": 225.00330435403157,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   97,
+   153,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   71,
+   119,
+   183,
+   98,
+   368,
+   68,
+   79,
+   442,
+   415
+  ]
+ }
+}

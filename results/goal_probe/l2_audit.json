@@ -1,0 +1,82 @@
+{
+ "0": {
+  "l2": false,
+  "sweeps_at_L2": 59,
+  "present": 0,
+  "targeted": 0,
+  "targeted_pose24": 0,
+  "class": "A0 (device never even present at any sweep)"
+ },
+ "1": {
+  "l2": true,
+  "sweeps_at_L2": 21,
+  "present": 1,
+  "targeted": 0,
+  "targeted_pose24": 0,
+  "class": "WIN"
+ },
+ "2": {
+  "l2": false,
+  "sweeps_at_L2": 0,
+  "present": 0,
+  "targeted": 0,
+  "targeted_pose24": 0,
+  "class": "A0 (device never even present at any sweep)"
+ },
+ "3": {
+  "l2": false,
+  "sweeps_at_L2": 0,
+  "present": 0,
+  "targeted": 0,
+  "targeted_pose24": 0,
+  "class": "A0 (device never even present at any sweep)"
+ },
+ "4": {
+  "l2": false,
+  "sweeps_at_L2": 0,
+  "present": 0,
+  "targeted": 0,
+  "targeted_pose24": 0,
+  "class": "A0 (device never even present at any sweep)"
+ },
+ "5": {
+  "l2": false,
+  "sweeps_at_L2": 64,
+  "present": 0,
+  "targeted": 0,
+  "targeted_pose24": 0,
+  "class": "A0 (device never even present at any sweep)"
+ },
+ "6": {
+  "l2": true,
+  "sweeps_at_L2": 82,
+  "present": 0,
+  "targeted": 0,
+  "targeted_pose24": 0,
+  "class": "WIN"
+ },
+ "7": {
+  "l2": false,
+  "sweeps_at_L2": 1,
+  "present": 0,
+  "targeted": 0,
+  "targeted_pose24": 0,
+  "class": "A0 (device never even present at any sweep)"
+ },
+ "8": {
+  "l2": false,
+  "sweeps_at_L2": 4,
+  "present": 0,
+  "targeted": 0,
+  "targeted_pose24": 0,
+  "class": "A0 (device never even present at any sweep)"
+ },
+ "9": {
+  "l2": false,
+  "sweeps_at_L2": 1,
+  "present": 0,
+  "targeted": 0,
+  "targeted_pose24": 0,
+  "class": "A0 (device never even present at any sweep)"
+ }
+}

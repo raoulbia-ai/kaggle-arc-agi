@@ -1,0 +1,53 @@
+{
+ "stage": "DONE",
+ "events": [
+  "2026-09-13T23:36:47 waiting: floor stage=WAIT_SAVE dataset_ready=True smoke_ok=False (anim stage=PUSH_WAIT)",
+  "2026-09-14T00:33:50 waiting: floor stage=WAIT_SAVE dataset_ready=True smoke_ok=True (anim stage=PUSH_WAIT)",
+  "2026-09-14T01:14:55 pushed raoulbiagioni/taaf-duck-ledger-flashnext v1 (floor bundle None)",
+  "2026-09-14T01:18:51 save-run status RUNNING",
+  "2026-09-14T03:39:17 save-run status COMPLETE",
+  "2026-09-14T03:48:31 VALID: bundle 7.168, levels 35, req_err/run 0.96",
+  "2026-09-14T03:53:56 SUBMITTED: {'ref': '56219787', 'status': 'PENDING', 'score': None}",
+  "2026-09-14T12:55:51 submission: {'ref': '56219787', 'status': 'COMPLETE', 'score': 2.6}",
+  "2026-09-14T12:55:51 hidden score 2.6 (previous floor 1.0)"
+ ],
+ "wait_note": [
+  "WAIT_SAVE",
+  true,
+  true
+ ],
+ "updated": "2026-09-14T12:55:51",
+ "version": 1,
+ "floor_bundle": 3.869222746158104,
+ "kstatus": "COMPLETE",
+ "gates": {
+  "runs == 25": true,
+  "transcripts == 25": true,
+  "no crashed runs": true,
+  "Flash-Next named in kernel log": true,
+  "LEDGER ACTIVE banner": true,
+  "ledger rendered in >= 1 transcript (25 of 25; 13 with a death)": true,
+  "bundle 7.168 >= 0.75 x floor cell bundle (3.869222746158104) = 2.902": true
+ },
+ "info": {
+  "bundle": 7.168069377129845,
+  "levels": 35,
+  "req_err_per_run": 0.96,
+  "ledger_transcripts": 25,
+  "death_transcripts": 13,
+  "deaths": 23,
+  "repeats": 4,
+  "repeats_beyond_horizon": 4,
+  "P1_beyond_share_of_deaths": 0.1739,
+  "P1_pass": false,
+  "P1_expected_at_control_rate": 2.92,
+  "P1_binomial_p": 0.841,
+  "P2_budget_in_exposed_loops": 0.0257,
+  "P3_ledger_in_death_transcripts": "25/13"
+ },
+ "sub": {
+  "ref": "56219787",
+  "status": "COMPLETE",
+  "score": 2.6
+ }
+}

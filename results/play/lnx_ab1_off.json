@@ -1,0 +1,50 @@
+{
+ "cd82": {
+  "levels": 1,
+  "win_levels": 6,
+  "actions": 1500,
+  "score": 0.01672669476530208,
+  "seconds": 9.511131622013636,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   928,
+   572,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   55,
+   8,
+   41,
+   21,
+   23,
+   23
+  ]
+ },
+ "r11l": {
+  "levels": 1,
+  "win_levels": 6,
+  "actions": 1500,
+  "score": 1.881438289601555,
+  "seconds": 20.136223632027395,
+  "state": "GameState.NOT_FINISHED",
+  "level_actions": [
+   35,
+   1465,
+   0,
+   0,
+   0,
+   0
+  ],
+  "human_baseline_actions": [
+   22,
+   33,
+   51,
+   26,
+   52,
+   49
+  ]
+ }
+}
