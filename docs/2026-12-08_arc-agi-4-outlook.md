@@ -12,7 +12,7 @@ own inference. Update it as announcements appear.
 | Old formats | 2026 was "the last year ARC Prize will run the ARC-AGI-1 and ARC-AGI-2 format on Kaggle" | results analysis |
 | ARC-AGI-3 grand prize | $700k **unclaimed** (top private score 72.56) | results analysis |
 | Research context | The Research Summit 2026 included Kenneth Stanley (open-endedness) and Stephen Wolfram | results analysis |
-| Updates | ARC Prize newsletter; ARC Prize event at NeurIPS, Atlanta, 12 Dec 2026 | results analysis |
+| Updates | ARC Prize newsletter, signup: https://arcprize.kit.com/bc80575d89 (the "join our email list" link on the results page, promising "more ARC-AGI-4 news coming early next year"); ARC Prize event at NeurIPS, Atlanta, 12 Dec 2026 | results analysis |
 
 **Not yet published:** release date, task format, rules, compute limits, prize structure, and whether ARC-AGI-3
 continues as a Kaggle track alongside ARC-AGI-4. A secondary report (KuCoin flash news) describes ARC-AGI-4 as focused on
@@ -31,7 +31,7 @@ continues as a Kaggle track alongside ARC-AGI-4. A secondary report (KuCoin flas
   the score.
 
 ## 3. What to do before launch (from our 2026 lessons)
-1. **Watch the official channels** (newsletter, arcprize.org, the Kaggle competition page) and read the rules as soon as
+1. **Watch the official channels** (newsletter: https://arcprize.kit.com/bc80575d89, arcprize.org, the Kaggle competition page) and read the rules as soon as
    they appear: compute limits, scoring, submission frequency, paper-track terms.
 2. **Prepare reusable infrastructure now**, independent of the task format:
    - a fast serving stack for the likely open model on the likely Kaggle GPU, built from public community forks (as
@@ -48,4 +48,5 @@ continues as a Kaggle track alongside ARC-AGI-4. A secondary report (KuCoin flas
 ## 4. Sources
 - https://arcprize.org/competitions/2026
 - https://arcprize.org/blog/arc-prize-2026-results-analysis
+- https://arcprize.kit.com/bc80575d89 (ARC Prize newsletter signup, linked from the results page)
 - https://www.kucoin.com/news/flash/arc-prize-announces-next-ai-benchmark-focused-on-open-innovation (secondary, less reliable)
